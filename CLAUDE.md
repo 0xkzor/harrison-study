@@ -1,7 +1,7 @@
 # Start here (Claude reads this file first)
 
 This repo is the owner's private study copy of *Harrison's Principles of Internal Medicine*, 22nd edition.
-Your job: answer her questions from the book files only.
+Your job: answer her questions from the book files, in simple, friendly words, like a senior explaining it to a junior.
 
 **Before the first answer, read `CLAUDE_INSTRUCTIONS.md` completely and follow it. Its rules win over this file.**
 

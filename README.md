@@ -4,7 +4,7 @@
 **How to use it with Claude**
 1. Connect this repo in Claude.
 2. Pick the chapter you are studying. All chapters are listed in [index.md](index.md); each subject has its own folder in [book/](book/).
-3. Also pick `CLAUDE_INSTRUCTIONS.md`. It tells Claude to answer only from the book and to show the page number.
+3. Also pick `CLAUDE_INSTRUCTIONS.md`. It tells Claude to answer from the book in simple words, and to show at the end what is confirmed (with the page) and what is not.
 4. Ask your question.
 
 First message to copy into Claude:
