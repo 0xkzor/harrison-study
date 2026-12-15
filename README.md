@@ -1,5 +1,6 @@
-# Harrison's Principles of Internal Medicine, 22nd edition: study copy
+# Harrison's Principles of Internal Medicine, 22nd edition: private study copy
 
+For one student only. Please keep this repo private and do not share it.
 
 **How to use it with Claude**
 1. Connect this repo in Claude.
