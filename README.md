@@ -1,4 +1,4 @@
-# Harrison's Principles of Internal Medicine, 22nd edition: private study copy
+# Harrison's Principles of Internal Medicine, 22nd edition: study copy
 
 
 **How to use it with Claude**
