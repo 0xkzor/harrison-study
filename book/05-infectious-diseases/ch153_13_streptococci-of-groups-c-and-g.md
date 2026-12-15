@@ -1,0 +1,8 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 153: Streptococcal Infections. Part 13 of 21. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch153_12_treatment.md -->
+
+## STREPTOCOCCI OF GROUPS C AND G
+
+[p. 1212]
+
+Group C and group G streptococci are β-hemolytic bacteria that occasionally cause human infections similar to those caused by GAS. Strains that form small colonies on blood agar (<0.5 mm) are generally members of the Streptococcus milleri group (Streptococcus intermedius, Streptococcus anginosus; see “Viridans Streptococci,” below). Large-colony group C and G streptococci of human origin are now considered a single species, Streptococcus dysgalactiae subspecies equisimilis (SDSE). Genomic studies have demonstrated extensive overlap between the genomes of SDSE and GAS and evidence of cross-species recombination. These organisms have been associated with pharyngitis, cellulitis and soft tissue infections, pneumonia, bacteremia, endocarditis, and septic arthritis. Puerperal sepsis, meningitis, epidural abscess, intraabdominal abscess, urinary tract infection, and neonatal sepsis also have been reported. SDSE bacteremia most often affects elderly or chronically ill patients and, in the absence of obvious local infection, is likely to reflect endocarditis. Septic arthritis, sometimes involving multiple joints, may complicate endocarditis or develop in its absence. Distinct streptococcal species of Lancefield group C cause infections in domesticated animals, especially horses and cattle; some human infections are acquired through contact with animals or consumption of unpasteurized milk. These zoonotic organisms include Streptococcus equi subspecies zooepidemicus and S. equi subspecies equi.

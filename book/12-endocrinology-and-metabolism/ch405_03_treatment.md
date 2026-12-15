@@ -1,0 +1,22 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 405: Menstrual Disorders and Pelvic Pain. Part 3 of 8. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch405_02_treatment.md -->
+
+## TREATMENT
+
+[p. 3135]
+
+<!-- float -->
+<!-- added: printed in display type outside the running text (p. 3135) -->
+Hypo- and Hypergonadotropic Causes of
+<!-- /float -->
+
+<!-- float -->
+<!-- added: printed in display type outside the running text (p. 3135) -->
+Amenorrhea
+<!-- /float -->
+
+Amenorrhea almost always is associated with chronically low levels of estrogen, whether it is caused by hypogonadotropic hypogonadism or ovarian insufficiency. Development of secondary sexual characteristics requires gradual titration of estradiol replacement with eventual addition of progestin. Hormone replacement with either low-dose estrogen/progesterone regimens or oral contraceptive pills is recommended until the usual age of menopause for bone and cardiovascular protection. In women with functional HA or anorexia nervosa, hormone replacement alone may not be sufficient to restore or maintain bone density. A more long-term multidisciplinary approach including behavioral health professionals is essential. Patients with hypogonadotropic hypogonadism who are interested in fertility require treatment with both exogenous FSH and LH. Patients with POI can consider oocyte donation, which has a high rate of success in this population, although its use in women with Turner’s syndrome is limited by increased cardiovascular risk in pregnancy.
+
+#### POLYCYSTIC OVARY SYNDROME
+
+The diagnosis of PCOS is made in adult women using the updated Rotterdam criteria (published in the 2023 international guidelines). These include irregular menses (<8 menses per year), clinical or biochemical hyperandrogenism (elevated total or free testosterone, modified Ferriman-Gallwey score >4–6 depending on ethnicity, see Chap. 406), and polycystic-appearing ovaries on ultrasound (≥20 antral follicles or ovarian volume ≥10 cm<sup>3</sup> in at least one ovary) or elevated AMH. The presence of two of the three criteria will confirm the diagnosis, resulting in different phenotypes, namely, hyperandrogenic or non-hyperandrogenic. PCOS is a diagnosis of exclusion, and other etiologies for irregular menses and hyperandrogenism should be excluded (hypothyroidism, hyperprolactinemia, adrenal sources for hyperandrogenism). Diagnosis in adolescents may be difficult to establish, and it is recommended to wait at least 3 years after menarche before confirming the diagnosis. In adolescents, the diagnosis is based on irregular menses and hyperandrogenism criteria only, as the ultrasound and AMH criteria are not established for this age group. Lean oligo-ovulatory patients with PCOS generally have high LH levels in the presence of normal to low levels of FSH and estradiol, although given the pulsatility of LH secretion, a random serum LH/FSH ratio is not included in the diagnostic criteria. The prevalence of obesity is high in PCOS and significantly increases the risk of comorbidities including metabolic syndrome, type 2 diabetes, dyslipidemia, hypertension, and cardiovascular disease. Frequent anovulation results in irregular menses and increased risk of endometrial hyperplasia and endometrial cancer (two- to sixfold increased risk). Abnormalities in GnRH pulsatility result in elevated LH levels resulting in increased production of ovarian androgens. Insulin resistance, especially in skeletal muscle and adipose tissue, also contributes to increased insulin-stimulated ovarian androgen production. An alternate source of androgens, namely 11-oxygenated androgens, may also be elevated in this population. Genome-wide association studies in diverse populations and PCOS phenotypes have identified several loci (~19) associated with PCOS, and cluster analyses suggest the presence of reproductive and metabolic abnormalities. Symptoms generally begin in adolescence and are modified by obesity and age, such that by the fourth decade of life, most women with PCOS will have regular menses and normal serum androgens. There is a high prevalence of depression and anxiety disorders, as well as disordered eating and body image distress. PCOS is also associated with an increased risk of obstructive sleep apnea and metabolic dysfunction-associated steatotic liver disease (MDSLD), independent of body mass index (BMI).

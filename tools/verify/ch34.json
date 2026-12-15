@@ -1,0 +1,30 @@
+{
+ "chapter": "34",
+ "title": "Disorders of the Eye",
+ "pdf_pages": [
+  263,
+  280
+ ],
+ "printed_pages": [
+  "220",
+  "237"
+ ],
+ "files": [
+  "ch34_01_the-human-visual-system.md",
+  "ch34_02_clinical-assessment-of-visual-function.md",
+  "ch34_03_disorders.md"
+ ],
+ "words_pdf": 16154,
+ "words_book": 16154,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [],
+ "notes": [],
+ "joins": 234,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

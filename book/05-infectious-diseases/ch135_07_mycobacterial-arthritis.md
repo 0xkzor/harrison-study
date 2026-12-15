@@ -1,0 +1,14 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 135: Infectious Arthritis. Part 7 of 13. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch135_06_treatment.md -->
+
+## MYCOBACTERIAL ARTHRITIS
+
+[p. 1058]
+
+Tuberculous arthritis (Chap. 183) accounts for ~1% of all cases of tuberculosis and 10% of extrapulmonary cases. The most common presentation is chronic granulomatous monoarthritis. An unusual syndrome, Poncet’s disease, is a reactive symmetric form of polyarthritis that affects persons with visceral or disseminated tuberculosis. No mycobacteria are found in the joints, and symptoms resolve with antituberculous therapy.
+
+Unlike tuberculous osteomyelitis (Pott’s disease) (Chap. 136), which typically involves the thoracic and lumbar spine (50% of cases), tuberculous arthritis primarily involves the large weight-bearing joints, in particular the hips, knees, and ankles, and only occasionally involves smaller non-weight-bearing joints. Progressive monoarticular swelling and pain develop over months or years, and systemic symptoms are seen in only half of all cases. Tuberculous arthritis occurs as part of a disseminated primary infection or through late reactivation, often in persons with HIV infection or other immunocompromised hosts. Coexistent active pulmonary tuberculosis is unusual.
+
+Aspiration of the involved joint yields fluid with an average cell count of 20,000/μL, with ~50% neutrophils. Acid-fast staining of the fluid yields positive results in fewer than one-third of cases, and cultures are positive in 80%. Culture of synovial tissue taken at biopsy is positive in ~90% of cases and shows granulomatous inflammation in most. NAAT can shorten the time to diagnosis to 1 or 2 days. Radiographs reveal peripheral erosions at the points of synovial attachment, periarticular osteopenia, and eventually joint-space narrowing. Therapy for tuberculous arthritis is the same as that for tuberculous pulmonary disease, requiring the administration of multiple agents for 6–9 months. Therapy is more prolonged in immunosuppressed individuals, such as those infected with HIV.
+
+Various atypical mycobacteria (Chap. 185) found in water and soil may cause chronic indolent arthritis. Such disease results from trauma and direct inoculation associated with farming, gardening, or aquatic activities. Smaller joints, such as the digits, wrists, and knees, are usually involved. Involvement of tendon sheaths and bursae is typical. The mycobacterial species involved include Mycobacterium marinum, M. avium complex, M. terrae, M. kansasii, M. fortuitum, and M. chelonae. In persons who have HIV infection or are receiving immunosuppressive therapy, hematogenous spread to the joints has been reported for M. kansasii, M. avium complex, and M. haemophilum. Diagnosis usually requires biopsy and culture, and therapy is based on antimicrobial susceptibility patterns.

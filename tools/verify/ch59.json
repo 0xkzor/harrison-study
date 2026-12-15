@@ -1,0 +1,115 @@
+{
+ "chapter": "59",
+ "title": "Approach to the Patient with a Skin Disorder",
+ "pdf_pages": [
+  420,
+  425
+ ],
+ "printed_pages": [
+  "377",
+  "382"
+ ],
+ "files": [
+  "ch59_01_59-approach-to-the-patient-with-a-skin-disorder.md",
+  "ch59_02_approach-to-the-patient.md"
+ ],
+ "words_pdf": 3080,
+ "words_book": 3080,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "59-1",
+   "pdf_page": 420,
+   "status": "no-vrules",
+   "cols": 1,
+   "rows": 12,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch59_table59-1.md",
+   "image": "images/ch59_p0420_table59-1.png",
+   "verified": false
+  },
+  {
+   "label": "59-2",
+   "pdf_page": 420,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 17,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch59_table59-2.md",
+   "image": "images/ch59_p0420_table59-2.png",
+   "verified": false
+  },
+  {
+   "label": "59-3",
+   "pdf_page": 421,
+   "status": "no-vrules",
+   "cols": 1,
+   "rows": 12,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch59_table59-3.md",
+   "image": "images/ch59_p0421_table59-3.png",
+   "verified": false
+  },
+  {
+   "label": "59-4",
+   "pdf_page": 421,
+   "status": "ruled",
+   "cols": 6,
+   "rows": 13,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch59_table59-4.md",
+   "image": "images/ch59_p0421_table59-4.png",
+   "verified": true
+  },
+  {
+   "label": "59-4",
+   "pdf_page": 422,
+   "status": "ruled",
+   "cols": 6,
+   "rows": 4,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch59_table59-4_2.md",
+   "image": "images/ch59_p0422_table59-4.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "TABLE 59-1 (p. 377) not verified: no-vrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "TABLE 59-2 (p. 377) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "TABLE 59-3 (p. 378) not verified: no-vrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 379: display-type text kept as its own paragraph: 'Skin Disorder'"
+ ],
+ "joins": 21,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

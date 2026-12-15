@@ -1,0 +1,145 @@
+{
+ "chapter": "38",
+ "title": "Oral Manifestations of Disease",
+ "pdf_pages": [
+  303,
+  310
+ ],
+ "printed_pages": [
+  "260",
+  "267"
+ ],
+ "files": [
+  "ch38_01_38-oral-manifestations-of-disease.md",
+  "ch38_02_nondental-causes-of-oral-pain.md"
+ ],
+ "words_pdf": 7043,
+ "words_book": 7044,
+ "words_only_in_pdf": {
+  "Complications": 1
+ },
+ "words_only_in_book": {
+  "Complica": 1,
+  "tions": 1
+ },
+ "running_text_order_diffs": [
+  [
+   "replace",
+   [
+    "Complications"
+   ],
+   [
+    "Complica",
+    "tions"
+   ]
+  ]
+ ],
+ "n_order_diffs": 1,
+ "tables": [
+  {
+   "label": "38-1",
+   "pdf_page": 305,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 20,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch38_table38-1.md",
+   "image": "images/ch38_p0305_table38-1.png",
+   "verified": true
+  },
+  {
+   "label": "38-1",
+   "pdf_page": 306,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 17,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch38_table38-1_2.md",
+   "image": "images/ch38_p0306_table38-1.png",
+   "verified": true
+  },
+  {
+   "label": "38-2",
+   "pdf_page": 307,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 14,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch38_table38-2.md",
+   "image": "images/ch38_p0307_table38-2.png",
+   "verified": true
+  },
+  {
+   "label": "38-3",
+   "pdf_page": 307,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 11,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch38_table38-3.md",
+   "image": "images/ch38_p0307_table38-3.png",
+   "verified": true
+  },
+  {
+   "label": "38-4",
+   "pdf_page": 308,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 10,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch38_table38-4.md",
+   "image": "images/ch38_p0308_table38-4.png",
+   "verified": true
+  },
+  {
+   "label": "38-5",
+   "pdf_page": 308,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 5,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch38_table38-5.md",
+   "image": "images/ch38_p0308_table38-5.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 267: display-type text kept as its own paragraph: 'Section 5 Alterations in Circulatory and'",
+  "p. 267: display-type text kept as its own paragraph: 'Respiratory Functions'"
+ ],
+ "joins": 69,
+ "pages_with_little_text": [],
+ "text_check": "FAIL",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": true
+}

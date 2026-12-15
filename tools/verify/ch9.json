@@ -1,0 +1,38 @@
+{
+ "chapter": "9",
+ "title": "Physician Well-Being",
+ "pdf_pages": [
+  95,
+  98
+ ],
+ "printed_pages": [
+  "52",
+  "55"
+ ],
+ "files": [
+  "ch9_01_physician-well-being-an-historical-perspective.md",
+  "ch9_02_challenges-in-the-current-health-care-landscape.md",
+  "ch9_03_core-elements-for-building-a-thriving-physician-workforce.md",
+  "ch9_04_the-future-of-physician-well-being.md"
+ ],
+ "words_pdf": 3448,
+ "words_book": 3448,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [],
+ "notes": [
+  "p. 52: text outside the normal layout kept as its own paragraph: 'Societal and Cultural'",
+  "p. 52: text outside the normal layout kept as its own paragraph: 'Health Care'",
+  "p. 52: text outside the normal layout kept as its own paragraph: 'System'",
+  "p. 52: text outside the normal layout kept as its own paragraph: 'Factors associated with burnout among health workers'",
+  "p. 52: text outside the normal layout kept as its own paragraph: '• Politicization of science and public health • Structural r'",
+  "p. 52: text outside the normal layout kept as its own paragraph: '• Limitations from national and state regulation • Misaligne'"
+ ],
+ "joins": 52,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

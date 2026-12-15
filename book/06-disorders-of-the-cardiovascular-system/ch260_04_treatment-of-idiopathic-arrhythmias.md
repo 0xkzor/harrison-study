@@ -1,0 +1,8 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 260: Premature Ventricular Contractions, Nonsustained Ventricular Tachycardia, and Accelerated Idioventricular Rhythm. Part 4 of 10. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch260_03_pvcs-and-nsvt-in-patients-without-heart-disease.md -->
+
+## TREATMENT OF IDIOPATHIC ARRHYTHMIAS
+
+[p. 1960]
+
+For PVCs and NSVT in the absence of structural heart disease or a genetic sudden death syndrome, no specific therapy is needed unless the patient has significant symptoms or evidence that frequent PVCs are depressing ventricular function (see below). Reassurance that the arrhythmia is benign is often sufficient to allow the patient to cope with the symptoms, which will often wax and wane in frequency over years. Avoiding stimulants, such as caffeine and alcohol, is helpful in some patients. If symptoms require treatment, β-adrenergic blockers and nondihydropyridine calcium channel blockers (verapamil and [p. 1961] diltiazem) are sometimes helpful. If these fail, more membrane active antiarrhythmic drugs and catheter ablation are options. The antiarrhythmic agents flecainide, propafenone, mexiletine, and amiodarone can be effective, but the potential for side effects warrants careful consideration prior to prescribing these agents for long-term use. Catheter ablation is effective at suppressing this arrhythmia in ~90% of patients. Failure of ablation is usually due to inability to provoke the arrhythmia for mapping in the electrophysiology laboratory or if the site of origin is near a vital structure, such as the coronary arteries or His-Purkinje system, or is not accessible due to a site of origin deep within the myocardium.

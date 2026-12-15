@@ -1,0 +1,14 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 147: Infections Acquired in Health Care Facilities. Part 2 of 12. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch147_01_organization-responsibilities-and-oversight-of-infection-pre.md -->
+
+## SURVEILLANCE
+
+[p. 1146]
+
+Surveillance to detect and prevent health care–associated infections focuses on outcomes, processes, and other related measures that directly or indirectly influence the risk of contracting them. Examples of outcomes include surgical site infections and hospital-onset Clostridioides difficile infections. Key process measures include compliance with evidence-based practices that reduce the risk of infection, such as hand hygiene, central line insertion care, and maintenance practices for indwelling devices. Finally, health care personnel influenza immunization rates are an example of a related measure that is tracked at a local, regional, and national level to gauge efforts toward reducing the risk of nosocomial influenza in acute and long-term care settings.
+
+Detecting health care–associated infections using a case-finding strategy is a labor- and resource-intensive process. Most U.S. hospitals rely on laboratory-based surveillance as the fundamental data collection methodology, supplemented with clinical reviews by infection preventionists.
+
+[p. 1147] Widespread adoption of automated surveillance systems to collect, analyze, and combine infection and antimicrobial prescription data from diverse sources within electronic records has improved surveillance efficiency and scalability. Challenges with reliability, interfacility standardization, and the need for considerable human input to refine and ensure comprehensive data flow and adjudication of infection definitions continue to leave considerable room for improvement in electronic surveillance. Leveraging natural language processing models for health care–associated infection surveillance should further enhance existing systems. Surveillance data interpretation can be complex as hospitals apply health care–associated infection metrics for diverse purposes, including monitoring disease trends, detecting outbreaks, driving quality improvement, and meeting mandated reporting requirements to state and federal agencies, and as a vital part of value-based care measures.
+
+Because of its role as the nation’s mandatory reporting mechanism for health care–associated infections, the CDC’s National Healthcare Safety Network benchmarks and tracks health care–associated infections and provides the measures and analytical tools that allow comparison across facilities. Infection rates are expressed as standardized infection ratios, calculated by dividing the number of observed infections by the number of predicted infections.

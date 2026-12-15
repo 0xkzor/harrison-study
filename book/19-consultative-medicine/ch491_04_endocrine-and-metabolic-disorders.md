@@ -1,0 +1,16 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 491: Medical Disorders During Pregnancy. Part 4 of 16. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch491_03_cardiac-disease.md -->
+
+## ENDOCRINE AND METABOLIC DISORDERS
+
+[p. 3900]
+
+The fetoplacental unit induces major metabolic changes to shunt glucose and amino acids to the fetus while the mother uses ketones and triglycerides to fuel her metabolic needs. The use of glucose by the fetus leads to a maternal state of accelerated ketosis during maternal fasting, characterized by lower glucose concentrations and higher hydroxybutyrate and acetoacetate levels. These metabolic changes are accompanied by maternal insulin resistance that increases during the course of pregnancy caused in part by placental production of steroids, a growth hormone variant, and placental lactogen.
+
+### DIABETES MELLITUS
+
+(See also Chaps. 415–417) Pregnancy complicated by pregestational diabetes mellitus (pgDM), either type 1 or type 2 diabetes, complicates ~1% of pregnancies and is associated with increased maternal and perinatal morbidity and mortality rates. The prevalence of pgDM is greater among patients who are obese compared to normal weight (2.2 vs 0.5%). The metabolic changes of pregnancy can precipitate hyperglycemia requiring increased insulin needs, development of diabetic ketoacidosis, or hypoglycemia. Impaired glycemic control during the critical first 5–8 weeks of embryonic growth leads to an increased risk of spontaneous abortion and congenital malformations and highlights the importance of prepregnancy glycemic control. pgDM increases the risk of stillbirth, preeclampsia, and large for gestational age infants. Macrosomia increases the risk of shoulder dystocia and birth trauma, including brachial plexus injury and obstetric lacerations. Neonates are at risk of hypoglycemia, hyperbilirubinemia, polycythemia, and respiratory distress. An assessment of end-organ complications of pgDM including nephropathy, retinopathy, and neuropathy is essential to understanding the patient’s risk profile.
+
+### GESTATIONAL DIABETES
+
+Gestational diabetes mellitus (GDM) occurs in ~8% of pregnancies, and screening for GDM is a routine part of prenatal care, recommended by the U.S. Preventive Services Task Force with a B recommendation. The typical two-step strategy to diagnose GDM is performed at 24–28 weeks of [p. 3901] gestation and involves the initial administration of a 50-g oral glucose challenge with a single serum glucose measurement at 60 min. Plasma glucose >7.2 mmol/L (>130 mg/dL) warrants administration of a 100-g oral glucose tolerance test (GTT) with plasma glucose measurements obtained in the fasting state and at 1, 2, and 3 h. Normal plasma glucose concentrations at these time points are <5.3 mmol/L (<95 mg/dL), <10 mmol/L (<180 mg/dL), <8.6 mmol/L (<155 mg/dL), and <7.8 mmol/L (<140 mg/dL) as the upper norms. Two elevated glucose values indicate a positive GTT diagnostic of GDM. GDM increases the risks of maternal and neonatal complications similar to those seen with pregestational diabetes. Treating GDM reduces the risk of preeclampsia, birth weight >4000 g, and shoulder dystocia.

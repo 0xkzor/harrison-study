@@ -1,0 +1,22 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 94: Gynecologic Malignancies. Part 5 of 8. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch094_04_cervical-cancer.md -->
+
+## UTERINE CANCER
+
+[p. 714]
+
+### EPIDEMIOLOGY
+
+Several different tumor types arise in the uterine corpus. Most tumors arise in the glandular lining and are endometrial adenocarcinomas. Benign (leiomyomas) and malignant smooth muscle tumors (leiomyosarcomas) can also arise in the uterus and have very different clinical features. The endometrioid histologic subtype is the most common gynecologic malignancy in the United States. In 2024, the American Cancer Society predicted that 66,200 new cancers of the uterine corpus are expected in 2024 with 13,030 resulting deaths. Development of these tumors is a multistep process, with estrogen playing an important early role in driving endometrial gland proliferation. Relative overexposure to this class of hormones is the principal risk factor for the subsequent development of endometrioid tumors. In contrast, progestins drive glandular maturation and are protective. Hence, women with high endogenous or pharmacologic exposure to estrogens, especially if unopposed by progesterone, are at higher risk for endometrial cancer. Obese women, women treated with postmenopausal estrogens, or women with estrogen-producing tumors are at higher risk for endometrial cancer. In addition, long-term treatment with tamoxifen, which has antiestrogenic effects in breast tissue but can show weak estrogenic effects in uterine epithelium, is associated with an increased risk of endometrial cancer.
+
+#### Genetics
+
+Women with a germline mutation in one of a series of DNA mismatch repair genes associated with the Lynch syndrome, also known as hereditary nonpolyposis colon cancer (HNPCC) syndrome, are at increased risk for endometrioid endometrial carcinoma. These individuals have germline mutations in MSH2, MLH1, and, in rare cases, PMS1 and PMS2. Individuals who carry these mutations typically have a family history of cancer and are at markedly increased risk for colon cancer and modestly increased risk for ovarian cancer and a variety of other tumors. Middle-aged women with HNPCC carry a 4% annual risk of endometrial cancer and a relative overall risk of ~200-fold as compared to age-matched women without HNPCC. In sporadic cancers, secondary events such as mutation of the PI3K gene or the loss of the PTEN tumor-suppressor gene likely serve as secondary genetic “hits” in the carcinogenesis related to estrogenic excess. The molecular events that underlie less common endometrial cancers such as clear cell and papillary serous tumors of the uterine corpus are not well understood.
+
+### PATHOLOGY
+
+Approximately 75–80% of endometrial cancers are adenocarcinomas and have been characterized as type 1 (estrogen-linked) endometrial cancers and type 2 cancers that have less clear associations with estrogens (clear cell cancers, serous cancers, and mucinous cancers). Endometrial serous cancers show TP53 loss of function and behave clinically more like ovarian cancers with high risk for systemic recurrence. Prognosis for endometrial cancer depends on stage, histologic grade, and depth of myometrial invasion.
+
+### CLINICAL PRESENTATION
+
+The majority of women with tumors of the uterine corpus present with postmenopausal vaginal bleeding due to shedding of the malignant endometrial lining. Premenopausal women often will present with atypical bleeding between typical menstrual cycles. These signs typically bring a woman to the attention of health care providers, and the majority of women have early-stage disease in which the tumor is confined to the uterine corpus and, consequently, have a high cure rate. Diagnosis is typically established by endometrial biopsy. Type 1 tumors may spread to pelvic or para-aortic lymph nodes and are generally subjected to sentinel lymph node biopsy at the time of primary surgery. Serous tumors tend to have patterns of spread similar to high-grade serous ovarian cancer, and patients may present with omental/peritoneal disease and sometimes ascites. Some women presenting with uterine sarcomas will present with pelvic pain. Uterine sarcomas (carcinosarcomas and leiomyosarcomas) commonly are found by detection of symptomatic large pelvic masses that may not be associated with dysfunctional vaginal bleeding.

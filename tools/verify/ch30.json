@@ -1,0 +1,73 @@
+{
+ "chapter": "30",
+ "title": "Coma",
+ "pdf_pages": [
+  229,
+  236
+ ],
+ "printed_pages": [
+  "186",
+  "193"
+ ],
+ "files": [
+  "ch30_01_30-coma.md",
+  "ch30_02_approach-to-the-patient.md",
+  "ch30_03_treatment.md"
+ ],
+ "words_pdf": 6725,
+ "words_book": 6726,
+ "words_only_in_pdf": {
+  "Syndromes": 1
+ },
+ "words_only_in_book": {
+  "Syn": 1,
+  "dromes": 1
+ },
+ "running_text_order_diffs": [
+  [
+   "replace",
+   [
+    "Syndromes"
+   ],
+   [
+    "Syn",
+    "dromes"
+   ]
+  ]
+ ],
+ "n_order_diffs": 1,
+ "tables": [
+  {
+   "label": "30-1",
+   "pdf_page": 234,
+   "status": "no-vrules+no-hrules",
+   "cols": 2,
+   "rows": 35,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch30_table30-1.md",
+   "image": "images/ch30_p0234_table30-1.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "p. 189: display-type text kept as its own paragraph: 'Coma'",
+  "p. 189: text outside the normal layout kept as its own paragraph: 'HISTORY The cause of coma may be immediately evident as in c'",
+  "p. 189: text outside the normal layout kept as its own paragraph: 'GENERAL PHYSICAL EXAMINATION Signs of head trauma raise the '",
+  "p. 189: text outside the normal layout kept as its own paragraph: 'NEUROLOGIC EXAMINATION The patient is ideally first observed'",
+  "p. 189: text outside the normal layout kept as its own paragraph: 'LEVEL OF AROUSAL A sequence of increasingly intense stimuli '",
+  "p. 190: text outside the normal layout kept as its own paragraph: 'Ocular Movements  The eyes are first observed by elevating t'",
+  "p. 191: text outside the normal layout kept as its own paragraph: 'Respiratory Patterns  These are of less localizing value in '",
+  "TABLE 30-1 (p. 191) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 192: display-type text kept as its own paragraph: 'Coma'"
+ ],
+ "joins": 109,
+ "pages_with_little_text": [],
+ "text_check": "FAIL",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": false
+}

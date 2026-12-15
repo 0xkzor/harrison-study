@@ -1,0 +1,14 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 328: Tubulointerstitial Diseases of the Kidney. Part 5 of 9. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch328_04_treatment.md -->
+
+## CHRONIC TUBULOINTERSTITIAL DISEASES
+
+[p. 2440]
+
+Improved occupational and public health measures, together with the banning of over-the-counter phenacetin-containing analgesics, has led to a dramatic decline in the incidence of chronic interstitial nephritis (CIN) from heavy metal—particularly lead and cadmium—exposure and analgesic nephropathy in North America. Today, CIN is most often the result of renal ischemia or secondary to a primary glomerular disease (Chap. 326). Other important forms of CIN are the result of developmental anomalies or inherited diseases such as reflux nephropathy or sickle cell nephropathy and may not be recognized until adolescence or adulthood. Although it is impossible to reverse damage that has already occurred, further deterioration may be prevented or at least slowed in such cases by treating glomerular hypertension, a common denominator in the development of secondary FSGS and progressive loss of functioning nephrons. Therefore, awareness and early detection of patients at risk may prevent them from developing end-stage renal disease (ESRD).
+
+[p. 2441]
+
+### VESICOURETERAL REFLUX AND REFLUX NEPHROPATHY
+
+Reflux nephropathy is the consequence of vesicoureteral reflux (VUR) or other urologic anomalies in early childhood. It was previously called chronic pyelonephritis because it was believed to result from recurrent urinary tract infections (UTIs) in childhood. VUR stems from abnormal retrograde urine flow from the bladder into one or both ureters and kidneys because of mislocated and incompetent ureterovesical valves (Fig. 328-4). Although high-pressure sterile reflux may impair normal growth of the kidneys, when coupled with recurrent UTIs in early childhood, the result is patchy interstitial scarring and tubular atrophy. Loss of functioning nephrons leads to hypertrophy of the remnant glomeruli and eventual secondary FSGS. Reflux nephropathy often goes unnoticed until early adulthood when chronic kidney disease is detected during routine evaluation or during pregnancy. Affected adults are frequently asymptomatic but may give a history of prolonged bed-wetting or recurrent UTIs during childhood and may exhibit variable degrees of kidney injury as well as hypertension, mild to moderate proteinuria, and an unremarkable urine sediment. When both kidneys are affected, the disease often progresses inexorably over several years to ESRD, despite the absence of ongoing urinary infections or reflux. A single affected kidney may go undetected, except for the presence of hypertension. Kidney ultrasound in adults characteristically shows asymmetric small kidneys with irregular outlines, thinned cortices, and regions of compensatory hypertrophy (Fig. 328-4).

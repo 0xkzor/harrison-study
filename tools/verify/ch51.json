@@ -1,0 +1,57 @@
+{
+ "chapter": "51",
+ "title": "Gastrointestinal Bleeding",
+ "pdf_pages": [
+  359,
+  363
+ ],
+ "printed_pages": [
+  "316",
+  "320"
+ ],
+ "files": [
+  "ch51_01_51-gastrointestinal-bleeding.md",
+  "ch51_02_approach-to-the-patient.md"
+ ],
+ "words_pdf": 3248,
+ "words_book": 3248,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "51-1",
+   "pdf_page": 362,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 20,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch51_table51-1.md",
+   "image": "images/ch51_p0362_table51-1.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 318: display-type text kept as its own paragraph: 'Gastrointestinal Bleeding'",
+  "p. 318: text outside the normal layout kept as its own paragraph: 'INITIAL ASSESSMENT Measurement of the heart rate and blood p'",
+  "p. 318: text outside the normal layout kept as its own paragraph: 'DIFFERENTIATION OF UGIB FROM LGIB Hematemesis indicates an U'",
+  "p. 319: text outside the normal layout kept as its own paragraph: 'EVALUATION AND MANAGEMENT OF UGIB (FIG. 51-1)'",
+  "p. 319: text outside the normal layout kept as its own paragraph: 'Initial Risk Assessment  Baseline characteristics predictive'",
+  "p. 319: text outside the normal layout kept as its own paragraph: 'Pre-Endoscopic Medications  PPI infusion may be considered a'",
+  "p. 319: text outside the normal layout kept as its own paragraph: 'Endoscopy  Upper endoscopy should be performed within 24 h i'",
+  "p. 320: text outside the normal layout kept as its own paragraph: 'EVALUATION AND MANAGEMENT OF LGIB (FIG. 51-2) Patients with '",
+  "p. 320: text outside the normal layout kept as its own paragraph: 'EVALUATION AND MANAGEMENT OF SMALL-INTESTINAL OR OBSCURE GIB'",
+  "p. 320: text outside the normal layout kept as its own paragraph: 'POSITIVE FECAL OCCULT BLOOD TEST Fecal occult blood testing '"
+ ],
+ "joins": 41,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

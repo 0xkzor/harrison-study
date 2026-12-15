@@ -1,0 +1,33 @@
+{
+ "chapter": "5",
+ "title": "Precision Medicine and Clinical Care",
+ "pdf_pages": [
+  72,
+  79
+ ],
+ "printed_pages": [
+  "29",
+  "36"
+ ],
+ "files": [
+  "ch5_01_5-precision-medicine-and-clinical-care.md"
+ ],
+ "words_pdf": 5409,
+ "words_book": 5409,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [],
+ "notes": [
+  "p. 31: text outside the normal layout kept as its own paragraph: 'Hypertrophic cardiomyopathy'",
+  "p. 31: text outside the normal layout kept as its own paragraph: '– Mutations in >11 sarcomeric proteins (>1400 variants) – Hy'",
+  "p. 31: text outside the normal layout kept as its own paragraph: 'Thrombotic microangiopathy'",
+  "p. 31: text outside the normal layout kept as its own paragraph: '– TTP – HUS – Malignant hypertension – Scleroderma renal cri'"
+ ],
+ "joins": 86,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

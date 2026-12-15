@@ -1,0 +1,73 @@
+{
+ "chapter": "29",
+ "title": "Confusion and Delirium",
+ "pdf_pages": [
+  224,
+  229
+ ],
+ "printed_pages": [
+  "181",
+  "186"
+ ],
+ "files": [
+  "ch29_01_29-confusion-and-delirium.md",
+  "ch29_02_approach-to-the-patient.md",
+  "ch29_03_treatment.md"
+ ],
+ "words_pdf": 5024,
+ "words_book": 5024,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "29-1",
+   "pdf_page": 227,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 45,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch29_table29-1.md",
+   "image": "images/ch29_p0227_table29-1.png",
+   "verified": false
+  },
+  {
+   "label": "29-2",
+   "pdf_page": 228,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 33,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch29_table29-2.md",
+   "image": "images/ch29_p0228_table29-2.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "p. 183: display-type text kept as its own paragraph: 'Delirium'",
+  "p. 183: text outside the normal layout kept as its own paragraph: 'HISTORY It may be difficult to elicit an accurate history in'",
+  "p. 183: text outside the normal layout kept as its own paragraph: 'PHYSICAL EXAMINATION The general physical examination in a d'",
+  "p. 184: text outside the normal layout kept as its own paragraph: 'ETIOLOGY Some etiologies can be easily discerned through a c'",
+  "TABLE 29-1 (p. 184) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 184: text outside the normal layout kept as its own paragraph: 'Abbreviations: CNS, central nervous system; GHB, γ-hydroxybu'",
+  "p. 185: text outside the normal layout kept as its own paragraph: 'LABORATORY AND DIAGNOSTIC EVALUATION A cost-effective approa'",
+  "TABLE 29-2 (p. 185) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 185: display-type text kept as its own paragraph: 'Delirium'"
+ ],
+ "joins": 75,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

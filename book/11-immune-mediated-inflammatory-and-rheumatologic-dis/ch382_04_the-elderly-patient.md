@@ -1,0 +1,8 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 382: Approach to Articular and Musculoskeletal Disorders. Part 4 of 10. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch382_03_inflammatory-or-noninflammatory.md -->
+
+## THE ELDERLY PATIENT
+
+[p. 2941]
+
+The incidence of rheumatic diseases rises with age, such that 58% of those >65 years will have joint complaints. Musculoskeletal complaints in the elderly are usually ascribed to aging and arthritis, but may also be related to sarcopenia, deconditioning, poor sleep, and malnutrition. Musculoskeletal disorders may also be overlooked because the signs and symptoms may be insidious or overshadowed by comorbidities or care access issues. These difficulties are compounded by the diminished reliability of laboratory testing in the elderly, who often manifest nonpathologic abnormal results. For example, the ESR (that rises with age) may be misleadingly elevated, and low-titer positive tests for rheumatoid factor (RF) and antinuclear antibodies (ANAs) may be seen in up to 15% of elderly patients. Although nearly all rheumatic disorders afflict the elderly, geriatric patients are particularly prone to OA, osteoporosis, osteoporotic fractures, gout, pseudogout, rotator-cuff disorders, PMR, vasculitis, septic arthritis, depression, and drug-induced disorders (Table 382-2). The elderly should be approached in the same manner as other patients with musculoskeletal complaints, but with an emphasis on identifying the potential rheumatic consequences of comorbidities and therapies used in the elderly. The physical examination should identify the nature of the musculoskeletal complaint as well as coexisting diseases that may influence diagnosis and choice of treatment.

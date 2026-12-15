@@ -1,0 +1,10 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 134: Infections of the Skin, Muscles, and Soft Tissues. Part 12 of 13. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch134_11_myositis-and-myonecrosis.md -->
+
+## DIAGNOSIS
+
+[p. 1053]
+
+This chapter emphasizes the physical appearance and location of lesions within the soft tissues as important diagnostic clues. Other crucial considerations in narrowing the differential diagnosis are the temporal progression of the lesions as well as the patient’s travel history, animal exposure or bite history, age, underlying disease status, and lifestyle. However, even the astute clinician may find it challenging to diagnose all infections of the soft tissues by history and inspection alone. Soft tissue radiography, computed tomography (CT) (Fig. 134-2), and magnetic resonance imaging (MRI) may be useful in determining the depth of infection and should be performed when the patient has rapidly progressing lesions or evidence of a systemic inflammatory response syndrome. These tests are particularly valuable for defining a localized abscess or detecting gas in tissue. Unfortunately, they may reveal only soft tissue swelling and thus are not specific for fulminant infections such as necrotizing fasciitis or myonecrosis caused by group A Streptococcus (Fig. 134-2), where gas is not found in lesions.
+
+Aspiration of the leading edge or punch biopsy with frozen section may be helpful if the results of imaging tests are positive, but negative results occur in ~80% of cases. There is some evidence that aspiration alone may be superior to injection and aspiration with normal saline. Frozen sections are especially useful in distinguishing SSSS from TEN and are quite valuable in cases of necrotizing fasciitis. Open surgical inspection, with debridement as indicated, is the best way to determine the extent and severity of infection and to obtain material for Gram staining and culture. Such an aggressive approach is important and may be lifesaving if undertaken early in the course of fulminant infections when there is evidence of systemic toxicity.

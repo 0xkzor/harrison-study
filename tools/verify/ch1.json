@@ -1,0 +1,31 @@
+{
+ "chapter": "1",
+ "title": "The Practice of Medicine",
+ "pdf_pages": [
+  44,
+  51
+ ],
+ "printed_pages": [
+  "1",
+  "8"
+ ],
+ "files": [
+  "ch1_01_enduring-values-of-the-medical-profession.md",
+  "ch1_02_the-patient-physician-relationship.md"
+ ],
+ "words_pdf": 9628,
+ "words_book": 9628,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [],
+ "notes": [
+  "p. 1: display-type text kept as its own paragraph: 'The Profession of Medicine PART 1'"
+ ],
+ "joins": 135,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

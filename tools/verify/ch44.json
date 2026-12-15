@@ -1,0 +1,65 @@
+{
+ "chapter": "44",
+ "title": "Approach to the Patient with a Heart Murmur",
+ "pdf_pages": [
+  326,
+  333
+ ],
+ "printed_pages": [
+  "283",
+  "290"
+ ],
+ "files": [
+  "ch44_01_44-approach-to-the-patient-with-a-heart-murmur.md"
+ ],
+ "words_pdf": 8718,
+ "words_book": 8718,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "44-1",
+   "pdf_page": 327,
+   "status": "no-hrules",
+   "cols": 2,
+   "rows": 62,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch44_table44-1.md",
+   "image": "images/ch44_p0327_table44-1.png",
+   "verified": false
+  },
+  {
+   "label": "44-2",
+   "pdf_page": 332,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 9,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch44_table44-2.md",
+   "image": "images/ch44_p0332_table44-2.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "TABLE 44-1 (p. 284) not verified: no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 284: text outside the normal layout kept as its own paragraph: 'Abbreviations: AR, aortic regurgitation; AS, aortic stenosis'",
+  "TABLE 44-2 (p. 289) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []"
+ ],
+ "joins": 89,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

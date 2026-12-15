@@ -1,0 +1,73 @@
+{
+ "chapter": "39",
+ "title": "Dyspnea",
+ "pdf_pages": [
+  310,
+  314
+ ],
+ "printed_pages": [
+  "267",
+  "271"
+ ],
+ "files": [
+  "ch39_01_dyspnea.md",
+  "ch39_02_approach-to-the-patient.md",
+  "ch39_03_treatment.md"
+ ],
+ "words_pdf": 3907,
+ "words_book": 3907,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "39-1",
+   "pdf_page": 311,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 6,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch39_table39-1.md",
+   "image": "images/ch39_p0311_table39-1.png",
+   "verified": true
+  },
+  {
+   "label": "39-2",
+   "pdf_page": 312,
+   "status": "ruled",
+   "cols": 7,
+   "rows": 7,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch39_table39-2.md",
+   "image": "images/ch39_p0312_table39-2.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 268: text outside the normal layout kept as its own paragraph: '<sup>a</sup>This scale has been integrated into the Global I'",
+  "p. 269: display-type text kept as its own paragraph: 'Dyspnea (See Fig. 39-2)'",
+  "p. 269: text outside the normal layout kept as its own paragraph: 'OVERALL For patients with a known prior pulmonary, cardiac, '",
+  "p. 270: text outside the normal layout kept as its own paragraph: 'HISTORY The patient should be asked to describe in their own'",
+  "p. 270: text outside the normal layout kept as its own paragraph: 'PHYSICAL EXAMINATION Initial vital signs might be helpful in'",
+  "p. 270: text outside the normal layout kept as its own paragraph: 'CHEST IMAGING After the history elicitation and the physical'",
+  "p. 271: text outside the normal layout kept as its own paragraph: 'LABORATORY STUDIES Initial laboratory testing should include'",
+  "p. 271: text outside the normal layout kept as its own paragraph: 'DISTINGUISHING CARDIOVASCULAR FROM RESPIRATORY SYSTEM DYSPNE'",
+  "p. 271: display-type text kept as its own paragraph: 'Dyspnea'"
+ ],
+ "joins": 55,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

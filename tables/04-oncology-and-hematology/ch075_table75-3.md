@@ -1,0 +1,25 @@
+<!-- TABLE 75-3, printed p. 516 (PDF p. 559). Grid built automatically from the printed rules (ruled); word check: 0 missing, 0 extra. Picture: images/04-oncology-and-hematology/ch075_p0559_table75-3.png -->
+
+**TABLE 75-3 Screening Recommendations for Asymptomatic Subjects Not Known to Be at Increased Risk for the Target Condition<sup>a</sup>**
+
+| CANCER TYPE | TEST OR PROCEDURE | USPSTF | ACS |
+|---|---|---|---|
+| Breast | Self-examination | “D”<sup>b</sup> (Not in current recommendations; from 2009) | Women, all ages: No specific recommendation |
+|  | Clinical examination | Women ≥40 years: “I” (as a stand-alone without mammography) (Not in current recommendations; from 2009) | Women, all ages: Do not recommend |
+| | Mammography | Women aged 40-74 years: Biennial screening mammography (“B”)<br>Women ≥75 years: “I” | Women 40–44 years: Provide the opportunity to begin annual screening<br>Women 45–54 years: Screen annually<br>Women ≥55 years: Transition to biennial screening or have the opportunity to continue annual screening<br>Women ≥40 should continue screening mammography as long as their overall health is good and they have a life expectancy of 10 years or longer |
+| | Magnetic resonance imaging (MRI) | “I” | Women with >20% lifetime risk of breast cancer: Screen with MRI plus mammography annually<br>Women with 15–20% lifetime risk of breast cancer: Discuss option of MRI plus mammography annually<br>Women with <15% lifetime risk of breast cancer: Do not screen annually with MRI |
+| Cervical | Pap test (cytology) | Women <21 years: “D”<br>Women 21–29 years: Screen with cytology alone every<br>3 years (“A”)<br>Women 30–65 years: Screen with cytology alone every<br>3 years, or with co-testing (HPV testing + cytology) every<br>5 years (two of three options, see HPV test below) (“A”)<br>Women >65 years, with adequate, normal prior Pap screenings: “D”<br>Women after total hysterectomy for noncancerous causes: “D” | Women <21 years: No screening<br>Women 21–29 years: Screen every 3 years<br>Women 30–65 years: Screen with co-testing (HPV testing + cytology) every 5 years or cytology alone every 3 years (see HPV test below)<br>Women >65 years: No screening following adequate negative prior screening<br>Women after total hysterectomy for noncancerous causes: Do not screen |
+|  | HPV test | Women <30 years: Do not use HPV testing for cervical cancer screening | Women <30 years: Do not use HPV testing for cervical cancer screening |
+|  |  | Women 30–65 years: Screen with HPV testing alone or in combination with cytology every 5 years (two of three options, see Pap test above) (“A”) | Women 30–65 years: Preferred approach to screen with HPV and cytology co-testing every 5 years (see Pap test above) |
+|  |  | Women >65 years, with adequate, normal prior Pap screenings: “D” | Women >65 years: No screening following adequate negative prior screening |
+|  |  | Women after total hysterectomy for noncancerous causes: “D” | Women after total hysterectomy for noncancerous causes: Do not screen |
+| Colorectal | Overall | Adults 50–75 years: “A” Screen for colorectal cancer<br>Adults 45–50 years: “B” Screen for colorectal cancer<br>Adults 76–85 years: “C” Selectively offer screening for colorectal cancer; consider the patient’s overall health, prior screening history, and preferences | Adults ≥45–75 years: Screen for colorectal cancer with either a high-sensitivity stool-based test or a structural (visual) examination (≥45 years, qualified recommendation; ≥50 years, strong recommendation).<br>Adults 76–85 years: Individualize screening based on patient preferences, life expectancy, health status, and prior screening history (qualified recommendation).<br>Adults >85 years: Discourage screening (qualified recommendation).<br>Every 5 years |
+|  | Sigmoidoscopy | Every 5 years; modeling suggests improved benefit if performed every 10 years in combination with annual FIT | Adults ≥45 years: Every 5 years |
+|  | Fecal occult blood testing (FOBT) | Every year | Adults ≥45 years: Every year |
+|  | Colonoscopy | Every 10 years | Adults ≥45 years: Every 10 years |
+|  | Fecal DNA testing | At least every 3 years | Adults ≥45 years: Every 3 years |
+|  | Fecal immunochemical testing (FIT) | Every year | Adults ≥45 years: Every year |
+|  | Computed tomography (CT) colonography | Every 5 years | Adults ≥45 years: Every 5 years |
+| Lung | Low-dose CT scan | Adults 50–80 years, with a ≥20 pack-year smoking history, still smoking or have quit within past 15 years, annually: “B”<br>Discontinue once a person has not smoked for 15 years or develops a health problem that substantially limits life expectancy or the ability to have curative lung surgery | Men and women, 50–80 years, with ≥20 pack-year smoking history, current or former smoker, annually: Discuss benefits, limitations, and harms of screening; offer smoking cessation counseling and connection to resources where relevant.<br>Individuals with comorbid conditions that substantially limit life expectancy should not be screened. |
+
+(Continued)

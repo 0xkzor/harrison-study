@@ -1,0 +1,37 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 409: Sexual Dysfunction. Part 2 of 6. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch409_01_male-sexual-dysfunction.md -->
+
+## APPROACH TO THE PATIENT
+
+[p. 3157]
+
+<!-- float -->
+<!-- added: printed in display type outside the running text (p. 3157) -->
+Erectile Dysfunction
+<!-- /float -->
+
+A good physician–patient relationship helps unravel the possible causes of ED, many of which require discussion of personal and sensitive topics. For this reason, a primary care provider is often ideally suited to initiate the evaluation. However, a significant percentage of men experience ED and remain undiagnosed unless specifically questioned about this issue. By far the two most common reasons for underreporting of ED are patient embarrassment and perceptions of physicians’ inattention to the disorder. Once [p. 3158] the topic is initiated by the physician, patients are more willing to discuss their potency issues. A complete medical and sexual history should be taken in an effort to assess whether the cause of ED is organic, psychogenic, or multifactorial (Fig. 409-3).
+
+<!-- float -->
+[p. 3158]
+
+![FIGURE 409-3](../../images/12-endocrinology-and-metabolism/ch409_p3201_fig409-3.png)
+
+FIGURE 409-3 Algorithm for the evaluation and management of patients with erectile dysfunction. PDE, phosphodiesterase.
+
+Description (added): none written. Open the picture to see the figure.
+<!-- /float -->
+
+Both the patient and his sexual partner should be interviewed regarding sexual history. ED should be distinguished from other sexual problems, such as premature ejaculation. Lifestyle factors such as sexual orientation, the patient’s distress from ED, performance anxiety, and details of sexual techniques should be addressed. Validated questionnaires are available to assess ED, including the International Index of Erectile Function (IIEF) and the more easily administered Sexual Health Inventory for Men (SHIM), a validated abridged version of the IIEF. These can assess the severity of ED, measure treatment effectiveness, and guide future management. The initial evaluation of ED begins with a review of the patient’s medical, surgical, sexual, and psychosocial histories. The history should note whether the patient has experienced pelvic trauma, surgery, or radiation. In light of the increasing recognition of the relationship between lower urinary tract symptoms (LUTS/BPH) and ED, it is advisable to evaluate for the presence of associated urinary symptoms. Questions should focus on the onset of symptoms, the presence and duration of partial erections, and the progression of ED. A history of nocturnal or early morning erections may be useful for distinguishing physiologic ED from psychogenic ED. Nocturnal erections occur during rapid eye movement (REM) sleep and require intact neurologic and circulatory systems. Organic causes of ED generally are characterized by a gradual and persistent change in rigidity or the inability to sustain nocturnal, coital, or self-stimulated erections. It is also important to address libido, as decreased sexual drive and ED are sometimes the earliest signs of decreased testosterone levels. It is useful to ask whether the problem is confined to coitus with one partner or also involves other partners; ED not uncommonly arises with new or extramarital sexual relationships. Situational ED, as opposed to consistent ED, suggests psychogenic causes. For men with recalcitrant ED, referral to a mental health professional may promote treatment adherence, reduce performance anxiety, and integrate treatments into a sexual relationship. Ejaculation is much less commonly affected than erection, but questions should be asked about whether ejaculation is normal, premature, delayed, or absent. Relevant risk factors should be identified, such as diabetes mellitus, cardiovascular disease, and neurologic disorders. The patient’s surgical history should be explored with an emphasis on bowel, bladder, prostate, and vascular procedures. A complete drug history, including tobacco, alcohol, marijuana, and illicit drug inquiries, is also important. Social changes that may precipitate ED are also crucial to the evaluation, including health worries, spousal death, divorce, relationship difficulties, and financial concerns.
+
+Because ED commonly involves a host of endothelial cell risk factors, men with ED report higher rates of overt and silent myocardial infarction. Therefore, ED in an otherwise asymptomatic male warrants consideration of other vascular disorders, including coronary disease. It is now widely recognized that ED often precedes the development of symptomatic coronary disease by several years. In addition, several studies now suggest that ED itself is an independent risk factor for the development of CVD even after correcting for other cardiovascular risk factors.
+
+Men who suffer from ED are at high risk for concomitant LUTS from BPH and vice versa. Given that some treatments of one disorder will impact the other, the clinician should consider an assessment of LUTS in any man with ED.
+
+The physical examination is an essential element in the assessment of ED. Signs of hypertension as well as evidence of thyroid, hepatic, hematologic, cardiovascular, or renal diseases should be sought. An assessment should be made of the endocrine and vascular systems, the external genitalia, and the prostate gland. The penis should be palpated carefully along the corpora to detect fibrotic plaques. Reduced testicular size and loss of secondary sexual characteristics are suggestive of hypogonadism. Neurologic examination should include assessment of anal sphincter tone, investigation of the bulbocavernosus reflex, and testing for peripheral neuropathy.
+
+Although hyperprolactinemia is uncommon, a serum prolactin level should be measured in hypogonadal men, as decreased libido and/or ED may be the presenting symptoms of a prolactinoma or another mass lesion of the sella (Chap. 392). The serum testosterone level should be measured, and if it is low, gonadotropins should be measured to determine whether hypogonadism is primary (testicular) or secondary (hypothalamic-pituitary) in origin (Chap. 403). If not performed recently, serum chemistries, hemoglobin A<sub>1c</sub>, and lipid profiles may be of value, as they can yield evidence of diabetes, hyperlipidemia, or other systemic diseases associated with ED.
+
+Additional diagnostic testing is rarely necessary in the evaluation of ED. However, in selected patients, specialized testing may provide insight into pathologic mechanisms of ED and aid in the selection of treatment options. Optional specialized testing includes (1) studies of nocturnal penile tumescence and rigidity, (2) vascular testing (in-office injection of vasoactive substances, penile Doppler ultrasound), (3) neurologic testing (biothesiometry-graded vibratory perception, somatosensory-evoked potentials), and (4) psychological diagnostic tests. The information potentially gained from these procedures must be balanced against their invasiveness, cost, and impact on ultimate treatment outcome.
+
+Clinicians should counsel men with ED who have comorbidities known to negatively affect erectile function that lifestyle modifications, including changes in diet and increased physical activity, improve overall health and can improve ED.

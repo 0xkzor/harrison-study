@@ -1,0 +1,17 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 97: Carcinoma of Unknown Primary. Part 1 of 4. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+
+# 97 Carcinoma of Unknown Primary
+
+[p. 731]
+
+Kanwal Raghav, James L. Abbruzzese
+
+Carcinoma (or cancer) of unknown primary (CUP) is a biopsy-proven malignancy for which the anatomic site of origin remains unidentified after a standardized detailed diagnostic evaluation. CUP is one of the 10 most frequently diagnosed cancers globally, accounting for 3–5% of all malignancies. Most investigators limit CUP to epithelial or undifferentiated cancers and do not include lymphomas, metastatic melanomas, and metastatic sarcomas because these cancers have specific histology and stage-based management guidelines, even in the absence of a primary site. CUP can occur in patients of all age groups including adolescents and young adults.
+
+The emergence of sophisticated imaging, robust immunohistochemistry (IHC), and genomic and proteomic tools has challenged the “unknown” designation. Additionally, effective targeted therapies in several cancers and tissue-agnostic biomarker-driven therapies have endorsed a change in paradigm from empiricism to a personalized approach to CUP management. The reasons cancers present as CUP remain unclear. One hypothesis is that the primary tumor either regresses after seeding the metastasis or remains so small that it is not detected. It is possible that CUP falls on the continuum of cancer presentation where the primary has been contained or eliminated by the natural body defenses, including the immune system. Alternatively, CUP may represent a specific malignant event that results in an increase in metastatic spread or survival relative to the primary. Whether the CUP metastases truly define a clone that is genetically and phenotypically unique to this diagnosis remains to be determined.
+
+Since liver is a common site of CUP presentation, intrahepatic cholangiocarcinoma (ICC) can be often misdiagnosed as CUP. Of note, the incidence of ICC is increasing, whereas at the same time, that of CUP is declining. Improvements in diagnostic technologies including next-generation sequencing and other molecular techniques and awareness among clinicians to differentiate the two are possibly contributing to an increased recognition and incidence of ICC.
+
+## CUP BIOLOGY
+
+Studies looking for unique signature abnormalities in CUP tumors have not been positive. Abnormalities in chromosomes 1 and 12 and other complex cytogenetic abnormalities have been reported. Aneuploidy has been described in 70% of CUP patients with metastatic adenocarcinoma or undifferentiated carcinoma. The overexpression of various genes, including RAS, BCL2 (40%), HER2 (11%), and P53 (26–53%), has been identified in CUP samples, but they are found in many other malignancies. The extent of angiogenesis in CUP relative to that in metastases from known primaries has also been evaluated, but no consistent findings have emerged. Although current comprehensive genomic profiling efforts may help identify targeted therapeutic approaches to improve outcomes for this disease as discussed below, they have failed thus far to reveal a distinct molecular signature. More comprehensive and integrated multiomic efforts are needed to provide insights into CUP biology through recognition of molecular aberrations that specifically drive metastatic growth.

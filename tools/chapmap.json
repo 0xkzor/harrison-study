@@ -1,0 +1,8521 @@
+{
+ "pages_scanned": [
+  1,
+  4273,
+  4273
+ ],
+ "chapters": [
+  {
+   "number": "1",
+   "y": 64.1,
+   "x": 69.3,
+   "title": "The Practice of Medicine",
+   "pdf_page": 44,
+   "printed": "1",
+   "first_pdf_page": 44,
+   "last_pdf_page": 51,
+   "title_outline": "The Practice of Medicine"
+  },
+  {
+   "number": "2",
+   "y": 30.4,
+   "x": 319.8,
+   "title": "Promoting Good Health",
+   "pdf_page": 51,
+   "printed": "8",
+   "first_pdf_page": 51,
+   "last_pdf_page": 57,
+   "title_outline": "Promoting Good Health"
+  },
+  {
+   "number": "3",
+   "y": 29.9,
+   "x": 54.3,
+   "title": "Vaccine Opposition and Hesitancy",
+   "pdf_page": 57,
+   "printed": "14",
+   "first_pdf_page": 57,
+   "last_pdf_page": 63,
+   "title_outline": "Vaccine Opposition and Hesitancy"
+  },
+  {
+   "number": "4",
+   "y": 509.1,
+   "x": 54.3,
+   "title": "Decision-Making in Clinical Medicine",
+   "pdf_page": 63,
+   "printed": "20",
+   "first_pdf_page": 63,
+   "last_pdf_page": 72,
+   "title_outline": "Decision-Making in Clinical Medicine"
+  },
+  {
+   "number": "5",
+   "y": 30.5,
+   "x": 334.8,
+   "title": "Precision Medicine and Clinical Care",
+   "pdf_page": 72,
+   "printed": "29",
+   "first_pdf_page": 72,
+   "last_pdf_page": 80,
+   "title_outline": "Precision Medicine and Clinical Care"
+  },
+  {
+   "number": "6",
+   "y": 29.9,
+   "x": 69.3,
+   "title": "Screening and Prevention of Disease",
+   "pdf_page": 80,
+   "printed": "37",
+   "first_pdf_page": 80,
+   "last_pdf_page": 85,
+   "title_outline": "Screening and Prevention of Disease"
+  },
+  {
+   "number": "7",
+   "y": 29.9,
+   "x": 54.3,
+   "title": "The Safety and Quality of Health Care",
+   "pdf_page": 85,
+   "printed": "42",
+   "first_pdf_page": 85,
+   "last_pdf_page": 89,
+   "title_outline": "The Safety and Quality of Health Care"
+  },
+  {
+   "number": "8",
+   "y": 29.9,
+   "x": 54.3,
+   "title": "The Value of the Physical Examination in Modern Medicine",
+   "pdf_page": 89,
+   "printed": "46",
+   "first_pdf_page": 89,
+   "last_pdf_page": 95,
+   "title_outline": "The Value of the Physical Examination in Modern Medicine"
+  },
+  {
+   "number": "9",
+   "y": 29.9,
+   "x": 54.3,
+   "title": "Physician Well-Being",
+   "pdf_page": 95,
+   "printed": "52",
+   "first_pdf_page": 95,
+   "last_pdf_page": 99,
+   "title_outline": "Physician Well-Being"
+  },
+  {
+   "number": "10",
+   "y": 29.9,
+   "x": 47.3,
+   "title": "Diagnosis: Reducing Errors and Improving Quality",
+   "pdf_page": 99,
+   "printed": "56",
+   "first_pdf_page": 99,
+   "last_pdf_page": 104,
+   "title_outline": "Diagnosis: Reducing Errors and Improving Quality"
+  },
+  {
+   "number": "11",
+   "y": 29.9,
+   "x": 62.3,
+   "title": "Racial and Ethnic Disparities in Health Care",
+   "pdf_page": 104,
+   "printed": "61",
+   "first_pdf_page": 104,
+   "last_pdf_page": 113,
+   "title_outline": "Racial and Ethnic Disparities in Health Care"
+  },
+  {
+   "number": "12",
+   "y": 467.1,
+   "x": 47.3,
+   "title": "Ethical Issues in Clinical Medicine",
+   "pdf_page": 113,
+   "printed": "70",
+   "first_pdf_page": 113,
+   "last_pdf_page": 117,
+   "title_outline": "Ethical Issues in Clinical Medicine"
+  },
+  {
+   "number": "13",
+   "y": 594.2,
+   "x": 312.8,
+   "title": "Palliative and End-of-Life Care",
+   "pdf_page": 117,
+   "printed": "74",
+   "first_pdf_page": 117,
+   "last_pdf_page": 136,
+   "title_outline": "Palliative and End-of-Life Care"
+  },
+  {
+   "number": "14",
+   "y": 97.4,
+   "x": 62.3,
+   "title": "Pain: Pathophysiology and Management",
+   "pdf_page": 136,
+   "printed": "93",
+   "first_pdf_page": 136,
+   "last_pdf_page": 145,
+   "title_outline": "Pain: Pathophysiology and Management"
+  },
+  {
+   "number": "15",
+   "y": 29.9,
+   "x": 47.3,
+   "title": "Chest Discomfort",
+   "pdf_page": 145,
+   "printed": "102",
+   "first_pdf_page": 145,
+   "last_pdf_page": 152,
+   "title_outline": "Chest Discomfort"
+  },
+  {
+   "number": "16",
+   "y": 331.9,
+   "x": 327.8,
+   "title": "Abdominal Pain",
+   "pdf_page": 152,
+   "printed": "109",
+   "first_pdf_page": 152,
+   "last_pdf_page": 156,
+   "title_outline": "Abdominal Pain"
+  },
+  {
+   "number": "17",
+   "y": 30.6,
+   "x": 327.8,
+   "title": "Headache",
+   "pdf_page": 156,
+   "printed": "113",
+   "first_pdf_page": 156,
+   "last_pdf_page": 161,
+   "title_outline": "Headache"
+  },
+  {
+   "number": "18",
+   "y": 29.9,
+   "x": 47.3,
+   "title": "Low Back Pain",
+   "pdf_page": 161,
+   "printed": "118",
+   "first_pdf_page": 161,
+   "last_pdf_page": 172,
+   "title_outline": "Low Back Pain"
+  },
+  {
+   "number": "19",
+   "y": 29.9,
+   "x": 62.3,
+   "title": "Neck Pain",
+   "pdf_page": 172,
+   "printed": "129",
+   "first_pdf_page": 172,
+   "last_pdf_page": 176,
+   "title_outline": "Neck Pain"
+  },
+  {
+   "number": "20",
+   "y": 529.2,
+   "x": 327.8,
+   "title": "Fever",
+   "pdf_page": 176,
+   "printed": "133",
+   "first_pdf_page": 176,
+   "last_pdf_page": 180,
+   "title_outline": "Fever"
+  },
+  {
+   "number": "21",
+   "y": 343.1,
+   "x": 62.3,
+   "title": "Fever and Rash",
+   "pdf_page": 180,
+   "printed": "137",
+   "first_pdf_page": 180,
+   "last_pdf_page": 192,
+   "title_outline": "Fever and Rash"
+  },
+  {
+   "number": "22",
+   "y": 251.8,
+   "x": 62.3,
+   "title": "Fever of Unknown Origin",
+   "pdf_page": 192,
+   "printed": "149",
+   "first_pdf_page": 192,
+   "last_pdf_page": 198,
+   "title_outline": "Fever of Unknown Origin"
+  },
+  {
+   "number": "23",
+   "y": 381.7,
+   "x": 327.8,
+   "title": "Syncope",
+   "pdf_page": 198,
+   "printed": "155",
+   "first_pdf_page": 198,
+   "last_pdf_page": 205,
+   "title_outline": "Syncope"
+  },
+  {
+   "number": "24",
+   "y": 360.1,
+   "x": 47.3,
+   "title": "Dizziness and Vertigo",
+   "pdf_page": 205,
+   "printed": "162",
+   "first_pdf_page": 205,
+   "last_pdf_page": 208,
+   "title_outline": "Dizziness and Vertigo"
+  },
+  {
+   "number": "25",
+   "y": 453.6,
+   "x": 327.8,
+   "title": "Fatigue",
+   "pdf_page": 208,
+   "printed": "165",
+   "first_pdf_page": 208,
+   "last_pdf_page": 211,
+   "title_outline": "Fatigue"
+  },
+  {
+   "number": "26",
+   "y": 456.8,
+   "x": 47.3,
+   "title": "Neurologic Causes of Weakness and Paralysis",
+   "pdf_page": 211,
+   "printed": "168",
+   "first_pdf_page": 211,
+   "last_pdf_page": 215,
+   "title_outline": "Neurologic Causes of Weakness and Paralysis"
+  },
+  {
+   "number": "27",
+   "y": 312.0,
+   "x": 47.3,
+   "title": "Numbness, Tingling, and Sensory Loss",
+   "pdf_page": 215,
+   "printed": "172",
+   "first_pdf_page": 215,
+   "last_pdf_page": 220,
+   "title_outline": "Numbness, Tingling, and Sensory Loss"
+  },
+  {
+   "number": "28",
+   "y": 29.9,
+   "x": 62.3,
+   "title": "Gait Disorders, Imbalance, and Falls",
+   "pdf_page": 220,
+   "printed": "177",
+   "first_pdf_page": 220,
+   "last_pdf_page": 224,
+   "title_outline": "Gait Disorders, Imbalance, and Falls"
+  },
+  {
+   "number": "29",
+   "y": 466.6,
+   "x": 327.8,
+   "title": "Confusion and Delirium",
+   "pdf_page": 224,
+   "printed": "181",
+   "first_pdf_page": 224,
+   "last_pdf_page": 229,
+   "title_outline": "Confusion and Delirium"
+  },
+  {
+   "number": "30",
+   "y": 460.6,
+   "x": 313.0,
+   "title": "Coma",
+   "pdf_page": 229,
+   "printed": "186",
+   "first_pdf_page": 229,
+   "last_pdf_page": 236,
+   "title_outline": "Coma"
+  },
+  {
+   "number": "31",
+   "y": 429.6,
+   "x": 62.3,
+   "title": "Dementia",
+   "pdf_page": 236,
+   "printed": "193",
+   "first_pdf_page": 236,
+   "last_pdf_page": 243,
+   "title_outline": "Dementia"
+  },
+  {
+   "number": "32",
+   "y": 29.8,
+   "x": 313.0,
+   "title": "Aphasia, Memory Loss, and Other Cognitive Disorders",
+   "pdf_page": 243,
+   "printed": "200",
+   "first_pdf_page": 243,
+   "last_pdf_page": 252,
+   "title_outline": "Aphasia, Memory Loss, and Other Cognitive Disorders"
+  },
+  {
+   "number": "33",
+   "y": 371.6,
+   "x": 327.8,
+   "title": "Sleep Disorders",
+   "pdf_page": 252,
+   "printed": "209",
+   "first_pdf_page": 252,
+   "last_pdf_page": 263,
+   "title_outline": "Sleep Disorders"
+  },
+  {
+   "number": "34",
+   "y": 526.2,
+   "x": 47.3,
+   "title": "Disorders of the Eye",
+   "pdf_page": 263,
+   "printed": "220",
+   "first_pdf_page": 263,
+   "last_pdf_page": 280,
+   "title_outline": "Disorders of the Eye"
+  },
+  {
+   "number": "35",
+   "y": 562.3,
+   "x": 62.3,
+   "title": "Disorders of Smell and Taste",
+   "pdf_page": 280,
+   "printed": "237",
+   "first_pdf_page": 280,
+   "last_pdf_page": 287,
+   "title_outline": "Disorders of Smell and Taste"
+  },
+  {
+   "number": "36",
+   "y": 591.6,
+   "x": 47.3,
+   "title": "Disorders of Hearing",
+   "pdf_page": 287,
+   "printed": "244",
+   "first_pdf_page": 287,
+   "last_pdf_page": 295,
+   "title_outline": "Disorders of Hearing"
+  },
+  {
+   "number": "37",
+   "y": 570.4,
+   "x": 47.3,
+   "title": "Upper Respiratory Symptoms, Including Earache, Sinus Symptoms, and Sore Throat",
+   "pdf_page": 295,
+   "printed": "252",
+   "first_pdf_page": 295,
+   "last_pdf_page": 303,
+   "title_outline": "Upper Respiratory Symptoms, Including Earache, Sinus Symptoms, and Sore Throat"
+  },
+  {
+   "number": "38",
+   "y": 603.5,
+   "x": 47.3,
+   "title": "Oral Manifestations of Disease",
+   "pdf_page": 303,
+   "printed": "260",
+   "first_pdf_page": 303,
+   "last_pdf_page": 310,
+   "title_outline": "Oral Manifestations of Disease"
+  },
+  {
+   "number": "39",
+   "y": 73.7,
+   "x": 327.8,
+   "title": "Dyspnea",
+   "pdf_page": 310,
+   "printed": "267",
+   "first_pdf_page": 310,
+   "last_pdf_page": 315,
+   "title_outline": "Dyspnea"
+  },
+  {
+   "number": "40",
+   "y": 29.9,
+   "x": 47.3,
+   "title": "Cough",
+   "pdf_page": 315,
+   "printed": "272",
+   "first_pdf_page": 315,
+   "last_pdf_page": 317,
+   "title_outline": "Cough"
+  },
+  {
+   "number": "41",
+   "y": 30.6,
+   "x": 312.8,
+   "title": "Hemoptysis",
+   "pdf_page": 317,
+   "printed": "274",
+   "first_pdf_page": 317,
+   "last_pdf_page": 319,
+   "title_outline": "Hemoptysis"
+  },
+  {
+   "number": "42",
+   "y": 360.1,
+   "x": 312.8,
+   "title": "Hypoxia and Cyanosis",
+   "pdf_page": 319,
+   "printed": "276",
+   "first_pdf_page": 319,
+   "last_pdf_page": 322,
+   "title_outline": "Hypoxia and Cyanosis"
+  },
+  {
+   "number": "43",
+   "y": 256.6,
+   "x": 327.8,
+   "title": "Edema",
+   "pdf_page": 322,
+   "printed": "279",
+   "first_pdf_page": 322,
+   "last_pdf_page": 326,
+   "title_outline": "Edema"
+  },
+  {
+   "number": "44",
+   "y": 29.9,
+   "x": 62.3,
+   "title": "Approach to the Patient with a Heart Murmur",
+   "pdf_page": 326,
+   "printed": "283",
+   "first_pdf_page": 326,
+   "last_pdf_page": 334,
+   "title_outline": "Approach to the Patient with a Heart Murmur"
+  },
+  {
+   "number": "45",
+   "y": 29.9,
+   "x": 62.3,
+   "title": "Palpitations",
+   "pdf_page": 334,
+   "printed": "291",
+   "first_pdf_page": 334,
+   "last_pdf_page": 334,
+   "title_outline": "Palpitations"
+  },
+  {
+   "number": "46",
+   "y": 611.1,
+   "x": 327.8,
+   "title": "Exercise Intolerance",
+   "pdf_page": 334,
+   "printed": "291",
+   "first_pdf_page": 334,
+   "last_pdf_page": 336,
+   "title_outline": "Exercise Intolerance"
+  },
+  {
+   "number": "47",
+   "y": 276.0,
+   "x": 62.3,
+   "title": "Dysphagia",
+   "pdf_page": 336,
+   "printed": "293",
+   "first_pdf_page": 336,
+   "last_pdf_page": 339,
+   "title_outline": "Dysphagia"
+  },
+  {
+   "number": "48",
+   "y": 614.3,
+   "x": 312.8,
+   "title": "Nausea, Vomiting, and Indigestion",
+   "pdf_page": 339,
+   "printed": "296",
+   "first_pdf_page": 339,
+   "last_pdf_page": 345,
+   "title_outline": "Nausea, Vomiting, and Indigestion"
+  },
+  {
+   "number": "49",
+   "y": 425.8,
+   "x": 312.8,
+   "title": "Diarrhea and Constipation",
+   "pdf_page": 345,
+   "printed": "302",
+   "first_pdf_page": 345,
+   "last_pdf_page": 357,
+   "title_outline": "Diarrhea and Constipation"
+  },
+  {
+   "number": "50",
+   "y": 603.3,
+   "x": 312.8,
+   "title": "Unintentional Weight Loss",
+   "pdf_page": 357,
+   "printed": "314",
+   "first_pdf_page": 357,
+   "last_pdf_page": 359,
+   "title_outline": "Unintentional Weight Loss"
+  },
+  {
+   "number": "51",
+   "y": 520.4,
+   "x": 312.8,
+   "title": "Gastrointestinal Bleeding",
+   "pdf_page": 359,
+   "printed": "316",
+   "first_pdf_page": 359,
+   "last_pdf_page": 363,
+   "title_outline": "Gastrointestinal Bleeding"
+  },
+  {
+   "number": "52",
+   "y": 246.1,
+   "x": 312.8,
+   "title": "Jaundice",
+   "pdf_page": 363,
+   "printed": "320",
+   "first_pdf_page": 363,
+   "last_pdf_page": 369,
+   "title_outline": "Jaundice"
+  },
+  {
+   "number": "53",
+   "y": 29.9,
+   "x": 312.8,
+   "title": "Abdominal Swelling and Ascites",
+   "pdf_page": 369,
+   "printed": "326",
+   "first_pdf_page": 369,
+   "last_pdf_page": 373,
+   "title_outline": "Abdominal Swelling and Ascites"
+  },
+  {
+   "number": "54",
+   "y": 78.9,
+   "x": 312.8,
+   "title": "Interstitial Cystitis/ Bladder Pain Syndrome",
+   "pdf_page": 373,
+   "printed": "330",
+   "first_pdf_page": 373,
+   "last_pdf_page": 380,
+   "title_outline": "Interstitial Cystitis/Bladder Pain Syndrome"
+  },
+  {
+   "number": "55",
+   "y": 308.6,
+   "x": 62.3,
+   "title": "Azotemia and Urinary Abnormalities",
+   "pdf_page": 380,
+   "printed": "337",
+   "first_pdf_page": 380,
+   "last_pdf_page": 387,
+   "title_outline": "Azotemia and Urinary Abnormalities"
+  },
+  {
+   "number": "56",
+   "y": 531.4,
+   "x": 47.3,
+   "title": "Fluid and Electrolyte Disturbances",
+   "pdf_page": 387,
+   "printed": "344",
+   "first_pdf_page": 387,
+   "last_pdf_page": 405,
+   "title_outline": "Fluid and Electrolyte Disturbances"
+  },
+  {
+   "number": "57",
+   "y": 29.9,
+   "x": 47.3,
+   "title": "Hypercalcemia and Hypocalcemia",
+   "pdf_page": 405,
+   "printed": "362",
+   "first_pdf_page": 405,
+   "last_pdf_page": 409,
+   "title_outline": "Hypercalcemia and Hypocalcemia"
+  },
+  {
+   "number": "58",
+   "y": 477.6,
+   "x": 312.8,
+   "title": "Acidosis and Alkalosis",
+   "pdf_page": 409,
+   "printed": "366",
+   "first_pdf_page": 409,
+   "last_pdf_page": 420,
+   "title_outline": "Acidosis and Alkalosis"
+  },
+  {
+   "number": "59",
+   "y": 286.7,
+   "x": 62.3,
+   "title": "Approach to the Patient with a Skin Disorder",
+   "pdf_page": 420,
+   "printed": "377",
+   "first_pdf_page": 420,
+   "last_pdf_page": 425,
+   "title_outline": "Approach to the Patient with a Skin Disorder"
+  },
+  {
+   "number": "60",
+   "y": 370.7,
+   "x": 312.8,
+   "title": "Eczema, Psoriasis, Cutaneous Infections, Acne, and Other Common Skin Disorders",
+   "pdf_page": 425,
+   "printed": "382",
+   "first_pdf_page": 425,
+   "last_pdf_page": 435,
+   "title_outline": "Eczema, Psoriasis, Cutaneous Infections, Acne, and Other Common Skin Disorders"
+  },
+  {
+   "number": "61",
+   "y": 186.2,
+   "x": 47.3,
+   "title": "Skin Manifestations of Internal Disease",
+   "pdf_page": 435,
+   "printed": "392",
+   "first_pdf_page": 435,
+   "last_pdf_page": 452,
+   "title_outline": "Skin Manifestations of Internal Disease"
+  },
+  {
+   "number": "62",
+   "y": 30.1,
+   "x": 327.8,
+   "title": "Immunologically Mediated Skin Diseases",
+   "pdf_page": 452,
+   "printed": "409",
+   "first_pdf_page": 452,
+   "last_pdf_page": 459,
+   "title_outline": "Immunologically Mediated Skin Diseases"
+  },
+  {
+   "number": "63",
+   "y": 429.6,
+   "x": 312.8,
+   "title": "Cutaneous Drug Reactions",
+   "pdf_page": 459,
+   "printed": "416",
+   "first_pdf_page": 459,
+   "last_pdf_page": 472,
+   "title_outline": "Cutaneous Drug Reactions"
+  },
+  {
+   "number": "64",
+   "y": 574.6,
+   "x": 62.3,
+   "title": "Photosensitivity and Other Reactions to Sunlight",
+   "pdf_page": 472,
+   "printed": "429",
+   "first_pdf_page": 472,
+   "last_pdf_page": 480,
+   "title_outline": "Photosensitivity and Other Reactions to Sunlight"
+  },
+  {
+   "number": "65",
+   "y": 63.2,
+   "x": 62.3,
+   "title": "Interpreting Peripheral Blood Smears",
+   "pdf_page": 480,
+   "printed": "437",
+   "first_pdf_page": 480,
+   "last_pdf_page": 486,
+   "title_outline": "Interpreting Peripheral Blood Smears"
+  },
+  {
+   "number": "66",
+   "y": 30.6,
+   "x": 327.8,
+   "title": "Anemia and Polycythemia",
+   "pdf_page": 486,
+   "printed": "443",
+   "first_pdf_page": 486,
+   "last_pdf_page": 496,
+   "title_outline": "Anemia and Polycythemia"
+  },
+  {
+   "number": "67",
+   "y": 31.1,
+   "x": 62.3,
+   "title": "Disorders of Granulocytes and Monocytes",
+   "pdf_page": 496,
+   "printed": "453",
+   "first_pdf_page": 496,
+   "last_pdf_page": 507,
+   "title_outline": "Disorders of Granulocytes and Monocytes"
+  },
+  {
+   "number": "68",
+   "y": 30.1,
+   "x": 47.3,
+   "title": "Primary and Secondary Hemophagocytic Lymphohistiocytosis",
+   "pdf_page": 507,
+   "printed": "464",
+   "first_pdf_page": 507,
+   "last_pdf_page": 512,
+   "title_outline": "Primary and Secondary Hemophagocytic Lymphohistiocytosis"
+  },
+  {
+   "number": "69",
+   "y": 461.4,
+   "x": 327.8,
+   "title": "Bleeding and Thrombosis",
+   "pdf_page": 512,
+   "printed": "469",
+   "first_pdf_page": 512,
+   "last_pdf_page": 519,
+   "title_outline": "Bleeding and Thrombosis"
+  },
+  {
+   "number": "70",
+   "y": 613.6,
+   "x": 47.3,
+   "title": "Enlargement of Lymph Nodes and Spleen",
+   "pdf_page": 519,
+   "printed": "476",
+   "first_pdf_page": 519,
+   "last_pdf_page": 526,
+   "title_outline": "Enlargement of Lymph Nodes and Spleen"
+  },
+  {
+   "number": "71",
+   "y": 64.1,
+   "x": 62.3,
+   "title": "Principles of Clinical Pharmacology",
+   "pdf_page": 526,
+   "printed": "483",
+   "first_pdf_page": 526,
+   "last_pdf_page": 534,
+   "title_outline": "Principles of Clinical Pharmacology"
+  },
+  {
+   "number": "72",
+   "y": 184.6,
+   "x": 62.3,
+   "title": "Pharmacogenomics",
+   "pdf_page": 534,
+   "printed": "491",
+   "first_pdf_page": 534,
+   "last_pdf_page": 540,
+   "title_outline": "Pharmacogenomics"
+  },
+  {
+   "number": "73",
+   "y": 97.5,
+   "x": 62.3,
+   "title": "Approach to the Patient with Cancer",
+   "pdf_page": 540,
+   "printed": "497",
+   "first_pdf_page": 540,
+   "last_pdf_page": 549,
+   "title_outline": "Approach to the Patient with Cancer"
+  },
+  {
+   "number": "74",
+   "y": 29.9,
+   "x": 47.3,
+   "title": "Symptom Control in Patients with Cancer",
+   "pdf_page": 549,
+   "printed": "506",
+   "first_pdf_page": 549,
+   "last_pdf_page": 554,
+   "title_outline": "Symptom Control in Patients with Cancer"
+  },
+  {
+   "number": "75",
+   "y": 29.9,
+   "x": 62.3,
+   "title": "Prevention and Early Detection of Cancer",
+   "pdf_page": 554,
+   "printed": "511",
+   "first_pdf_page": 554,
+   "last_pdf_page": 562,
+   "title_outline": "Prevention and Early Detection of Cancer"
+  },
+  {
+   "number": "76",
+   "y": 243.6,
+   "x": 62.3,
+   "title": "Cancer Genetics",
+   "pdf_page": 562,
+   "printed": "519",
+   "first_pdf_page": 562,
+   "last_pdf_page": 571,
+   "title_outline": "Cancer Genetics"
+  },
+  {
+   "number": "77",
+   "y": 591.1,
+   "x": 47.3,
+   "title": "Cancer Cell Biology",
+   "pdf_page": 571,
+   "printed": "528",
+   "first_pdf_page": 571,
+   "last_pdf_page": 594,
+   "title_outline": "Cancer Cell Biology"
+  },
+  {
+   "number": "78",
+   "y": 552.1,
+   "x": 327.8,
+   "title": "Principles of Cancer Treatment",
+   "pdf_page": 594,
+   "printed": "551",
+   "first_pdf_page": 594,
+   "last_pdf_page": 619,
+   "title_outline": "Principles of Cancer Treatment"
+  },
+  {
+   "number": "79",
+   "y": 497.1,
+   "x": 312.8,
+   "title": "Infections in Patients with Cancer",
+   "pdf_page": 619,
+   "printed": "576",
+   "first_pdf_page": 619,
+   "last_pdf_page": 628,
+   "title_outline": "Infections in Patients with Cancer"
+  },
+  {
+   "number": "80",
+   "y": 30.1,
+   "x": 327.9,
+   "title": "Oncologic Emergencies",
+   "pdf_page": 628,
+   "printed": "585",
+   "first_pdf_page": 628,
+   "last_pdf_page": 641,
+   "title_outline": "Oncologic Emergencies"
+  },
+  {
+   "number": "81",
+   "y": 532.6,
+   "x": 47.3,
+   "title": "Cancer of the Skin",
+   "pdf_page": 641,
+   "printed": "598",
+   "first_pdf_page": 641,
+   "last_pdf_page": 653,
+   "title_outline": "Cancer of the Skin"
+  },
+  {
+   "number": "82",
+   "y": 601.5,
+   "x": 47.3,
+   "title": "Head and Neck Cancer",
+   "pdf_page": 653,
+   "printed": "610",
+   "first_pdf_page": 653,
+   "last_pdf_page": 657,
+   "title_outline": "Head and Neck Cancer"
+  },
+  {
+   "number": "83",
+   "y": 401.6,
+   "x": 312.8,
+   "title": "Neoplasms of the Lung",
+   "pdf_page": 657,
+   "printed": "614",
+   "first_pdf_page": 657,
+   "last_pdf_page": 675,
+   "title_outline": "Neoplasms of the Lung"
+  },
+  {
+   "number": "84",
+   "y": 383.6,
+   "x": 312.8,
+   "title": "Breast Cancer",
+   "pdf_page": 675,
+   "printed": "632",
+   "first_pdf_page": 675,
+   "last_pdf_page": 684,
+   "title_outline": "Breast Cancer"
+  },
+  {
+   "number": "85",
+   "y": 460.6,
+   "x": 327.8,
+   "title": "Upper Gastrointestinal Tract Cancers",
+   "pdf_page": 684,
+   "printed": "641",
+   "first_pdf_page": 684,
+   "last_pdf_page": 696,
+   "title_outline": "Upper Gastrointestinal Tract Cancers"
+  },
+  {
+   "number": "86",
+   "y": 386.2,
+   "x": 62.3,
+   "title": "Colorectal Cancer",
+   "pdf_page": 696,
+   "printed": "653",
+   "first_pdf_page": 696,
+   "last_pdf_page": 702,
+   "title_outline": "Colorectal Cancer"
+  },
+  {
+   "number": "87",
+   "y": 251.1,
+   "x": 327.8,
+   "title": "Tumors of the Liver and Biliary Tree",
+   "pdf_page": 702,
+   "printed": "659",
+   "first_pdf_page": 702,
+   "last_pdf_page": 714,
+   "title_outline": "Tumors of the Liver and Biliary Tree"
+  },
+  {
+   "number": "88",
+   "y": 29.9,
+   "x": 62.3,
+   "title": "Pancreatic Cancer",
+   "pdf_page": 714,
+   "printed": "671",
+   "first_pdf_page": 714,
+   "last_pdf_page": 719,
+   "title_outline": "Pancreatic Cancer"
+  },
+  {
+   "number": "89",
+   "y": 329.5,
+   "x": 312.8,
+   "title": "Gastrointestinal Neuroendocrine Tumors",
+   "pdf_page": 719,
+   "printed": "676",
+   "first_pdf_page": 719,
+   "last_pdf_page": 730,
+   "title_outline": "Gastrointestinal Neuroendocrine Tumors"
+  },
+  {
+   "number": "90",
+   "y": 369.8,
+   "x": 62.3,
+   "title": "Renal Cell Carcinoma",
+   "pdf_page": 730,
+   "printed": "687",
+   "first_pdf_page": 730,
+   "last_pdf_page": 733,
+   "title_outline": "Renal Cell Carcinoma"
+  },
+  {
+   "number": "91",
+   "y": 290.6,
+   "x": 312.8,
+   "title": "Cancer of the Bladder and Urinary Tract",
+   "pdf_page": 733,
+   "printed": "690",
+   "first_pdf_page": 733,
+   "last_pdf_page": 738,
+   "title_outline": "Cancer of the Bladder and Urinary Tract"
+  },
+  {
+   "number": "92",
+   "y": 208.6,
+   "x": 62.3,
+   "title": "Benign and Malignant Diseases of the Prostate",
+   "pdf_page": 738,
+   "printed": "695",
+   "first_pdf_page": 738,
+   "last_pdf_page": 747,
+   "title_outline": "Benign and Malignant Diseases of the Prostate"
+  },
+  {
+   "number": "93",
+   "y": 292.6,
+   "x": 312.8,
+   "title": "Testicular Cancer",
+   "pdf_page": 747,
+   "printed": "704",
+   "first_pdf_page": 747,
+   "last_pdf_page": 752,
+   "title_outline": "Testicular Cancer"
+  },
+  {
+   "number": "94",
+   "y": 510.6,
+   "x": 327.8,
+   "title": "Gynecologic Malignancies",
+   "pdf_page": 752,
+   "printed": "709",
+   "first_pdf_page": 752,
+   "last_pdf_page": 759,
+   "title_outline": "Gynecologic Malignancies"
+  },
+  {
+   "number": "95",
+   "y": 29.9,
+   "x": 47.3,
+   "title": "Primary and Metastatic Tumors of the Nervous System",
+   "pdf_page": 759,
+   "printed": "716",
+   "first_pdf_page": 759,
+   "last_pdf_page": 770,
+   "title_outline": "Primary and Metastatic Tumors of the Nervous System"
+  },
+  {
+   "number": "96",
+   "y": 261.6,
+   "x": 62.3,
+   "title": "Soft Tissue and Bone Sarcomas and Bone Metastases",
+   "pdf_page": 770,
+   "printed": "727",
+   "first_pdf_page": 770,
+   "last_pdf_page": 774,
+   "title_outline": "Soft Tissue and Bone Sarcomas and Bone Metastases"
+  },
+  {
+   "number": "97",
+   "y": 614.6,
+   "x": 62.3,
+   "title": "Carcinoma of Unknown Primary",
+   "pdf_page": 774,
+   "printed": "731",
+   "first_pdf_page": 774,
+   "last_pdf_page": 779,
+   "title_outline": "Carcinoma of Unknown Primary"
+  },
+  {
+   "number": "98",
+   "y": 460.6,
+   "x": 47.3,
+   "title": "Paraneoplastic Syndromes: Endocrinologic/Hematologic",
+   "pdf_page": 779,
+   "printed": "736",
+   "first_pdf_page": 779,
+   "last_pdf_page": 786,
+   "title_outline": "Paraneoplastic Syndromes: Endocrinologic/Hematologic"
+  },
+  {
+   "number": "99",
+   "y": 29.9,
+   "x": 62.3,
+   "title": "Paraneoplastic Neurologic Syndromes and Autoimmune Encephalitis",
+   "pdf_page": 786,
+   "printed": "743",
+   "first_pdf_page": 786,
+   "last_pdf_page": 795,
+   "title_outline": "Paraneoplastic Neurologic Syndromes and Autoimmune Encephalitis"
+  },
+  {
+   "number": "100",
+   "y": 302.6,
+   "x": 40.4,
+   "title": "Cancer Survivorship and the Long-Term Impact of Cancer and Its Treatment",
+   "pdf_page": 795,
+   "printed": "752",
+   "first_pdf_page": 795,
+   "last_pdf_page": 801,
+   "title_outline": "Cancer Survivorship and the Long-Term Impact of Cancer and Its Treatment"
+  },
+  {
+   "number": "101",
+   "y": 215.3,
+   "x": 305.9,
+   "title": "Hematopoietic Stem Cells",
+   "pdf_page": 801,
+   "printed": "758",
+   "first_pdf_page": 801,
+   "last_pdf_page": 805,
+   "title_outline": "Hematopoietic Stem Cells"
+  },
+  {
+   "number": "102",
+   "y": 423.6,
+   "x": 40.4,
+   "title": "Iron Deficiency and Other Acquired Anemias Due to Decreased Erythrocyte Production",
+   "pdf_page": 805,
+   "printed": "762",
+   "first_pdf_page": 805,
+   "last_pdf_page": 812,
+   "title_outline": "Iron Deficiency and Other Acquired Anemias Due to Decreased Erythrocyte Production"
+  },
+  {
+   "number": "103",
+   "y": 444.1,
+   "x": 320.9,
+   "title": "Disorders of Hemoglobin",
+   "pdf_page": 812,
+   "printed": "769",
+   "first_pdf_page": 812,
+   "last_pdf_page": 823,
+   "title_outline": "Disorders of Hemoglobin"
+  },
+  {
+   "number": "104",
+   "y": 538.6,
+   "x": 305.9,
+   "title": "Megaloblastic Anemias",
+   "pdf_page": 823,
+   "printed": "780",
+   "first_pdf_page": 823,
+   "last_pdf_page": 834,
+   "title_outline": "Megaloblastic Anemias"
+  },
+  {
+   "number": "105",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Hemolytic Anemias",
+   "pdf_page": 834,
+   "printed": "791",
+   "first_pdf_page": 834,
+   "last_pdf_page": 850,
+   "title_outline": "Hemolytic Anemias"
+  },
+  {
+   "number": "106",
+   "y": 215.1,
+   "x": 55.4,
+   "title": "Anemia Due to Acute Blood Loss",
+   "pdf_page": 850,
+   "printed": "807",
+   "first_pdf_page": 850,
+   "last_pdf_page": 851,
+   "title_outline": "Anemia Due to Acute Blood Loss"
+  },
+  {
+   "number": "107",
+   "y": 370.4,
+   "x": 40.4,
+   "title": "Bone Marrow Failure Syndromes Including Aplastic Anemia and Myelodysplasia",
+   "pdf_page": 851,
+   "printed": "808",
+   "first_pdf_page": 851,
+   "last_pdf_page": 861,
+   "title_outline": "Bone Marrow Failure Syndromes Including Aplastic Anemia and Myelodysplasia"
+  },
+  {
+   "number": "108",
+   "y": 434.7,
+   "x": 305.9,
+   "title": "Polycythemia Vera and Other Myeloproliferative Neoplasms",
+   "pdf_page": 861,
+   "printed": "818",
+   "first_pdf_page": 861,
+   "last_pdf_page": 868,
+   "title_outline": "Polycythemia Vera and Other Myeloproliferative Neoplasms"
+  },
+  {
+   "number": "109",
+   "y": 381.6,
+   "x": 55.4,
+   "title": "Acute Myeloid Leukemia",
+   "pdf_page": 868,
+   "printed": "825",
+   "first_pdf_page": 868,
+   "last_pdf_page": 877,
+   "title_outline": "Acute Myeloid Leukemia"
+  },
+  {
+   "number": "110",
+   "y": 29.9,
+   "x": 305.4,
+   "title": "Chronic Myeloid Leukemia",
+   "pdf_page": 877,
+   "printed": "834",
+   "first_pdf_page": 877,
+   "last_pdf_page": 887,
+   "title_outline": "Chronic Myeloid Leukemia"
+  },
+  {
+   "number": "111",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Acute Lymphoid Leukemia",
+   "pdf_page": 887,
+   "printed": "844",
+   "first_pdf_page": 887,
+   "last_pdf_page": 892,
+   "title_outline": "Acute Lymphoid Leukemia"
+  },
+  {
+   "number": "112",
+   "y": 279.6,
+   "x": 320.9,
+   "title": "Chronic Lymphocytic Leukemia",
+   "pdf_page": 892,
+   "printed": "849",
+   "first_pdf_page": 892,
+   "last_pdf_page": 900,
+   "title_outline": "Chronic Lymphocytic Leukemia"
+  },
+  {
+   "number": "113",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Non-Hodgkin’s Lymphoma",
+   "pdf_page": 900,
+   "printed": "857",
+   "first_pdf_page": 900,
+   "last_pdf_page": 911,
+   "title_outline": "Non-Hodgkin’s Lymphoma"
+  },
+  {
+   "number": "114",
+   "y": 611.6,
+   "x": 40.4,
+   "title": "Hodgkin’s Lymphoma",
+   "pdf_page": 911,
+   "printed": "868",
+   "first_pdf_page": 911,
+   "last_pdf_page": 914,
+   "title_outline": "Hodgkin’s Lymphoma"
+  },
+  {
+   "number": "115",
+   "y": 552.6,
+   "x": 320.9,
+   "title": "Less Common Lymphoid and Myeloid Malignancies",
+   "pdf_page": 914,
+   "printed": "871",
+   "first_pdf_page": 914,
+   "last_pdf_page": 926,
+   "title_outline": "Less Common Lymphoid and Myeloid Malignancies"
+  },
+  {
+   "number": "116",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Plasma Cell Disorders",
+   "pdf_page": 926,
+   "printed": "883",
+   "first_pdf_page": 926,
+   "last_pdf_page": 938,
+   "title_outline": "Plasma Cell Disorders"
+  },
+  {
+   "number": "117",
+   "y": 454.6,
+   "x": 55.4,
+   "title": "Amyloidosis",
+   "pdf_page": 938,
+   "printed": "895",
+   "first_pdf_page": 938,
+   "last_pdf_page": 944,
+   "title_outline": "Amyloidosis"
+  },
+  {
+   "number": "118",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Transfusion Therapy and Biology",
+   "pdf_page": 944,
+   "printed": "901",
+   "first_pdf_page": 944,
+   "last_pdf_page": 957,
+   "title_outline": "Transfusion Therapy and Biology"
+  },
+  {
+   "number": "119",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Hematopoietic Cell Transplantation",
+   "pdf_page": 957,
+   "printed": "914",
+   "first_pdf_page": 957,
+   "last_pdf_page": 964,
+   "title_outline": "Hematopoietic Cell Transplantation"
+  },
+  {
+   "number": "120",
+   "y": 63.3,
+   "x": 55.4,
+   "title": "Disorders of Platelets and Vessel Wall",
+   "pdf_page": 964,
+   "printed": "921",
+   "first_pdf_page": 964,
+   "last_pdf_page": 971,
+   "title_outline": "Disorders of Platelets and Vessel Wall"
+  },
+  {
+   "number": "121",
+   "y": 233.8,
+   "x": 40.4,
+   "title": "Coagulation Disorders",
+   "pdf_page": 971,
+   "printed": "928",
+   "first_pdf_page": 971,
+   "last_pdf_page": 980,
+   "title_outline": "Coagulation Disorders"
+  },
+  {
+   "number": "122",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Arterial and Venous Thrombosis",
+   "pdf_page": 980,
+   "printed": "937",
+   "first_pdf_page": 980,
+   "last_pdf_page": 984,
+   "title_outline": "Arterial and Venous Thrombosis"
+  },
+  {
+   "number": "123",
+   "y": 523.6,
+   "x": 320.9,
+   "title": "Antiplatelet, Anticoagulant, and Fibrinolytic Drugs",
+   "pdf_page": 984,
+   "printed": "941",
+   "first_pdf_page": 984,
+   "last_pdf_page": 1000,
+   "title_outline": "Antiplatelet, Anticoagulant, and Fibrinolytic Drugs"
+  },
+  {
+   "number": "124",
+   "y": 107.1,
+   "x": 55.4,
+   "title": "Approach to the Patient with an Infectious Disease",
+   "pdf_page": 1000,
+   "printed": "957",
+   "first_pdf_page": 1000,
+   "last_pdf_page": 1007,
+   "title_outline": "Approach to the Patient with an Infectious Disease"
+  },
+  {
+   "number": "125",
+   "y": 623.4,
+   "x": 40.4,
+   "title": "Molecular Mechanisms of Microbial Pathogenesis",
+   "pdf_page": 1007,
+   "printed": "964",
+   "first_pdf_page": 1007,
+   "last_pdf_page": 1018,
+   "title_outline": "Molecular Mechanisms of Microbial Pathogenesis"
+  },
+  {
+   "number": "126",
+   "y": 528.1,
+   "x": 55.4,
+   "title": "Microbial Genomics and Infectious Disease",
+   "pdf_page": 1018,
+   "printed": "975",
+   "first_pdf_page": 1018,
+   "last_pdf_page": 1032,
+   "title_outline": "Microbial Genomics and Infectious Disease"
+  },
+  {
+   "number": "127",
+   "y": 192.6,
+   "x": 55.4,
+   "title": "Approach to the Acutely Ill Infected Febrile Patient",
+   "pdf_page": 1032,
+   "printed": "989",
+   "first_pdf_page": 1032,
+   "last_pdf_page": 1039,
+   "title_outline": "Approach to the Acutely Ill Infected Febrile Patient"
+  },
+  {
+   "number": "128",
+   "y": 29.9,
+   "x": 305.9,
+   "title": "Principles of Immunization",
+   "pdf_page": 1039,
+   "printed": "996",
+   "first_pdf_page": 1039,
+   "last_pdf_page": 1044,
+   "title_outline": "Principles of Immunization"
+  },
+  {
+   "number": "129",
+   "y": 429.6,
+   "x": 321.8,
+   "title": "Immunization Principles and Vaccine Use",
+   "pdf_page": 1044,
+   "printed": "1001",
+   "first_pdf_page": 1044,
+   "last_pdf_page": 1053,
+   "title_outline": "Immunization Principles and Vaccine Use"
+  },
+  {
+   "number": "130",
+   "y": 591.9,
+   "x": 305.9,
+   "title": "Health Recommendations for International Travel",
+   "pdf_page": 1053,
+   "printed": "1010",
+   "first_pdf_page": 1053,
+   "last_pdf_page": 1066,
+   "title_outline": "Health Recommendations for International Travel"
+  },
+  {
+   "number": "131",
+   "y": 75.9,
+   "x": 55.4,
+   "title": "Pneumonia",
+   "pdf_page": 1066,
+   "printed": "1023",
+   "first_pdf_page": 1066,
+   "last_pdf_page": 1077,
+   "title_outline": "Pneumonia"
+  },
+  {
+   "number": "132",
+   "y": 213.6,
+   "x": 40.4,
+   "title": "Lung Abscess",
+   "pdf_page": 1077,
+   "printed": "1034",
+   "first_pdf_page": 1077,
+   "last_pdf_page": 1079,
+   "title_outline": "Lung Abscess"
+  },
+  {
+   "number": "133",
+   "y": 381.2,
+   "x": 305.9,
+   "title": "Infective Endocarditis",
+   "pdf_page": 1079,
+   "printed": "1036",
+   "first_pdf_page": 1079,
+   "last_pdf_page": 1092,
+   "title_outline": "Infective Endocarditis"
+  },
+  {
+   "number": "134",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Infections of the Skin, Muscles, and Soft Tissues",
+   "pdf_page": 1092,
+   "printed": "1049",
+   "first_pdf_page": 1092,
+   "last_pdf_page": 1098,
+   "title_outline": "Infections of the Skin, Muscles, and Soft Tissues"
+  },
+  {
+   "number": "135",
+   "y": 386.6,
+   "x": 55.5,
+   "title": "Infectious Arthritis",
+   "pdf_page": 1098,
+   "printed": "1055",
+   "first_pdf_page": 1098,
+   "last_pdf_page": 1104,
+   "title_outline": "Infectious Arthritis"
+  },
+  {
+   "number": "136",
+   "y": 381.1,
+   "x": 55.4,
+   "title": "Osteomyelitis",
+   "pdf_page": 1104,
+   "printed": "1061",
+   "first_pdf_page": 1104,
+   "last_pdf_page": 1112,
+   "title_outline": "Osteomyelitis"
+  },
+  {
+   "number": "137",
+   "y": 30.1,
+   "x": 320.9,
+   "title": "Intraabdominal Infections and Abscesses",
+   "pdf_page": 1112,
+   "printed": "1069",
+   "first_pdf_page": 1112,
+   "last_pdf_page": 1119,
+   "title_outline": "Intraabdominal Infections and Abscesses"
+  },
+  {
+   "number": "138",
+   "y": 481.2,
+   "x": 40.4,
+   "title": "Acute Infectious Diarrheal Diseases and Bacterial Food Poisoning",
+   "pdf_page": 1119,
+   "printed": "1076",
+   "first_pdf_page": 1119,
+   "last_pdf_page": 1125,
+   "title_outline": "Acute Infectious Diarrheal Diseases and Bacterial Food Poisoning"
+  },
+  {
+   "number": "139",
+   "y": 565.1,
+   "x": 40.4,
+   "title": "Clostridioides difficileInfection, Including Pseudomembranous Colitis",
+   "pdf_page": 1125,
+   "printed": "1082",
+   "first_pdf_page": 1125,
+   "last_pdf_page": 1129,
+   "title_outline": "Clostridioides difficile Infection, Including Pseudomembranous Colitis"
+  },
+  {
+   "number": "140",
+   "y": 29.9,
+   "x": 305.9,
+   "title": "Urinary Tract Infections: Cystitis, Prostatitis, and Pyelonephritis",
+   "pdf_page": 1129,
+   "printed": "1086",
+   "first_pdf_page": 1129,
+   "last_pdf_page": 1139,
+   "title_outline": "Urinary Tract Infections: Cystitis, Prostatitis, and Pyelonephritis"
+  },
+  {
+   "number": "141",
+   "y": 197.4,
+   "x": 40.4,
+   "title": "Sexually Transmitted Infections: Overview and Clinical Approach",
+   "pdf_page": 1139,
+   "printed": "1096",
+   "first_pdf_page": 1139,
+   "last_pdf_page": 1154,
+   "title_outline": "Sexually Transmitted Infections: Overview and Clinical Approach"
+  },
+  {
+   "number": "142",
+   "y": 169.9,
+   "x": 320.9,
+   "title": "Encephalitis",
+   "pdf_page": 1154,
+   "printed": "1111",
+   "first_pdf_page": 1154,
+   "last_pdf_page": 1161,
+   "title_outline": "Encephalitis"
+  },
+  {
+   "number": "143",
+   "y": 30.3,
+   "x": 306.0,
+   "title": "Acute Meningitis",
+   "pdf_page": 1161,
+   "printed": "1118",
+   "first_pdf_page": 1161,
+   "last_pdf_page": 1171,
+   "title_outline": "Acute Meningitis"
+  },
+  {
+   "number": "144",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Chronic and Recurrent Meningitis",
+   "pdf_page": 1171,
+   "printed": "1128",
+   "first_pdf_page": 1171,
+   "last_pdf_page": 1178,
+   "title_outline": "Chronic and Recurrent Meningitis"
+  },
+  {
+   "number": "145",
+   "y": 458.7,
+   "x": 320.9,
+   "title": "Brain Abscess and Empyema",
+   "pdf_page": 1178,
+   "printed": "1135",
+   "first_pdf_page": 1178,
+   "last_pdf_page": 1185,
+   "title_outline": "Brain Abscess and Empyema"
+  },
+  {
+   "number": "146",
+   "y": 423.1,
+   "x": 305.9,
+   "title": "Infectious Complications of Bites",
+   "pdf_page": 1185,
+   "printed": "1142",
+   "first_pdf_page": 1185,
+   "last_pdf_page": 1189,
+   "title_outline": "Infectious Complications of Bites"
+  },
+  {
+   "number": "147",
+   "y": 75.3,
+   "x": 305.9,
+   "title": "Infections Acquired in Health Care Facilities",
+   "pdf_page": 1189,
+   "printed": "1146",
+   "first_pdf_page": 1189,
+   "last_pdf_page": 1197,
+   "title_outline": "Infections Acquired in Health Care Facilities"
+  },
+  {
+   "number": "148",
+   "y": 201.6,
+   "x": 40.4,
+   "title": "Infections in Transplant Recipients",
+   "pdf_page": 1197,
+   "printed": "1154",
+   "first_pdf_page": 1197,
+   "last_pdf_page": 1208,
+   "title_outline": "Infections in Transplant Recipients"
+  },
+  {
+   "number": "149",
+   "y": 594.5,
+   "x": 55.4,
+   "title": "Treatment and Prophylaxis of Bacterial Infections",
+   "pdf_page": 1208,
+   "printed": "1165",
+   "first_pdf_page": 1208,
+   "last_pdf_page": 1224,
+   "title_outline": "Treatment and Prophylaxis of Bacterial Infections"
+  },
+  {
+   "number": "150",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Bacterial Resistance to Antimicrobial Agents",
+   "pdf_page": 1224,
+   "printed": "1181",
+   "first_pdf_page": 1224,
+   "last_pdf_page": 1230,
+   "title_outline": "Bacterial Resistance to Antimicrobial Agents"
+  },
+  {
+   "number": "151",
+   "y": 231.2,
+   "x": 55.4,
+   "title": "Pneumococcal Infections",
+   "pdf_page": 1230,
+   "printed": "1187",
+   "first_pdf_page": 1230,
+   "last_pdf_page": 1238,
+   "title_outline": "Pneumococcal Infections"
+  },
+  {
+   "number": "152",
+   "y": 430.4,
+   "x": 320.8,
+   "title": "Staphylococcal Infections",
+   "pdf_page": 1238,
+   "printed": "1195",
+   "first_pdf_page": 1238,
+   "last_pdf_page": 1249,
+   "title_outline": "Staphylococcal Infections"
+  },
+  {
+   "number": "153",
+   "y": 431.5,
+   "x": 40.4,
+   "title": "Streptococcal Infections",
+   "pdf_page": 1249,
+   "printed": "1206",
+   "first_pdf_page": 1249,
+   "last_pdf_page": 1258,
+   "title_outline": "Streptococcal Infections"
+  },
+  {
+   "number": "154",
+   "y": 287.9,
+   "x": 55.4,
+   "title": "Enterococcal Infections",
+   "pdf_page": 1258,
+   "printed": "1215",
+   "first_pdf_page": 1258,
+   "last_pdf_page": 1264,
+   "title_outline": "Enterococcal Infections"
+  },
+  {
+   "number": "155",
+   "y": 581.4,
+   "x": 320.9,
+   "title": "Diphtheria and Other Corynebacterial Infections",
+   "pdf_page": 1264,
+   "printed": "1221",
+   "first_pdf_page": 1264,
+   "last_pdf_page": 1270,
+   "title_outline": "Diphtheria and Other Corynebacterial Infections"
+  },
+  {
+   "number": "156",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Listeria monocytogenesInfections",
+   "pdf_page": 1270,
+   "printed": "1227",
+   "first_pdf_page": 1270,
+   "last_pdf_page": 1273,
+   "title_outline": "Listeria monocytogenes Infections"
+  },
+  {
+   "number": "157",
+   "y": 182.6,
+   "x": 40.4,
+   "title": "Tetanus",
+   "pdf_page": 1273,
+   "printed": "1230",
+   "first_pdf_page": 1273,
+   "last_pdf_page": 1276,
+   "title_outline": "Tetanus"
+  },
+  {
+   "number": "158",
+   "y": 414.0,
+   "x": 55.4,
+   "title": "Botulism",
+   "pdf_page": 1276,
+   "printed": "1233",
+   "first_pdf_page": 1276,
+   "last_pdf_page": 1281,
+   "title_outline": "Botulism"
+  },
+  {
+   "number": "159",
+   "y": 191.9,
+   "x": 305.9,
+   "title": "Gas Gangrene and Other Clostridial Infections",
+   "pdf_page": 1281,
+   "printed": "1238",
+   "first_pdf_page": 1281,
+   "last_pdf_page": 1287,
+   "title_outline": "Gas Gangrene and Other Clostridial Infections"
+  },
+  {
+   "number": "160",
+   "y": 469.7,
+   "x": 40.4,
+   "title": "Meningococcal Infections",
+   "pdf_page": 1287,
+   "printed": "1244",
+   "first_pdf_page": 1287,
+   "last_pdf_page": 1296,
+   "title_outline": "Meningococcal Infections"
+  },
+  {
+   "number": "161",
+   "y": 30.6,
+   "x": 320.8,
+   "title": "Gonococcal Infections",
+   "pdf_page": 1296,
+   "printed": "1253",
+   "first_pdf_page": 1296,
+   "last_pdf_page": 1303,
+   "title_outline": "Gonococcal Infections"
+  },
+  {
+   "number": "162",
+   "y": 30.1,
+   "x": 305.9,
+   "title": "HaemophilusMoraxella",
+   "pdf_page": 1303,
+   "printed": "1260",
+   "first_pdf_page": 1303,
+   "last_pdf_page": 1308,
+   "title_outline": "Haemophilus and Moraxella Infections"
+  },
+  {
+   "number": "163",
+   "y": 568.1,
+   "x": 320.9,
+   "title": "Infections Due to the HACEK Group and Miscellaneous Gram-Negative Bacteria",
+   "pdf_page": 1308,
+   "printed": "1265",
+   "first_pdf_page": 1308,
+   "last_pdf_page": 1312,
+   "title_outline": "Infections Due to the HACEK Group and Miscellaneous Gram-Negative Bacteria"
+  },
+  {
+   "number": "164",
+   "y": 621.7,
+   "x": 55.4,
+   "title": "Legionella",
+   "pdf_page": 1312,
+   "printed": "1269",
+   "first_pdf_page": 1312,
+   "last_pdf_page": 1319,
+   "title_outline": "Legionella Infections"
+  },
+  {
+   "number": "165",
+   "y": 288.8,
+   "x": 305.9,
+   "title": "Pertussis and Other Bordetella",
+   "pdf_page": 1319,
+   "printed": "1276",
+   "first_pdf_page": 1319,
+   "last_pdf_page": 1324,
+   "title_outline": "Pertussis and Other Bordetella Infections"
+  },
+  {
+   "number": "166",
+   "y": 387.1,
+   "x": 55.4,
+   "title": "Diseases Caused by Gram-Negative Enteric Bacilli",
+   "pdf_page": 1324,
+   "printed": "1281",
+   "first_pdf_page": 1324,
+   "last_pdf_page": 1337,
+   "title_outline": "Diseases Caused by Gram-Negative Enteric Bacilli"
+  },
+  {
+   "number": "167",
+   "y": 340.0,
+   "x": 305.9,
+   "title": "Acinetobacter",
+   "pdf_page": 1337,
+   "printed": "1294",
+   "first_pdf_page": 1337,
+   "last_pdf_page": 1341,
+   "title_outline": "Acinetobacter Infections"
+  },
+  {
+   "number": "168",
+   "y": 235.1,
+   "x": 305.9,
+   "title": "Helicobacter pyloriInfections",
+   "pdf_page": 1341,
+   "printed": "1298",
+   "first_pdf_page": 1341,
+   "last_pdf_page": 1346,
+   "title_outline": "Helicobacter pylori Infections"
+  },
+  {
+   "number": "169",
+   "y": 555.0,
+   "x": 320.9,
+   "title": "Infections Due to CampylobacterOrganisms",
+   "pdf_page": 1346,
+   "printed": "1303",
+   "first_pdf_page": 1346,
+   "last_pdf_page": 1350,
+   "title_outline": "Infections Due to Campylobacter and Related Organisms"
+  },
+  {
+   "number": "170",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Infections Due to PseudomonasStenotrophomonasand",
+   "pdf_page": 1350,
+   "printed": "1307",
+   "first_pdf_page": 1350,
+   "last_pdf_page": 1357,
+   "title_outline": "Infections Due to Pseudomonas, Burkholderia, and Stenotrophomonas Species"
+  },
+  {
+   "number": "171",
+   "y": 402.6,
+   "x": 305.9,
+   "title": "Salmonellosis",
+   "pdf_page": 1357,
+   "printed": "1314",
+   "first_pdf_page": 1357,
+   "last_pdf_page": 1365,
+   "title_outline": "Salmonellosis"
+  },
+  {
+   "number": "172",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Shigellosis",
+   "pdf_page": 1365,
+   "printed": "1322",
+   "first_pdf_page": 1365,
+   "last_pdf_page": 1368,
+   "title_outline": "Shigellosis"
+  },
+  {
+   "number": "173",
+   "y": 615.1,
+   "x": 320.9,
+   "title": "Cholera and Other Vibrioses",
+   "pdf_page": 1368,
+   "printed": "1325",
+   "first_pdf_page": 1368,
+   "last_pdf_page": 1374,
+   "title_outline": "Cholera and Other Vibrioses"
+  },
+  {
+   "number": "174",
+   "y": 29.6,
+   "x": 321.3,
+   "title": "Brucellosis",
+   "pdf_page": 1374,
+   "printed": "1331",
+   "first_pdf_page": 1374,
+   "last_pdf_page": 1378,
+   "title_outline": "Brucellosis"
+  },
+  {
+   "number": "175",
+   "y": 171.4,
+   "x": 320.9,
+   "title": "Tularemia",
+   "pdf_page": 1378,
+   "printed": "1335",
+   "first_pdf_page": 1378,
+   "last_pdf_page": 1384,
+   "title_outline": "Tularemia"
+  },
+  {
+   "number": "176",
+   "y": 590.1,
+   "x": 321.2,
+   "title": "Plague and Other Yersinia",
+   "pdf_page": 1384,
+   "printed": "1341",
+   "first_pdf_page": 1384,
+   "last_pdf_page": 1393,
+   "title_outline": "Plague and Other Yersinia Infections"
+  },
+  {
+   "number": "177",
+   "y": 385.9,
+   "x": 305.9,
+   "title": "BartonellaIncluding Cat-Scratch Disease",
+   "pdf_page": 1393,
+   "printed": "1350",
+   "first_pdf_page": 1393,
+   "last_pdf_page": 1399,
+   "title_outline": "Bartonella Infections, Including Cat-Scratch Disease"
+  },
+  {
+   "number": "178",
+   "y": 487.6,
+   "x": 305.9,
+   "title": "Donovanosis",
+   "pdf_page": 1399,
+   "printed": "1356",
+   "first_pdf_page": 1399,
+   "last_pdf_page": 1401,
+   "title_outline": "Donovanosis"
+  },
+  {
+   "number": "179",
+   "y": 526.7,
+   "x": 40.4,
+   "title": "Nocardiosis",
+   "pdf_page": 1401,
+   "printed": "1358",
+   "first_pdf_page": 1401,
+   "last_pdf_page": 1406,
+   "title_outline": "Nocardiosis"
+  },
+  {
+   "number": "180",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Actinomycosis",
+   "pdf_page": 1406,
+   "printed": "1363",
+   "first_pdf_page": 1406,
+   "last_pdf_page": 1410,
+   "title_outline": "Actinomycosis"
+  },
+  {
+   "number": "181",
+   "y": 463.7,
+   "x": 55.4,
+   "title": "Whipple Disease",
+   "pdf_page": 1410,
+   "printed": "1367",
+   "first_pdf_page": 1410,
+   "last_pdf_page": 1414,
+   "title_outline": "Whipple Disease"
+  },
+  {
+   "number": "182",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Infections Due to Mixed Anaerobic Organisms",
+   "pdf_page": 1414,
+   "printed": "1371",
+   "first_pdf_page": 1414,
+   "last_pdf_page": 1423,
+   "title_outline": "Infections Due to Mixed Anaerobic Organisms"
+  },
+  {
+   "number": "183",
+   "y": 504.7,
+   "x": 40.4,
+   "title": "Tuberculosis",
+   "pdf_page": 1423,
+   "printed": "1380",
+   "first_pdf_page": 1423,
+   "last_pdf_page": 1447,
+   "title_outline": "Tuberculosis"
+  },
+  {
+   "number": "184",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Leprosy",
+   "pdf_page": 1447,
+   "printed": "1404",
+   "first_pdf_page": 1447,
+   "last_pdf_page": 1457,
+   "title_outline": "Leprosy"
+  },
+  {
+   "number": "185",
+   "y": 183.6,
+   "x": 305.9,
+   "title": "Nontuberculous Mycobacterial Infections",
+   "pdf_page": 1457,
+   "printed": "1414",
+   "first_pdf_page": 1457,
+   "last_pdf_page": 1461,
+   "title_outline": "Nontuberculous Mycobacterial Infections"
+  },
+  {
+   "number": "186",
+   "y": 491.6,
+   "x": 305.9,
+   "title": "Antimycobacterial Agents",
+   "pdf_page": 1461,
+   "printed": "1418",
+   "first_pdf_page": 1461,
+   "last_pdf_page": 1471,
+   "title_outline": "Antimycobacterial Agents"
+  },
+  {
+   "number": "187",
+   "y": 274.7,
+   "x": 305.9,
+   "title": "Syphilis",
+   "pdf_page": 1471,
+   "printed": "1428",
+   "first_pdf_page": 1471,
+   "last_pdf_page": 1479,
+   "title_outline": "Syphilis"
+  },
+  {
+   "number": "188",
+   "y": 30.6,
+   "x": 305.9,
+   "title": "Endemic Treponematoses",
+   "pdf_page": 1479,
+   "printed": "1436",
+   "first_pdf_page": 1479,
+   "last_pdf_page": 1482,
+   "title_outline": "Endemic Treponematoses"
+  },
+  {
+   "number": "189",
+   "y": 569.2,
+   "x": 320.9,
+   "title": "Leptospirosis",
+   "pdf_page": 1482,
+   "printed": "1439",
+   "first_pdf_page": 1482,
+   "last_pdf_page": 1487,
+   "title_outline": "Leptospirosis"
+  },
+  {
+   "number": "190",
+   "y": 558.5,
+   "x": 305.9,
+   "title": "Relapsing Fever",
+   "pdf_page": 1487,
+   "printed": "1444",
+   "first_pdf_page": 1487,
+   "last_pdf_page": 1491,
+   "title_outline": "Relapsing Fever"
+  },
+  {
+   "number": "191",
+   "y": 558.4,
+   "x": 305.9,
+   "title": "Lyme Borreliosis",
+   "pdf_page": 1491,
+   "printed": "1448",
+   "first_pdf_page": 1491,
+   "last_pdf_page": 1497,
+   "title_outline": "Lyme Borreliosis"
+  },
+  {
+   "number": "192",
+   "y": 537.4,
+   "x": 40.4,
+   "title": "Rickettsial Diseases",
+   "pdf_page": 1497,
+   "printed": "1454",
+   "first_pdf_page": 1497,
+   "last_pdf_page": 1507,
+   "title_outline": "Rickettsial Diseases"
+  },
+  {
+   "number": "193",
+   "y": 466.3,
+   "x": 305.9,
+   "title": "Infections Due to Mycoplasmas",
+   "pdf_page": 1507,
+   "printed": "1464",
+   "first_pdf_page": 1507,
+   "last_pdf_page": 1510,
+   "title_outline": "Infections Due to Mycoplasmas"
+  },
+  {
+   "number": "194",
+   "y": 591.1,
+   "x": 320.9,
+   "title": "Chlamydial Infections",
+   "pdf_page": 1510,
+   "printed": "1467",
+   "first_pdf_page": 1510,
+   "last_pdf_page": 1520,
+   "title_outline": "Chlamydial Infections"
+  },
+  {
+   "number": "195",
+   "y": 75.3,
+   "x": 320.9,
+   "title": "Principles of Medical Virology",
+   "pdf_page": 1520,
+   "printed": "1477",
+   "first_pdf_page": 1520,
+   "last_pdf_page": 1527,
+   "title_outline": "Principles of Medical Virology"
+  },
+  {
+   "number": "196",
+   "y": 586.1,
+   "x": 305.9,
+   "title": "Antiviral Chemotherapy, Excluding Antiretroviral Drugs",
+   "pdf_page": 1527,
+   "printed": "1484",
+   "first_pdf_page": 1527,
+   "last_pdf_page": 1538,
+   "title_outline": "Antiviral Chemotherapy, Excluding Antiretroviral Drugs"
+  },
+  {
+   "number": "197",
+   "y": 352.9,
+   "x": 55.4,
+   "title": "Herpes Simplex Virus Infections",
+   "pdf_page": 1538,
+   "printed": "1495",
+   "first_pdf_page": 1538,
+   "last_pdf_page": 1547,
+   "title_outline": "Herpes Simplex Virus Infections"
+  },
+  {
+   "number": "198",
+   "y": 30.3,
+   "x": 305.9,
+   "title": "Varicella-Zoster Virus Infections",
+   "pdf_page": 1547,
+   "printed": "1504",
+   "first_pdf_page": 1547,
+   "last_pdf_page": 1551,
+   "title_outline": "Varicella-Zoster Virus Infections"
+  },
+  {
+   "number": "199",
+   "y": 30.3,
+   "x": 305.9,
+   "title": "Epstein-Barr Virus Infections, Including Infectious Mononucleosis",
+   "pdf_page": 1551,
+   "printed": "1508",
+   "first_pdf_page": 1551,
+   "last_pdf_page": 1555,
+   "title_outline": "Epstein-Barr Virus Infections, Including Infectious Mononucleosis"
+  },
+  {
+   "number": "200",
+   "y": 30.1,
+   "x": 305.9,
+   "title": "Cytomegalovirus and Human Herpesvirus Types 6, 7, and 8",
+   "pdf_page": 1555,
+   "printed": "1512",
+   "first_pdf_page": 1555,
+   "last_pdf_page": 1560,
+   "title_outline": "Cytomegalovirus and Human Herpesvirus Types 6, 7, and 8"
+  },
+  {
+   "number": "201",
+   "y": 198.0,
+   "x": 320.9,
+   "title": "Monkeypox, Molluscum Contagiosum, and Other Poxvirus Infections",
+   "pdf_page": 1560,
+   "printed": "1517",
+   "first_pdf_page": 1560,
+   "last_pdf_page": 1565,
+   "title_outline": "Monkeypox, Molluscum Contagiosum, and Other Poxvirus Infections"
+  },
+  {
+   "number": "202",
+   "y": 461.9,
+   "x": 40.4,
+   "title": "Parvovirus Infections",
+   "pdf_page": 1565,
+   "printed": "1522",
+   "first_pdf_page": 1565,
+   "last_pdf_page": 1568,
+   "title_outline": "Parvovirus Infections"
+  },
+  {
+   "number": "203",
+   "y": 399.9,
+   "x": 320.9,
+   "title": "Human Papillomavirus Infections",
+   "pdf_page": 1568,
+   "printed": "1525",
+   "first_pdf_page": 1568,
+   "last_pdf_page": 1574,
+   "title_outline": "Human Papillomavirus Infections"
+  },
+  {
+   "number": "204",
+   "y": 522.7,
+   "x": 320.9,
+   "title": "Common Viral Respiratory Infections, Other Than COVID-19",
+   "pdf_page": 1574,
+   "printed": "1531",
+   "first_pdf_page": 1574,
+   "last_pdf_page": 1582,
+   "title_outline": "Common Viral Respiratory Infections, Other Than COVID-19"
+  },
+  {
+   "number": "205",
+   "y": 266.9,
+   "x": 321.4,
+   "title": "SARS-CoV-2 and COVID-19",
+   "pdf_page": 1582,
+   "printed": "1539",
+   "first_pdf_page": 1582,
+   "last_pdf_page": 1587,
+   "title_outline": "SARS-CoV-2 and COVID-19"
+  },
+  {
+   "number": "206",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Influenza",
+   "pdf_page": 1587,
+   "printed": "1544",
+   "first_pdf_page": 1587,
+   "last_pdf_page": 1593,
+   "title_outline": "Influenza"
+  },
+  {
+   "number": "207",
+   "y": 231.4,
+   "x": 306.0,
+   "title": "The Human Retroviruses",
+   "pdf_page": 1593,
+   "printed": "1550",
+   "first_pdf_page": 1593,
+   "last_pdf_page": 1599,
+   "title_outline": "The Human Retroviruses"
+  },
+  {
+   "number": "208",
+   "y": 405.4,
+   "x": 305.9,
+   "title": "Human Immunodeficiency Virus Disease: AIDS and Related Disorders",
+   "pdf_page": 1599,
+   "printed": "1556",
+   "first_pdf_page": 1599,
+   "last_pdf_page": 1670,
+   "title_outline": "Human Immunodeficiency Virus Disease: AIDS and Related Disorders"
+  },
+  {
+   "number": "209",
+   "y": 558.7,
+   "x": 320.9,
+   "title": "Viral Gastroenteritis",
+   "pdf_page": 1670,
+   "printed": "1627",
+   "first_pdf_page": 1670,
+   "last_pdf_page": 1675,
+   "title_outline": "Viral Gastroenteritis"
+  },
+  {
+   "number": "210",
+   "y": 478.7,
+   "x": 305.6,
+   "title": "Enterovirus, Parechovirus, and Reovirus Infections",
+   "pdf_page": 1675,
+   "printed": "1632",
+   "first_pdf_page": 1675,
+   "last_pdf_page": 1681,
+   "title_outline": "Enterovirus, Parechovirus, and Reovirus Infections"
+  },
+  {
+   "number": "211",
+   "y": 452.4,
+   "x": 305.9,
+   "title": "Measles (Rubeola)",
+   "pdf_page": 1681,
+   "printed": "1638",
+   "first_pdf_page": 1681,
+   "last_pdf_page": 1686,
+   "title_outline": "Measles (Rubeola)"
+  },
+  {
+   "number": "212",
+   "y": 325.6,
+   "x": 55.4,
+   "title": "Rubella (German Measles)",
+   "pdf_page": 1686,
+   "printed": "1643",
+   "first_pdf_page": 1686,
+   "last_pdf_page": 1689,
+   "title_outline": "Rubella (German Measles)"
+  },
+  {
+   "number": "213",
+   "y": 29.8,
+   "x": 305.9,
+   "title": "Mumps",
+   "pdf_page": 1689,
+   "printed": "1646",
+   "first_pdf_page": 1689,
+   "last_pdf_page": 1693,
+   "title_outline": "Mumps"
+  },
+  {
+   "number": "214",
+   "y": 308.6,
+   "x": 40.4,
+   "title": "Rabies and Other Rhabdovirus Infections",
+   "pdf_page": 1693,
+   "printed": "1650",
+   "first_pdf_page": 1693,
+   "last_pdf_page": 1698,
+   "title_outline": "Rabies and Other Rhabdovirus Infections"
+  },
+  {
+   "number": "215",
+   "y": 522.7,
+   "x": 320.9,
+   "title": "Arthropod-Borne and Rodent-Borne Virus Infections",
+   "pdf_page": 1698,
+   "printed": "1655",
+   "first_pdf_page": 1698,
+   "last_pdf_page": 1722,
+   "title_outline": "Arthropod-Borne and Rodent-Borne Virus Infections"
+  },
+  {
+   "number": "216",
+   "y": 503.4,
+   "x": 321.4,
+   "title": "Filovirids: Orthoebolavirus and Orthomarburgvirus Infections",
+   "pdf_page": 1722,
+   "printed": "1679",
+   "first_pdf_page": 1722,
+   "last_pdf_page": 1730,
+   "title_outline": "The Filovirids: Orthoebolavirus and Orthomarburgvirus Infections"
+  },
+  {
+   "number": "217",
+   "y": 62.3,
+   "x": 321.2,
+   "title": "Pathogenesis, Diagnosis, and Treatment of Fungal Infections",
+   "pdf_page": 1730,
+   "printed": "1687",
+   "first_pdf_page": 1730,
+   "last_pdf_page": 1735,
+   "title_outline": "Pathogenesis, Diagnosis, and Treatment of Fungal Infections"
+  },
+  {
+   "number": "218",
+   "y": 569.0,
+   "x": 305.9,
+   "title": "Histoplasmosis",
+   "pdf_page": 1735,
+   "printed": "1692",
+   "first_pdf_page": 1735,
+   "last_pdf_page": 1739,
+   "title_outline": "Histoplasmosis"
+  },
+  {
+   "number": "219",
+   "y": 487.5,
+   "x": 40.4,
+   "title": "Coccidioidomycosis",
+   "pdf_page": 1739,
+   "printed": "1696",
+   "first_pdf_page": 1739,
+   "last_pdf_page": 1742,
+   "title_outline": "Coccidioidomycosis"
+  },
+  {
+   "number": "220",
+   "y": 353.0,
+   "x": 320.9,
+   "title": "Blastomycosis",
+   "pdf_page": 1742,
+   "printed": "1699",
+   "first_pdf_page": 1742,
+   "last_pdf_page": 1746,
+   "title_outline": "Blastomycosis"
+  },
+  {
+   "number": "221",
+   "y": 589.4,
+   "x": 320.9,
+   "title": "Cryptococcosis",
+   "pdf_page": 1746,
+   "printed": "1703",
+   "first_pdf_page": 1746,
+   "last_pdf_page": 1749,
+   "title_outline": "Cryptococcosis"
+  },
+  {
+   "number": "222",
+   "y": 616.5,
+   "x": 305.9,
+   "title": "Candidiasis",
+   "pdf_page": 1749,
+   "printed": "1706",
+   "first_pdf_page": 1749,
+   "last_pdf_page": 1756,
+   "title_outline": "Candidiasis"
+  },
+  {
+   "number": "223",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Aspergillosis",
+   "pdf_page": 1756,
+   "printed": "1713",
+   "first_pdf_page": 1756,
+   "last_pdf_page": 1760,
+   "title_outline": "Aspergillosis"
+  },
+  {
+   "number": "224",
+   "y": 600.6,
+   "x": 320.9,
+   "title": "Mucormycosis",
+   "pdf_page": 1760,
+   "printed": "1717",
+   "first_pdf_page": 1760,
+   "last_pdf_page": 1765,
+   "title_outline": "Mucormycosis"
+  },
+  {
+   "number": "225",
+   "y": 411.5,
+   "x": 305.9,
+   "title": "Superficial Fungal Infections",
+   "pdf_page": 1765,
+   "printed": "1722",
+   "first_pdf_page": 1765,
+   "last_pdf_page": 1768,
+   "title_outline": "Superficial Fungal Infections"
+  },
+  {
+   "number": "226",
+   "y": 436.4,
+   "x": 320.9,
+   "title": "Uncommon Disseminated Fungal Infections",
+   "pdf_page": 1768,
+   "printed": "1725",
+   "first_pdf_page": 1768,
+   "last_pdf_page": 1773,
+   "title_outline": "Uncommon Disseminated Fungal Infections"
+  },
+  {
+   "number": "227",
+   "y": 304.6,
+   "x": 305.9,
+   "title": "Pneumocystis",
+   "pdf_page": 1773,
+   "printed": "1730",
+   "first_pdf_page": 1773,
+   "last_pdf_page": 1778,
+   "title_outline": "Pneumocystis Infections"
+  },
+  {
+   "number": "228",
+   "y": 77.6,
+   "x": 320.9,
+   "title": "Introduction to Parasitic Infections",
+   "pdf_page": 1778,
+   "printed": "1735",
+   "first_pdf_page": 1778,
+   "last_pdf_page": 1783,
+   "title_outline": "Introduction to Parasitic Infections"
+  },
+  {
+   "number": "229",
+   "y": 415.4,
+   "x": 40.4,
+   "title": "Agents Used to Treat Parasitic Infections",
+   "pdf_page": 1783,
+   "printed": "1740",
+   "first_pdf_page": 1783,
+   "last_pdf_page": 1796,
+   "title_outline": "Agents Used to Treat Parasitic Infections"
+  },
+  {
+   "number": "230",
+   "y": 62.8,
+   "x": 320.9,
+   "title": "Amebiasis and Infection with Free-Living Amebae",
+   "pdf_page": 1796,
+   "printed": "1753",
+   "first_pdf_page": 1796,
+   "last_pdf_page": 1803,
+   "title_outline": "Amebiasis and Infection with Free-Living Amebae"
+  },
+  {
+   "number": "231",
+   "y": 370.5,
+   "x": 40.4,
+   "title": "Malaria",
+   "pdf_page": 1803,
+   "printed": "1760",
+   "first_pdf_page": 1803,
+   "last_pdf_page": 1818,
+   "title_outline": "Malaria"
+  },
+  {
+   "number": "232",
+   "y": 507.2,
+   "x": 320.8,
+   "title": "Babesiosis",
+   "pdf_page": 1818,
+   "printed": "1775",
+   "first_pdf_page": 1818,
+   "last_pdf_page": 1824,
+   "title_outline": "Babesiosis"
+  },
+  {
+   "number": "233",
+   "y": 509.1,
+   "x": 55.4,
+   "title": "Leishmaniasis",
+   "pdf_page": 1824,
+   "printed": "1781",
+   "first_pdf_page": 1824,
+   "last_pdf_page": 1831,
+   "title_outline": "Leishmaniasis"
+  },
+  {
+   "number": "234",
+   "y": 30.8,
+   "x": 305.9,
+   "title": "Chagas Disease and African Trypanosomiasis",
+   "pdf_page": 1831,
+   "printed": "1788",
+   "first_pdf_page": 1831,
+   "last_pdf_page": 1840,
+   "title_outline": "Chagas Disease and African Trypanosomiasis"
+  },
+  {
+   "number": "235",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Toxoplasma",
+   "pdf_page": 1840,
+   "printed": "1797",
+   "first_pdf_page": 1840,
+   "last_pdf_page": 1847,
+   "title_outline": "Toxoplasma Infections"
+  },
+  {
+   "number": "236",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Protozoal Intestinal Infections and Trichomoniasis",
+   "pdf_page": 1847,
+   "printed": "1804",
+   "first_pdf_page": 1847,
+   "last_pdf_page": 1852,
+   "title_outline": "Protozoal Intestinal Infections and Trichomoniasis"
+  },
+  {
+   "number": "237",
+   "y": 477.6,
+   "x": 55.4,
+   "title": "Introduction to Helminthic Infections",
+   "pdf_page": 1852,
+   "printed": "1809",
+   "first_pdf_page": 1852,
+   "last_pdf_page": 1853,
+   "title_outline": "Introduction to Helminthic Infections"
+  },
+  {
+   "number": "238",
+   "y": 29.9,
+   "x": 305.9,
+   "title": "Trichinellosis and Other Tissue Nematode Infections",
+   "pdf_page": 1853,
+   "printed": "1810",
+   "first_pdf_page": 1853,
+   "last_pdf_page": 1857,
+   "title_outline": "Trichinellosis and Other Tissue Nematode Infections"
+  },
+  {
+   "number": "239",
+   "y": 30.5,
+   "x": 305.9,
+   "title": "Intestinal Nematode Infections",
+   "pdf_page": 1857,
+   "printed": "1814",
+   "first_pdf_page": 1857,
+   "last_pdf_page": 1862,
+   "title_outline": "Intestinal Nematode Infections"
+  },
+  {
+   "number": "240",
+   "y": 30.1,
+   "x": 320.9,
+   "title": "Filarial and Related Infections",
+   "pdf_page": 1862,
+   "printed": "1819",
+   "first_pdf_page": 1862,
+   "last_pdf_page": 1868,
+   "title_outline": "Filarial and Related Infections"
+  },
+  {
+   "number": "241",
+   "y": 276.1,
+   "x": 320.9,
+   "title": "Schistosomiasis and Other Trematode Infections",
+   "pdf_page": 1868,
+   "printed": "1825",
+   "first_pdf_page": 1868,
+   "last_pdf_page": 1875,
+   "title_outline": "Schistosomiasis and Other Trematode Infections"
+  },
+  {
+   "number": "242",
+   "y": 30.4,
+   "x": 305.9,
+   "title": "Cestode Infections",
+   "pdf_page": 1875,
+   "printed": "1832",
+   "first_pdf_page": 1875,
+   "last_pdf_page": 1884,
+   "title_outline": "Cestode Infections"
+  },
+  {
+   "number": "243",
+   "y": 112.4,
+   "x": 55.4,
+   "title": "Approach to the Patient with Possible Cardiovascular Disease",
+   "pdf_page": 1884,
+   "printed": "1841",
+   "first_pdf_page": 1884,
+   "last_pdf_page": 1886,
+   "title_outline": "Approach to the Patient with Possible Cardiovascular Disease"
+  },
+  {
+   "number": "244",
+   "y": 382.5,
+   "x": 320.9,
+   "title": "Basic Biology of the Cardiovascular System",
+   "pdf_page": 1886,
+   "printed": "1843",
+   "first_pdf_page": 1886,
+   "last_pdf_page": 1897,
+   "title_outline": "Basic Biology of the Cardiovascular System"
+  },
+  {
+   "number": "245",
+   "y": 148.1,
+   "x": 305.9,
+   "title": "Epidemiology of Cardiovascular Disease",
+   "pdf_page": 1897,
+   "printed": "1854",
+   "first_pdf_page": 1897,
+   "last_pdf_page": 1902,
+   "title_outline": "Epidemiology of Cardiovascular Disease"
+  },
+  {
+   "number": "246",
+   "y": 476.7,
+   "x": 55.4,
+   "title": "Physical Examination of the Cardiovascular System",
+   "pdf_page": 1902,
+   "printed": "1859",
+   "first_pdf_page": 1902,
+   "last_pdf_page": 1911,
+   "title_outline": "Physical Examination of the Cardiovascular System"
+  },
+  {
+   "number": "247",
+   "y": 164.1,
+   "x": 40.4,
+   "title": "Electrocardiography",
+   "pdf_page": 1911,
+   "printed": "1868",
+   "first_pdf_page": 1911,
+   "last_pdf_page": 1919,
+   "title_outline": "Electrocardiography"
+  },
+  {
+   "number": "248",
+   "y": 490.1,
+   "x": 40.4,
+   "title": "Noninvasive Cardiac Imaging: Echocardiography, Nuclear Cardiology, and Magnetic Resonance/ Computed Tomography Imaging",
+   "pdf_page": 1919,
+   "printed": "1876",
+   "first_pdf_page": 1919,
+   "last_pdf_page": 1946,
+   "title_outline": "Noninvasive Cardiac Imaging: Echocardiography, Nuclear Cardiology, and Magnetic Resonance/ Computed Tomography Imaging"
+  },
+  {
+   "number": "249",
+   "y": 459.9,
+   "x": 55.4,
+   "title": "Diagnostic Cardiac Catheterization and Coronary Angiography",
+   "pdf_page": 1946,
+   "printed": "1903",
+   "first_pdf_page": 1946,
+   "last_pdf_page": 1953,
+   "title_outline": "Diagnostic Cardiac Catheterization and Coronary Angiography"
+  },
+  {
+   "number": "250",
+   "y": 610.2,
+   "x": 40.4,
+   "title": "Principles of Clinical Cardiac Electrophysiology",
+   "pdf_page": 1953,
+   "printed": "1910",
+   "first_pdf_page": 1953,
+   "last_pdf_page": 1960,
+   "title_outline": "Principles of Clinical Cardiac Electrophysiology"
+  },
+  {
+   "number": "251",
+   "y": 30.2,
+   "x": 320.7,
+   "title": "The Bradyarrhythmias: Disorders of the Sinoatrial Node",
+   "pdf_page": 1960,
+   "printed": "1917",
+   "first_pdf_page": 1960,
+   "last_pdf_page": 1967,
+   "title_outline": "The Bradyarrhythmias: Disorders of the Sinoatrial Node"
+  },
+  {
+   "number": "252",
+   "y": 29.9,
+   "x": 305.9,
+   "title": "The Bradyarrhythmias: Disorders of the Atrioventricular Node",
+   "pdf_page": 1967,
+   "printed": "1924",
+   "first_pdf_page": 1967,
+   "last_pdf_page": 1975,
+   "title_outline": "The Bradyarrhythmias: Disorders of the Atrioventricular Node"
+  },
+  {
+   "number": "253",
+   "y": 190.2,
+   "x": 40.4,
+   "title": "Approach to Supraventricular Arrhythmias",
+   "pdf_page": 1975,
+   "printed": "1932",
+   "first_pdf_page": 1975,
+   "last_pdf_page": 1978,
+   "title_outline": "Approach to Supraventricular Arrhythmias"
+  },
+  {
+   "number": "254",
+   "y": 334.3,
+   "x": 55.4,
+   "title": "Physiologic and Nonphysiologic Sinus Rhythm",
+   "pdf_page": 1978,
+   "printed": "1935",
+   "first_pdf_page": 1978,
+   "last_pdf_page": 1980,
+   "title_outline": "Physiologic and Nonphysiologic Sinus Rhythm"
+  },
+  {
+   "number": "255",
+   "y": 251.8,
+   "x": 55.4,
+   "title": "Focal Atrial Tachycardia",
+   "pdf_page": 1980,
+   "printed": "1937",
+   "first_pdf_page": 1980,
+   "last_pdf_page": 1981,
+   "title_outline": "Focal Atrial Tachycardia"
+  },
+  {
+   "number": "256",
+   "y": 595.1,
+   "x": 305.9,
+   "title": "Paroxysmal Supraventricular Tachycardias",
+   "pdf_page": 1981,
+   "printed": "1938",
+   "first_pdf_page": 1981,
+   "last_pdf_page": 1986,
+   "title_outline": "Paroxysmal Supraventricular Tachycardias"
+  },
+  {
+   "number": "257",
+   "y": 134.0,
+   "x": 321.4,
+   "title": "Common Atrial Flutter and Macroreentrant and Multifocal Atrial Tachycardias",
+   "pdf_page": 1986,
+   "printed": "1943",
+   "first_pdf_page": 1986,
+   "last_pdf_page": 1990,
+   "title_outline": "Common Atrial Flutter and Macroreentrant and Multifocal Atrial Tachycardias"
+  },
+  {
+   "number": "258",
+   "y": 259.4,
+   "x": 55.4,
+   "title": "Atrial Fibrillation",
+   "pdf_page": 1990,
+   "printed": "1947",
+   "first_pdf_page": 1990,
+   "last_pdf_page": 1997,
+   "title_outline": "Atrial Fibrillation"
+  },
+  {
+   "number": "259",
+   "y": 351.8,
+   "x": 305.9,
+   "title": "Approach to Ventricular Arrhythmias",
+   "pdf_page": 1997,
+   "printed": "1954",
+   "first_pdf_page": 1997,
+   "last_pdf_page": 2003,
+   "title_outline": "Approach to Ventricular Arrhythmias"
+  },
+  {
+   "number": "260",
+   "y": 286.9,
+   "x": 40.4,
+   "title": "Premature Ventricular Contractions, Nonsustained Ventricular Tachycardia, and Accelerated Idioventricular Rhythm",
+   "pdf_page": 2003,
+   "printed": "1960",
+   "first_pdf_page": 2003,
+   "last_pdf_page": 2006,
+   "title_outline": "Premature Ventricular Contractions, Nonsustained Ventricular Tachycardia, and Accelerated Idioventricular Rhythm"
+  },
+  {
+   "number": "261",
+   "y": 340.6,
+   "x": 320.9,
+   "title": "Sustained Ventricular Tachycardia",
+   "pdf_page": 2006,
+   "printed": "1963",
+   "first_pdf_page": 2006,
+   "last_pdf_page": 2011,
+   "title_outline": "Sustained Ventricular Tachycardia"
+  },
+  {
+   "number": "262",
+   "y": 554.1,
+   "x": 305.9,
+   "title": "Polymorphic Ventricular Tachycardia and Ventricular Fibrillation",
+   "pdf_page": 2011,
+   "printed": "1968",
+   "first_pdf_page": 2011,
+   "last_pdf_page": 2015,
+   "title_outline": "Polymorphic Ventricular Tachycardia and Ventricular Fibrillation"
+  },
+  {
+   "number": "263",
+   "y": 211.0,
+   "x": 40.4,
+   "title": "Electrical Storm and Incessant Ventricular Tachycardia",
+   "pdf_page": 2015,
+   "printed": "1972",
+   "first_pdf_page": 2015,
+   "last_pdf_page": 2018,
+   "title_outline": "Electrical Storm and Incessant Ventricular Tachycardia"
+  },
+  {
+   "number": "264",
+   "y": 401.7,
+   "x": 321.2,
+   "title": "Heart Failure: Pathophysiology and Diagnosis",
+   "pdf_page": 2018,
+   "printed": "1975",
+   "first_pdf_page": 2018,
+   "last_pdf_page": 2030,
+   "title_outline": "Heart Failure: Pathophysiology and Diagnosis"
+  },
+  {
+   "number": "265",
+   "y": 526.8,
+   "x": 55.4,
+   "title": "Heart Failure: Management",
+   "pdf_page": 2030,
+   "printed": "1987",
+   "first_pdf_page": 2030,
+   "last_pdf_page": 2044,
+   "title_outline": "Heart Failure: Management"
+  },
+  {
+   "number": "266",
+   "y": 134.4,
+   "x": 321.5,
+   "title": "Classification of Cardiomyopathy",
+   "pdf_page": 2044,
+   "printed": "2001",
+   "first_pdf_page": 2044,
+   "last_pdf_page": 2046,
+   "title_outline": "Classification of Cardiomyopathy"
+  },
+  {
+   "number": "267",
+   "y": 30.5,
+   "x": 320.9,
+   "title": "Genetic Cardiomyopathies",
+   "pdf_page": 2046,
+   "printed": "2003",
+   "first_pdf_page": 2046,
+   "last_pdf_page": 2054,
+   "title_outline": "Genetic Cardiomyopathies"
+  },
+  {
+   "number": "268",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Acute and Chronic Myocarditis",
+   "pdf_page": 2054,
+   "printed": "2011",
+   "first_pdf_page": 2054,
+   "last_pdf_page": 2058,
+   "title_outline": "Acute and Chronic Myocarditis"
+  },
+  {
+   "number": "269",
+   "y": 29.9,
+   "x": 320.9,
+   "title": "Dilated Cardiomyopathies",
+   "pdf_page": 2058,
+   "printed": "2015",
+   "first_pdf_page": 2058,
+   "last_pdf_page": 2063,
+   "title_outline": "Dilated Cardiomyopathies"
+  },
+  {
+   "number": "270",
+   "y": 309.0,
+   "x": 40.4,
+   "title": "Amyloidosis and Other Restrictive Cardiomyopathies",
+   "pdf_page": 2063,
+   "printed": "2020",
+   "first_pdf_page": 2063,
+   "last_pdf_page": 2071,
+   "title_outline": "Amyloidosis and Other Restrictive Cardiomyopathies"
+  },
+  {
+   "number": "271",
+   "y": 415.6,
+   "x": 40.4,
+   "title": "Cardiac Transplantation and Prolonged Assisted Circulation",
+   "pdf_page": 2071,
+   "printed": "2028",
+   "first_pdf_page": 2071,
+   "last_pdf_page": 2076,
+   "title_outline": "Cardiac Transplantation and Prolonged Assisted Circulation"
+  },
+  {
+   "number": "272",
+   "y": 324.6,
+   "x": 320.9,
+   "title": "Aortic Stenosis",
+   "pdf_page": 2076,
+   "printed": "2033",
+   "first_pdf_page": 2076,
+   "last_pdf_page": 2086,
+   "title_outline": "Aortic Stenosis"
+  },
+  {
+   "number": "273",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Aortic Regurgitation",
+   "pdf_page": 2086,
+   "printed": "2043",
+   "first_pdf_page": 2086,
+   "last_pdf_page": 2091,
+   "title_outline": "Aortic Regurgitation"
+  },
+  {
+   "number": "274",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Mitral Stenosis",
+   "pdf_page": 2091,
+   "printed": "2048",
+   "first_pdf_page": 2091,
+   "last_pdf_page": 2095,
+   "title_outline": "Mitral Stenosis"
+  },
+  {
+   "number": "275",
+   "y": 328.9,
+   "x": 40.0,
+   "title": "Mitral Regurgitation",
+   "pdf_page": 2095,
+   "printed": "2052",
+   "first_pdf_page": 2095,
+   "last_pdf_page": 2100,
+   "title_outline": "Mitral Regurgitation"
+  },
+  {
+   "number": "276",
+   "y": 30.6,
+   "x": 320.9,
+   "title": "Mitral Valve Prolapse",
+   "pdf_page": 2100,
+   "printed": "2057",
+   "first_pdf_page": 2100,
+   "last_pdf_page": 2102,
+   "title_outline": "Mitral Valve Prolapse"
+  },
+  {
+   "number": "277",
+   "y": 631.0,
+   "x": 55.4,
+   "title": "Tricuspid Valve Disease",
+   "pdf_page": 2102,
+   "printed": "2059",
+   "first_pdf_page": 2102,
+   "last_pdf_page": 2106,
+   "title_outline": "Tricuspid Valve Disease"
+  },
+  {
+   "number": "278",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Pulmonic Valve Disease",
+   "pdf_page": 2106,
+   "printed": "2063",
+   "first_pdf_page": 2106,
+   "last_pdf_page": 2108,
+   "title_outline": "Pulmonic Valve Disease"
+  },
+  {
+   "number": "279",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Multiple and Mixed Valvular Heart Disease",
+   "pdf_page": 2108,
+   "printed": "2065",
+   "first_pdf_page": 2108,
+   "last_pdf_page": 2110,
+   "title_outline": "Multiple and Mixed Valvular Heart Disease"
+  },
+  {
+   "number": "280",
+   "y": 30.4,
+   "x": 320.5,
+   "title": "Congenital Heart Disease in the Adult",
+   "pdf_page": 2110,
+   "printed": "2067",
+   "first_pdf_page": 2110,
+   "last_pdf_page": 2121,
+   "title_outline": "Congenital Heart Disease in the Adult"
+  },
+  {
+   "number": "281",
+   "y": 464.6,
+   "x": 305.9,
+   "title": "Pericardial Disease",
+   "pdf_page": 2121,
+   "printed": "2078",
+   "first_pdf_page": 2121,
+   "last_pdf_page": 2127,
+   "title_outline": "Pericardial Disease"
+  },
+  {
+   "number": "282",
+   "y": 624.6,
+   "x": 305.0,
+   "title": "Atrial Myxoma and Other Cardiac Tumors",
+   "pdf_page": 2127,
+   "printed": "2084",
+   "first_pdf_page": 2127,
+   "last_pdf_page": 2130,
+   "title_outline": "Atrial Myxoma and Other Cardiac Tumors"
+  },
+  {
+   "number": "283",
+   "y": 518.3,
+   "x": 320.9,
+   "title": "Cardiac Trauma",
+   "pdf_page": 2130,
+   "printed": "2087",
+   "first_pdf_page": 2130,
+   "last_pdf_page": 2133,
+   "title_outline": "Cardiac Trauma"
+  },
+  {
+   "number": "284",
+   "y": 79.7,
+   "x": 40.4,
+   "title": "Ischemic Heart Disease",
+   "pdf_page": 2133,
+   "printed": "2090",
+   "first_pdf_page": 2133,
+   "last_pdf_page": 2149,
+   "title_outline": "Ischemic Heart Disease"
+  },
+  {
+   "number": "285",
+   "y": 30.2,
+   "x": 305.4,
+   "title": "Non-ST-Segment Elevation Acute Coronary Syndrome (Non-ST-Segment Elevation Myocardial Infarction and Unstable Angina)",
+   "pdf_page": 2149,
+   "printed": "2106",
+   "first_pdf_page": 2149,
+   "last_pdf_page": 2156,
+   "title_outline": "Non-ST-Segment Elevation Acute Coronary Syndrome (Non-ST-Segment Elevation Myocardial Infarction and Unstable Angina)"
+  },
+  {
+   "number": "286",
+   "y": 517.0,
+   "x": 55.4,
+   "title": "ST-Segment Elevation Myocardial Infarction",
+   "pdf_page": 2156,
+   "printed": "2113",
+   "first_pdf_page": 2156,
+   "last_pdf_page": 2169,
+   "title_outline": "ST-Segment Elevation Myocardial Infarction"
+  },
+  {
+   "number": "287",
+   "y": 345.5,
+   "x": 305.9,
+   "title": "Percutaneous Coronary Interventions and Other Interventional Procedures",
+   "pdf_page": 2169,
+   "printed": "2126",
+   "first_pdf_page": 2169,
+   "last_pdf_page": 2176,
+   "title_outline": "Percutaneous Coronary Interventions and Other Interventional Procedures"
+  },
+  {
+   "number": "288",
+   "y": 179.0,
+   "x": 55.4,
+   "title": "Hypertension",
+   "pdf_page": 2176,
+   "printed": "2133",
+   "first_pdf_page": 2176,
+   "last_pdf_page": 2193,
+   "title_outline": "Hypertension"
+  },
+  {
+   "number": "289",
+   "y": 172.6,
+   "x": 40.4,
+   "title": "Renovascular Disease",
+   "pdf_page": 2193,
+   "printed": "2150",
+   "first_pdf_page": 2193,
+   "last_pdf_page": 2197,
+   "title_outline": "Renovascular Disease"
+  },
+  {
+   "number": "290",
+   "y": 29.9,
+   "x": 305.9,
+   "title": "Deep-Venous Thrombosis and Pulmonary Thromboembolism",
+   "pdf_page": 2197,
+   "printed": "2154",
+   "first_pdf_page": 2197,
+   "last_pdf_page": 2208,
+   "title_outline": "Deep-Venous Thrombosis and Pulmonary Thromboembolism"
+  },
+  {
+   "number": "291",
+   "y": 377.0,
+   "x": 55.4,
+   "title": "Diseases of the Aorta",
+   "pdf_page": 2208,
+   "printed": "2165",
+   "first_pdf_page": 2208,
+   "last_pdf_page": 2215,
+   "title_outline": "Diseases of the Aorta"
+  },
+  {
+   "number": "292",
+   "y": 230.6,
+   "x": 40.4,
+   "title": "Arterial Diseases of the Extremities",
+   "pdf_page": 2215,
+   "printed": "2172",
+   "first_pdf_page": 2215,
+   "last_pdf_page": 2222,
+   "title_outline": "Arterial Diseases of the Extremities"
+  },
+  {
+   "number": "293",
+   "y": 175.1,
+   "x": 320.9,
+   "title": "Chronic Venous Disease and Lymphedema",
+   "pdf_page": 2222,
+   "printed": "2179",
+   "first_pdf_page": 2222,
+   "last_pdf_page": 2228,
+   "title_outline": "Chronic Venous Disease and Lymphedema"
+  },
+  {
+   "number": "294",
+   "y": 30.0,
+   "x": 320.5,
+   "title": "Pulmonary Hypertension",
+   "pdf_page": 2228,
+   "printed": "2185",
+   "first_pdf_page": 2228,
+   "last_pdf_page": 2242,
+   "title_outline": "Pulmonary Hypertension"
+  },
+  {
+   "number": "295",
+   "y": 112.5,
+   "x": 55.4,
+   "title": "Approach to the Patient with Disease of the Respiratory System",
+   "pdf_page": 2242,
+   "printed": "2199",
+   "first_pdf_page": 2242,
+   "last_pdf_page": 2244,
+   "title_outline": "Approach to the Patient with Disease of the Respiratory System"
+  },
+  {
+   "number": "296",
+   "y": 30.3,
+   "x": 320.9,
+   "title": "Disturbances of Respiratory Function",
+   "pdf_page": 2244,
+   "printed": "2201",
+   "first_pdf_page": 2244,
+   "last_pdf_page": 2250,
+   "title_outline": "Disturbances of Respiratory Function"
+  },
+  {
+   "number": "297",
+   "y": 601.5,
+   "x": 320.9,
+   "title": "Diagnostic Procedures in Respiratory Disease",
+   "pdf_page": 2250,
+   "printed": "2207",
+   "first_pdf_page": 2250,
+   "last_pdf_page": 2258,
+   "title_outline": "Diagnostic Procedures in Respiratory Disease"
+  },
+  {
+   "number": "298",
+   "y": 600.2,
+   "x": 320.9,
+   "title": "Asthma",
+   "pdf_page": 2258,
+   "printed": "2215",
+   "first_pdf_page": 2258,
+   "last_pdf_page": 2271,
+   "title_outline": "Asthma"
+  },
+  {
+   "number": "299",
+   "y": 529.4,
+   "x": 40.4,
+   "title": "Hypersensitivity Pneumonitis and Pulmonary Infiltrates with Eosinophilia",
+   "pdf_page": 2271,
+   "printed": "2228",
+   "first_pdf_page": 2271,
+   "last_pdf_page": 2277,
+   "title_outline": "Hypersensitivity Pneumonitis and Pulmonary Infiltrates with Eosinophilia"
+  },
+  {
+   "number": "300",
+   "y": 386.6,
+   "x": 305.9,
+   "title": "Occupational and Environmental Lung Disease",
+   "pdf_page": 2277,
+   "printed": "2234",
+   "first_pdf_page": 2277,
+   "last_pdf_page": 2285,
+   "title_outline": "Occupational and Environmental Lung Disease"
+  },
+  {
+   "number": "301",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Bronchiectasis",
+   "pdf_page": 2285,
+   "printed": "2242",
+   "first_pdf_page": 2285,
+   "last_pdf_page": 2288,
+   "title_outline": "Bronchiectasis"
+  },
+  {
+   "number": "302",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Cystic Fibrosis",
+   "pdf_page": 2288,
+   "printed": "2245",
+   "first_pdf_page": 2288,
+   "last_pdf_page": 2292,
+   "title_outline": "Cystic Fibrosis"
+  },
+  {
+   "number": "303",
+   "y": 454.8,
+   "x": 55.4,
+   "title": "Chronic Obstructive Pulmonary Disease",
+   "pdf_page": 2292,
+   "printed": "2249",
+   "first_pdf_page": 2292,
+   "last_pdf_page": 2302,
+   "title_outline": "Chronic Obstructive Pulmonary Disease"
+  },
+  {
+   "number": "304",
+   "y": 432.6,
+   "x": 320.9,
+   "title": "Interstitial Lung Disease",
+   "pdf_page": 2302,
+   "printed": "2259",
+   "first_pdf_page": 2302,
+   "last_pdf_page": 2310,
+   "title_outline": "Interstitial Lung Disease"
+  },
+  {
+   "number": "305",
+   "y": 253.6,
+   "x": 55.4,
+   "title": "Disorders of the Pleura",
+   "pdf_page": 2310,
+   "printed": "2267",
+   "first_pdf_page": 2310,
+   "last_pdf_page": 2314,
+   "title_outline": "Disorders of the Pleura"
+  },
+  {
+   "number": "306",
+   "y": 588.6,
+   "x": 55.4,
+   "title": "Disorders of the Mediastinum",
+   "pdf_page": 2314,
+   "printed": "2271",
+   "first_pdf_page": 2314,
+   "last_pdf_page": 2316,
+   "title_outline": "Disorders of the Mediastinum"
+  },
+  {
+   "number": "307",
+   "y": 609.8,
+   "x": 55.4,
+   "title": "Disorders of Ventilation",
+   "pdf_page": 2316,
+   "printed": "2273",
+   "first_pdf_page": 2316,
+   "last_pdf_page": 2320,
+   "title_outline": "Disorders of Ventilation"
+  },
+  {
+   "number": "308",
+   "y": 30.6,
+   "x": 320.9,
+   "title": "Sleep Apnea",
+   "pdf_page": 2320,
+   "printed": "2277",
+   "first_pdf_page": 2320,
+   "last_pdf_page": 2326,
+   "title_outline": "Sleep Apnea"
+  },
+  {
+   "number": "309",
+   "y": 29.6,
+   "x": 55.4,
+   "title": "Lung Transplantation",
+   "pdf_page": 2326,
+   "printed": "2283",
+   "first_pdf_page": 2326,
+   "last_pdf_page": 2330,
+   "title_outline": "Lung Transplantation"
+  },
+  {
+   "number": "310",
+   "y": 584.4,
+   "x": 320.9,
+   "title": "Interventional Pulmonary Medicine",
+   "pdf_page": 2330,
+   "printed": "2287",
+   "first_pdf_page": 2330,
+   "last_pdf_page": 2334,
+   "title_outline": "Interventional Pulmonary Medicine"
+  },
+  {
+   "number": "311",
+   "y": 98.0,
+   "x": 55.4,
+   "title": "Approach to the Patient with Critical Illness",
+   "pdf_page": 2334,
+   "printed": "2291",
+   "first_pdf_page": 2334,
+   "last_pdf_page": 2342,
+   "title_outline": "Approach to the Patient with Critical Illness"
+  },
+  {
+   "number": "312",
+   "y": 30.7,
+   "x": 320.9,
+   "title": "Acute Respiratory Distress Syndrome",
+   "pdf_page": 2342,
+   "printed": "2299",
+   "first_pdf_page": 2342,
+   "last_pdf_page": 2347,
+   "title_outline": "Acute Respiratory Distress Syndrome"
+  },
+  {
+   "number": "313",
+   "y": 572.6,
+   "x": 40.4,
+   "title": "Mechanical Ventilatory Support",
+   "pdf_page": 2347,
+   "printed": "2304",
+   "first_pdf_page": 2347,
+   "last_pdf_page": 2352,
+   "title_outline": "Mechanical Ventilatory Support"
+  },
+  {
+   "number": "314",
+   "y": 625.1,
+   "x": 320.9,
+   "title": "Approach to the Patient with Shock",
+   "pdf_page": 2352,
+   "printed": "2309",
+   "first_pdf_page": 2352,
+   "last_pdf_page": 2359,
+   "title_outline": "Approach to the Patient with Shock"
+  },
+  {
+   "number": "315",
+   "y": 212.0,
+   "x": 40.4,
+   "title": "Sepsis and Septic Shock",
+   "pdf_page": 2359,
+   "printed": "2316",
+   "first_pdf_page": 2359,
+   "last_pdf_page": 2367,
+   "title_outline": "Sepsis and Septic Shock"
+  },
+  {
+   "number": "316",
+   "y": 426.4,
+   "x": 305.9,
+   "title": "Cardiogenic Shock and Pulmonary Edema",
+   "pdf_page": 2367,
+   "printed": "2324",
+   "first_pdf_page": 2367,
+   "last_pdf_page": 2375,
+   "title_outline": "Cardiogenic Shock and Pulmonary Edema"
+  },
+  {
+   "number": "317",
+   "y": 576.9,
+   "x": 40.4,
+   "title": "Cardiovascular Collapse, Cardiac Arrest, and Sudden Cardiac Death",
+   "pdf_page": 2375,
+   "printed": "2332",
+   "first_pdf_page": 2375,
+   "last_pdf_page": 2385,
+   "title_outline": "Cardiovascular Collapse, Cardiac Arrest, and Sudden Cardiac Death"
+  },
+  {
+   "number": "318",
+   "y": 63.3,
+   "x": 306.0,
+   "title": "Nervous System Disorders in Critical Care",
+   "pdf_page": 2385,
+   "printed": "2342",
+   "first_pdf_page": 2385,
+   "last_pdf_page": 2396,
+   "title_outline": "Nervous System Disorders in Critical Care"
+  },
+  {
+   "number": "319",
+   "y": 64.1,
+   "x": 55.4,
+   "title": "Approach to the Patient with Renal Disease or Urinary Tract Disease",
+   "pdf_page": 2396,
+   "printed": "2353",
+   "first_pdf_page": 2396,
+   "last_pdf_page": 2406,
+   "title_outline": "Approach to the Patient with Renal Disease or Urinary Tract Disease"
+  },
+  {
+   "number": "320",
+   "y": 29.5,
+   "x": 320.9,
+   "title": "Cell Biology and Physiology of the Kidney",
+   "pdf_page": 2406,
+   "printed": "2363",
+   "first_pdf_page": 2406,
+   "last_pdf_page": 2415,
+   "title_outline": "Cell Biology and Physiology of the Kidney"
+  },
+  {
+   "number": "321",
+   "y": 172.2,
+   "x": 305.9,
+   "title": "Acute Kidney Injury",
+   "pdf_page": 2415,
+   "printed": "2372",
+   "first_pdf_page": 2415,
+   "last_pdf_page": 2428,
+   "title_outline": "Acute Kidney Injury"
+  },
+  {
+   "number": "322",
+   "y": 214.1,
+   "x": 320.9,
+   "title": "Chronic Kidney Disease",
+   "pdf_page": 2428,
+   "printed": "2385",
+   "first_pdf_page": 2428,
+   "last_pdf_page": 2441,
+   "title_outline": "Chronic Kidney Disease"
+  },
+  {
+   "number": "323",
+   "y": 29.8,
+   "x": 40.4,
+   "title": "Dialysis in the Treatment of Kidney Failure",
+   "pdf_page": 2441,
+   "printed": "2398",
+   "first_pdf_page": 2441,
+   "last_pdf_page": 2445,
+   "title_outline": "Dialysis in the Treatment of Kidney Failure"
+  },
+  {
+   "number": "324",
+   "y": 396.1,
+   "x": 40.4,
+   "title": "Interventional Nephrology",
+   "pdf_page": 2445,
+   "printed": "2402",
+   "first_pdf_page": 2445,
+   "last_pdf_page": 2448,
+   "title_outline": "Interventional Nephrology"
+  },
+  {
+   "number": "325",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Kidney Transplantation",
+   "pdf_page": 2448,
+   "printed": "2405",
+   "first_pdf_page": 2448,
+   "last_pdf_page": 2454,
+   "title_outline": "Kidney Transplantation"
+  },
+  {
+   "number": "326",
+   "y": 150.6,
+   "x": 320.9,
+   "title": "Glomerular Diseases",
+   "pdf_page": 2454,
+   "printed": "2411",
+   "first_pdf_page": 2454,
+   "last_pdf_page": 2473,
+   "title_outline": "Glomerular Diseases"
+  },
+  {
+   "number": "327",
+   "y": 29.3,
+   "x": 40.4,
+   "title": "Polycystic Kidney Disease and Other Inherited Disorders of Tubule Growth and Development",
+   "pdf_page": 2473,
+   "printed": "2430",
+   "first_pdf_page": 2473,
+   "last_pdf_page": 2480,
+   "title_outline": "Polycystic Kidney Disease and Other Inherited Disorders of Tubule Growth and Development"
+  },
+  {
+   "number": "328",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Tubulointerstitial Diseases of the Kidney",
+   "pdf_page": 2480,
+   "printed": "2437",
+   "first_pdf_page": 2480,
+   "last_pdf_page": 2487,
+   "title_outline": "Tubulointerstitial Diseases of the Kidney"
+  },
+  {
+   "number": "329",
+   "y": 513.1,
+   "x": 40.4,
+   "title": "Thrombotic Renovascular Disorders",
+   "pdf_page": 2487,
+   "printed": "2444",
+   "first_pdf_page": 2487,
+   "last_pdf_page": 2491,
+   "title_outline": "Thrombotic Renovascular Disorders"
+  },
+  {
+   "number": "330",
+   "y": 601.1,
+   "x": 40.4,
+   "title": "Nephrolithiasis",
+   "pdf_page": 2491,
+   "printed": "2448",
+   "first_pdf_page": 2491,
+   "last_pdf_page": 2496,
+   "title_outline": "Nephrolithiasis"
+  },
+  {
+   "number": "331",
+   "y": 464.1,
+   "x": 320.9,
+   "title": "Urinary Tract Obstruction",
+   "pdf_page": 2496,
+   "printed": "2453",
+   "first_pdf_page": 2496,
+   "last_pdf_page": 2502,
+   "title_outline": "Urinary Tract Obstruction"
+  },
+  {
+   "number": "332",
+   "y": 103.9,
+   "x": 55.4,
+   "title": "Approach to the Patient with Gastrointestinal Disease",
+   "pdf_page": 2502,
+   "printed": "2459",
+   "first_pdf_page": 2502,
+   "last_pdf_page": 2507,
+   "title_outline": "Approach to the Patient with Gastrointestinal Disease"
+  },
+  {
+   "number": "333",
+   "y": 611.6,
+   "x": 305.9,
+   "title": "Gastrointestinal Endoscopy",
+   "pdf_page": 2507,
+   "printed": "2464",
+   "first_pdf_page": 2507,
+   "last_pdf_page": 2546,
+   "title_outline": "Gastrointestinal Endoscopy"
+  },
+  {
+   "number": "334",
+   "y": 307.6,
+   "x": 320.9,
+   "title": "Diseases of the Esophagus",
+   "pdf_page": 2546,
+   "printed": "2503",
+   "first_pdf_page": 2546,
+   "last_pdf_page": 2557,
+   "title_outline": "Diseases of the Esophagus"
+  },
+  {
+   "number": "335",
+   "y": 162.1,
+   "x": 305.9,
+   "title": "Peptic Ulcer Disease and Related Disorders",
+   "pdf_page": 2557,
+   "printed": "2514",
+   "first_pdf_page": 2557,
+   "last_pdf_page": 2583,
+   "title_outline": "Peptic Ulcer Disease and Related Disorders"
+  },
+  {
+   "number": "336",
+   "y": 224.9,
+   "x": 305.9,
+   "title": "Disorders of Absorption",
+   "pdf_page": 2583,
+   "printed": "2540",
+   "first_pdf_page": 2583,
+   "last_pdf_page": 2594,
+   "title_outline": "Disorders of Absorption"
+  },
+  {
+   "number": "337",
+   "y": 636.1,
+   "x": 56.0,
+   "title": "Inflammatory Bowel Disease",
+   "pdf_page": 2594,
+   "printed": "2551",
+   "first_pdf_page": 2594,
+   "last_pdf_page": 2614,
+   "title_outline": "Inflammatory Bowel Disease"
+  },
+  {
+   "number": "338",
+   "y": 372.1,
+   "x": 55.4,
+   "title": "Irritable Bowel Syndrome",
+   "pdf_page": 2614,
+   "printed": "2571",
+   "first_pdf_page": 2614,
+   "last_pdf_page": 2621,
+   "title_outline": "Irritable Bowel Syndrome"
+  },
+  {
+   "number": "339",
+   "y": 507.5,
+   "x": 40.4,
+   "title": "Diverticular Disease and Common Anorectal Disorders",
+   "pdf_page": 2621,
+   "printed": "2578",
+   "first_pdf_page": 2621,
+   "last_pdf_page": 2629,
+   "title_outline": "Diverticular Disease and Common Anorectal Disorders"
+  },
+  {
+   "number": "340",
+   "y": 531.4,
+   "x": 305.9,
+   "title": "Mesenteric Vascular Insufficiency",
+   "pdf_page": 2629,
+   "printed": "2586",
+   "first_pdf_page": 2629,
+   "last_pdf_page": 2632,
+   "title_outline": "Mesenteric Vascular Insufficiency"
+  },
+  {
+   "number": "341",
+   "y": 162.5,
+   "x": 320.9,
+   "title": "Acute Intestinal Obstruction",
+   "pdf_page": 2632,
+   "printed": "2589",
+   "first_pdf_page": 2632,
+   "last_pdf_page": 2637,
+   "title_outline": "Acute Intestinal Obstruction"
+  },
+  {
+   "number": "342",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Acute Appendicitis and Peritonitis",
+   "pdf_page": 2637,
+   "printed": "2594",
+   "first_pdf_page": 2637,
+   "last_pdf_page": 2641,
+   "title_outline": "Acute Appendicitis and Peritonitis"
+  },
+  {
+   "number": "343",
+   "y": 258.4,
+   "x": 40.4,
+   "title": "Nutrient Requirements and Dietary Assessment",
+   "pdf_page": 2641,
+   "printed": "2598",
+   "first_pdf_page": 2641,
+   "last_pdf_page": 2648,
+   "title_outline": "Nutrient Requirements and Dietary Assessment"
+  },
+  {
+   "number": "344",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Vitamin and Trace Mineral Deficiency and Excess",
+   "pdf_page": 2648,
+   "printed": "2605",
+   "first_pdf_page": 2648,
+   "last_pdf_page": 2658,
+   "title_outline": "Vitamin and Trace Mineral Deficiency and Excess"
+  },
+  {
+   "number": "345",
+   "y": 592.1,
+   "x": 321.2,
+   "title": "Malnutrition and Nutritional Assessment",
+   "pdf_page": 2658,
+   "printed": "2615",
+   "first_pdf_page": 2658,
+   "last_pdf_page": 2662,
+   "title_outline": "Malnutrition and Nutritional Assessment"
+  },
+  {
+   "number": "346",
+   "y": 593.0,
+   "x": 55.4,
+   "title": "Enteral and Parenteral Nutrition",
+   "pdf_page": 2662,
+   "printed": "2619",
+   "first_pdf_page": 2662,
+   "last_pdf_page": 2670,
+   "title_outline": "Enteral and Parenteral Nutrition"
+  },
+  {
+   "number": "347",
+   "y": 193.7,
+   "x": 55.4,
+   "title": "Approach to the Patient with Liver Disease",
+   "pdf_page": 2670,
+   "printed": "2627",
+   "first_pdf_page": 2670,
+   "last_pdf_page": 2676,
+   "title_outline": "Approach to the Patient with Liver Disease"
+  },
+  {
+   "number": "348",
+   "y": 383.2,
+   "x": 320.8,
+   "title": "Evaluation of Liver Function",
+   "pdf_page": 2676,
+   "printed": "2633",
+   "first_pdf_page": 2676,
+   "last_pdf_page": 2680,
+   "title_outline": "Evaluation of Liver Function"
+  },
+  {
+   "number": "349",
+   "y": 611.1,
+   "x": 55.4,
+   "title": "The Hyperbilirubinemias",
+   "pdf_page": 2680,
+   "printed": "2637",
+   "first_pdf_page": 2680,
+   "last_pdf_page": 2686,
+   "title_outline": "The Hyperbilirubinemias"
+  },
+  {
+   "number": "350",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Acute Viral Hepatitis",
+   "pdf_page": 2686,
+   "printed": "2643",
+   "first_pdf_page": 2686,
+   "last_pdf_page": 2708,
+   "title_outline": "Acute Viral Hepatitis"
+  },
+  {
+   "number": "351",
+   "y": 424.4,
+   "x": 55.9,
+   "title": "Toxic and Drug-Induced Hepatitis",
+   "pdf_page": 2708,
+   "printed": "2665",
+   "first_pdf_page": 2708,
+   "last_pdf_page": 2716,
+   "title_outline": "Toxic and Drug-Induced Hepatitis"
+  },
+  {
+   "number": "352",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Chronic Hepatitis",
+   "pdf_page": 2716,
+   "printed": "2673",
+   "first_pdf_page": 2716,
+   "last_pdf_page": 2740,
+   "title_outline": "Chronic Hepatitis"
+  },
+  {
+   "number": "353",
+   "y": 396.1,
+   "x": 321.1,
+   "title": "Alcohol-Associated Liver Disease",
+   "pdf_page": 2740,
+   "printed": "2697",
+   "first_pdf_page": 2740,
+   "last_pdf_page": 2743,
+   "title_outline": "Alcohol-Associated Liver Disease"
+  },
+  {
+   "number": "354",
+   "y": 481.6,
+   "x": 40.5,
+   "title": "Metabolic Dysfunction–Associated Steatotic Liver Disease and Steatohepatitis",
+   "pdf_page": 2743,
+   "printed": "2700",
+   "first_pdf_page": 2743,
+   "last_pdf_page": 2751,
+   "title_outline": "Metabolic Dysfunction–Associated Steatotic Liver Disease and Steatohepatitis"
+  },
+  {
+   "number": "355",
+   "y": 373.6,
+   "x": 40.4,
+   "title": "Cirrhosis and Its Complications",
+   "pdf_page": 2751,
+   "printed": "2708",
+   "first_pdf_page": 2751,
+   "last_pdf_page": 2761,
+   "title_outline": "Cirrhosis and Its Complications"
+  },
+  {
+   "number": "356",
+   "y": 333.1,
+   "x": 40.3,
+   "title": "Liver Transplantation",
+   "pdf_page": 2761,
+   "printed": "2718",
+   "first_pdf_page": 2761,
+   "last_pdf_page": 2770,
+   "title_outline": "Liver Transplantation"
+  },
+  {
+   "number": "357",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Diseases of the Gallbladder and Bile Ducts",
+   "pdf_page": 2770,
+   "printed": "2727",
+   "first_pdf_page": 2770,
+   "last_pdf_page": 2781,
+   "title_outline": "Diseases of the Gallbladder and Bile Ducts"
+  },
+  {
+   "number": "358",
+   "y": 62.9,
+   "x": 40.4,
+   "title": "Approach to the Patient with Pancreatic Disease",
+   "pdf_page": 2781,
+   "printed": "2738",
+   "first_pdf_page": 2781,
+   "last_pdf_page": 2785,
+   "title_outline": "Approach to the Patient with Pancreatic Disease"
+  },
+  {
+   "number": "359",
+   "y": 392.9,
+   "x": 305.9,
+   "title": "Acute and Chronic Pancreatitis",
+   "pdf_page": 2785,
+   "printed": "2742",
+   "first_pdf_page": 2785,
+   "last_pdf_page": 2798,
+   "title_outline": "Acute and Chronic Pancreatitis"
+  },
+  {
+   "number": "360",
+   "y": 111.4,
+   "x": 55.4,
+   "title": "Introduction to the Immune System",
+   "pdf_page": 2798,
+   "printed": "2755",
+   "first_pdf_page": 2798,
+   "last_pdf_page": 2827,
+   "title_outline": "Introduction to the Immune System"
+  },
+  {
+   "number": "361",
+   "y": 327.1,
+   "x": 305.9,
+   "title": "Mechanisms of Regulation and Dysregulation of the Immune System",
+   "pdf_page": 2827,
+   "printed": "2784",
+   "first_pdf_page": 2827,
+   "last_pdf_page": 2836,
+   "title_outline": "Mechanisms of Regulation and Dysregulation of the Immune System"
+  },
+  {
+   "number": "362",
+   "y": 477.6,
+   "x": 320.9,
+   "title": "Primary Immune Deficiency Diseases",
+   "pdf_page": 2836,
+   "printed": "2793",
+   "first_pdf_page": 2836,
+   "last_pdf_page": 2847,
+   "title_outline": "Primary Immune Deficiency Diseases"
+  },
+  {
+   "number": "363",
+   "y": 246.2,
+   "x": 305.9,
+   "title": "Urticaria, Angioedema, and Allergic Rhinitis",
+   "pdf_page": 2847,
+   "printed": "2804",
+   "first_pdf_page": 2847,
+   "last_pdf_page": 2855,
+   "title_outline": "Urticaria, Angioedema, and Allergic Rhinitis"
+  },
+  {
+   "number": "364",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Anaphylaxis",
+   "pdf_page": 2855,
+   "printed": "2812",
+   "first_pdf_page": 2855,
+   "last_pdf_page": 2857,
+   "title_outline": "Anaphylaxis"
+  },
+  {
+   "number": "365",
+   "y": 514.1,
+   "x": 305.9,
+   "title": "Desensitization",
+   "pdf_page": 2857,
+   "printed": "2814",
+   "first_pdf_page": 2857,
+   "last_pdf_page": 2862,
+   "title_outline": "Desensitization"
+  },
+  {
+   "number": "366",
+   "y": 487.3,
+   "x": 320.9,
+   "title": "Mastocytosis",
+   "pdf_page": 2862,
+   "printed": "2819",
+   "first_pdf_page": 2862,
+   "last_pdf_page": 2864,
+   "title_outline": "Mastocytosis"
+  },
+  {
+   "number": "367",
+   "y": 505.5,
+   "x": 320.9,
+   "title": "Autoimmunity and Autoimmune Diseases",
+   "pdf_page": 2864,
+   "printed": "2821",
+   "first_pdf_page": 2864,
+   "last_pdf_page": 2870,
+   "title_outline": "Autoimmunity and Autoimmune Diseases"
+  },
+  {
+   "number": "368",
+   "y": 30.5,
+   "x": 320.9,
+   "title": "Systemic Lupus Erythematosus",
+   "pdf_page": 2870,
+   "printed": "2827",
+   "first_pdf_page": 2870,
+   "last_pdf_page": 2880,
+   "title_outline": "Systemic Lupus Erythematosus"
+  },
+  {
+   "number": "369",
+   "y": 317.3,
+   "x": 55.4,
+   "title": "Antiphospholipid Syndrome",
+   "pdf_page": 2880,
+   "printed": "2837",
+   "first_pdf_page": 2880,
+   "last_pdf_page": 2882,
+   "title_outline": "Antiphospholipid Syndrome"
+  },
+  {
+   "number": "370",
+   "y": 30.7,
+   "x": 320.9,
+   "title": "Rheumatoid Arthritis",
+   "pdf_page": 2882,
+   "printed": "2839",
+   "first_pdf_page": 2882,
+   "last_pdf_page": 2897,
+   "title_outline": "Rheumatoid Arthritis"
+  },
+  {
+   "number": "371",
+   "y": 315.2,
+   "x": 40.4,
+   "title": "Acute Rheumatic Fever",
+   "pdf_page": 2897,
+   "printed": "2854",
+   "first_pdf_page": 2897,
+   "last_pdf_page": 2902,
+   "title_outline": "Acute Rheumatic Fever"
+  },
+  {
+   "number": "372",
+   "y": 30.3,
+   "x": 320.9,
+   "title": "Systemic Sclerosis (Scleroderma) and Related Disorders",
+   "pdf_page": 2902,
+   "printed": "2859",
+   "first_pdf_page": 2902,
+   "last_pdf_page": 2919,
+   "title_outline": "Systemic Sclerosis (Scleroderma) and Related Disorders"
+  },
+  {
+   "number": "373",
+   "y": 534.5,
+   "x": 40.4,
+   "title": "Sjögren’s Disease",
+   "pdf_page": 2919,
+   "printed": "2876",
+   "first_pdf_page": 2919,
+   "last_pdf_page": 2922,
+   "title_outline": "Sjögren’s Disease"
+  },
+  {
+   "number": "374",
+   "y": 495.5,
+   "x": 320.9,
+   "title": "Spondyloarthritis",
+   "pdf_page": 2922,
+   "printed": "2879",
+   "first_pdf_page": 2922,
+   "last_pdf_page": 2936,
+   "title_outline": "Spondyloarthritis"
+  },
+  {
+   "number": "375",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "The Vasculitis Syndromes",
+   "pdf_page": 2936,
+   "printed": "2893",
+   "first_pdf_page": 2936,
+   "last_pdf_page": 2951,
+   "title_outline": "The Vasculitis Syndromes"
+  },
+  {
+   "number": "376",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Behçet Syndrome",
+   "pdf_page": 2951,
+   "printed": "2908",
+   "first_pdf_page": 2951,
+   "last_pdf_page": 2952,
+   "title_outline": "Behçet Syndrome"
+  },
+  {
+   "number": "377",
+   "y": 350.1,
+   "x": 320.9,
+   "title": "Inflammatory Myopathies",
+   "pdf_page": 2952,
+   "printed": "2909",
+   "first_pdf_page": 2952,
+   "last_pdf_page": 2960,
+   "title_outline": "Inflammatory Myopathies"
+  },
+  {
+   "number": "378",
+   "y": 505.8,
+   "x": 320.9,
+   "title": "Relapsing Polychondritis",
+   "pdf_page": 2960,
+   "printed": "2917",
+   "first_pdf_page": 2960,
+   "last_pdf_page": 2964,
+   "title_outline": "Relapsing Polychondritis"
+  },
+  {
+   "number": "379",
+   "y": 579.2,
+   "x": 55.4,
+   "title": "Sarcoidosis",
+   "pdf_page": 2964,
+   "printed": "2921",
+   "first_pdf_page": 2964,
+   "last_pdf_page": 2973,
+   "title_outline": "Sarcoidosis"
+  },
+  {
+   "number": "380",
+   "y": 223.6,
+   "x": 305.9,
+   "title": "IgG4-Related Disease",
+   "pdf_page": 2973,
+   "printed": "2930",
+   "first_pdf_page": 2973,
+   "last_pdf_page": 2977,
+   "title_outline": "IgG4-Related Disease"
+  },
+  {
+   "number": "381",
+   "y": 224.9,
+   "x": 40.4,
+   "title": "Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases",
+   "pdf_page": 2977,
+   "printed": "2934",
+   "first_pdf_page": 2977,
+   "last_pdf_page": 2981,
+   "title_outline": "Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases"
+  },
+  {
+   "number": "382",
+   "y": 81.2,
+   "x": 40.4,
+   "title": "Approach to Articular and Musculoskeletal Disorders",
+   "pdf_page": 2981,
+   "printed": "2938",
+   "first_pdf_page": 2981,
+   "last_pdf_page": 2992,
+   "title_outline": "Approach to Articular and Musculoskeletal Disorders"
+  },
+  {
+   "number": "383",
+   "y": 29.5,
+   "x": 55.4,
+   "title": "Osteoarthritis",
+   "pdf_page": 2992,
+   "printed": "2949",
+   "first_pdf_page": 2992,
+   "last_pdf_page": 2999,
+   "title_outline": "Osteoarthritis"
+  },
+  {
+   "number": "384",
+   "y": 30.1,
+   "x": 305.9,
+   "title": "Gout and Other Crystal-Associated Arthropathies",
+   "pdf_page": 2999,
+   "printed": "2956",
+   "first_pdf_page": 2999,
+   "last_pdf_page": 3006,
+   "title_outline": "Gout and Other Crystal-Associated Arthropathies"
+  },
+  {
+   "number": "385",
+   "y": 30.9,
+   "x": 55.4,
+   "title": "Fibromyalgia",
+   "pdf_page": 3006,
+   "printed": "2963",
+   "first_pdf_page": 3006,
+   "last_pdf_page": 3009,
+   "title_outline": "Fibromyalgia"
+  },
+  {
+   "number": "386",
+   "y": 439.9,
+   "x": 40.4,
+   "title": "Arthritis Associated with Systemic Disease, and Other Arthritides",
+   "pdf_page": 3009,
+   "printed": "2966",
+   "first_pdf_page": 3009,
+   "last_pdf_page": 3016,
+   "title_outline": "Arthritis Associated with Systemic Disease, and Other Arthritides"
+  },
+  {
+   "number": "387",
+   "y": 310.4,
+   "x": 55.4,
+   "title": "Periarticular Disorders of the Extremities",
+   "pdf_page": 3016,
+   "printed": "2973",
+   "first_pdf_page": 3016,
+   "last_pdf_page": 3020,
+   "title_outline": "Periarticular Disorders of the Extremities"
+  },
+  {
+   "number": "388",
+   "y": 97.3,
+   "x": 55.4,
+   "title": "Approach to the Patient with Endocrine Disorders",
+   "pdf_page": 3020,
+   "printed": "2977",
+   "first_pdf_page": 3020,
+   "last_pdf_page": 3023,
+   "title_outline": "Approach to the Patient with Endocrine Disorders"
+  },
+  {
+   "number": "389",
+   "y": 458.1,
+   "x": 305.9,
+   "title": "Mechanisms of Hormone Action",
+   "pdf_page": 3023,
+   "printed": "2980",
+   "first_pdf_page": 3023,
+   "last_pdf_page": 3030,
+   "title_outline": "Mechanisms of Hormone Action"
+  },
+  {
+   "number": "390",
+   "y": 433.6,
+   "x": 320.9,
+   "title": "Physiology of Anterior Pituitary Hormones",
+   "pdf_page": 3030,
+   "printed": "2987",
+   "first_pdf_page": 3030,
+   "last_pdf_page": 3035,
+   "title_outline": "Physiology of Anterior Pituitary Hormones"
+  },
+  {
+   "number": "391",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Hypopituitarism",
+   "pdf_page": 3035,
+   "printed": "2992",
+   "first_pdf_page": 3035,
+   "last_pdf_page": 3041,
+   "title_outline": "Hypopituitarism"
+  },
+  {
+   "number": "392",
+   "y": 201.6,
+   "x": 305.9,
+   "title": "Pituitary Tumor Syndromes",
+   "pdf_page": 3041,
+   "printed": "2998",
+   "first_pdf_page": 3041,
+   "last_pdf_page": 3057,
+   "title_outline": "Pituitary Tumor Syndromes"
+  },
+  {
+   "number": "393",
+   "y": 29.6,
+   "x": 305.9,
+   "title": "Disorders of the Neurohypophysis",
+   "pdf_page": 3057,
+   "printed": "3014",
+   "first_pdf_page": 3057,
+   "last_pdf_page": 3063,
+   "title_outline": "Disorders of the Neurohypophysis"
+  },
+  {
+   "number": "394",
+   "y": 266.4,
+   "x": 305.9,
+   "title": "Thyroid Gland Physiology and Testing",
+   "pdf_page": 3063,
+   "printed": "3020",
+   "first_pdf_page": 3063,
+   "last_pdf_page": 3070,
+   "title_outline": "Thyroid Gland Physiology and Testing"
+  },
+  {
+   "number": "395",
+   "y": 28.9,
+   "x": 320.9,
+   "title": "Hypothyroidism",
+   "pdf_page": 3070,
+   "printed": "3027",
+   "first_pdf_page": 3070,
+   "last_pdf_page": 3075,
+   "title_outline": "Hypothyroidism"
+  },
+  {
+   "number": "396",
+   "y": 342.7,
+   "x": 305.9,
+   "title": "Hyperthyroidism and Other Causes of Thyrotoxicosis",
+   "pdf_page": 3075,
+   "printed": "3032",
+   "first_pdf_page": 3075,
+   "last_pdf_page": 3083,
+   "title_outline": "Hyperthyroidism and Other Causes of Thyrotoxicosis"
+  },
+  {
+   "number": "397",
+   "y": 165.1,
+   "x": 305.9,
+   "title": "Thyroid Nodular Disease and Thyroid Cancer",
+   "pdf_page": 3083,
+   "printed": "3040",
+   "first_pdf_page": 3083,
+   "last_pdf_page": 3093,
+   "title_outline": "Thyroid Nodular Disease and Thyroid Cancer"
+  },
+  {
+   "number": "398",
+   "y": 529.6,
+   "x": 40.4,
+   "title": "Disorders of the Adrenal Cortex",
+   "pdf_page": 3093,
+   "printed": "3050",
+   "first_pdf_page": 3093,
+   "last_pdf_page": 3116,
+   "title_outline": "Disorders of the Adrenal Cortex"
+  },
+  {
+   "number": "399",
+   "y": 230.6,
+   "x": 55.4,
+   "title": "Pheochromocytoma",
+   "pdf_page": 3116,
+   "printed": "3073",
+   "first_pdf_page": 3116,
+   "last_pdf_page": 3122,
+   "title_outline": "Pheochromocytoma"
+  },
+  {
+   "number": "400",
+   "y": 541.6,
+   "x": 320.9,
+   "title": "Multiple Endocrine Neoplasia Syndromes",
+   "pdf_page": 3122,
+   "printed": "3079",
+   "first_pdf_page": 3122,
+   "last_pdf_page": 3132,
+   "title_outline": "Multiple Endocrine Neoplasia Syndromes"
+  },
+  {
+   "number": "401",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Autoimmune Polyendocrine Syndromes",
+   "pdf_page": 3132,
+   "printed": "3089",
+   "first_pdf_page": 3132,
+   "last_pdf_page": 3137,
+   "title_outline": "Autoimmune Polyendocrine Syndromes"
+  },
+  {
+   "number": "402",
+   "y": 79.2,
+   "x": 40.4,
+   "title": "Sex Development",
+   "pdf_page": 3137,
+   "printed": "3094",
+   "first_pdf_page": 3137,
+   "last_pdf_page": 3145,
+   "title_outline": "Sex Development"
+  },
+  {
+   "number": "403",
+   "y": 487.1,
+   "x": 40.4,
+   "title": "Disorders of the Testes and Male Reproductive System",
+   "pdf_page": 3145,
+   "printed": "3102",
+   "first_pdf_page": 3145,
+   "last_pdf_page": 3167,
+   "title_outline": "Disorders of the Testes and Male Reproductive System"
+  },
+  {
+   "number": "404",
+   "y": 247.1,
+   "x": 305.9,
+   "title": "Disorders of the Female Reproductive System",
+   "pdf_page": 3167,
+   "printed": "3124",
+   "first_pdf_page": 3167,
+   "last_pdf_page": 3175,
+   "title_outline": "Disorders of the Female Reproductive System"
+  },
+  {
+   "number": "405",
+   "y": 419.1,
+   "x": 40.4,
+   "title": "Menstrual Disorders and Pelvic Pain",
+   "pdf_page": 3175,
+   "printed": "3132",
+   "first_pdf_page": 3175,
+   "last_pdf_page": 3180,
+   "title_outline": "Menstrual Disorders and Pelvic Pain"
+  },
+  {
+   "number": "406",
+   "y": 621.0,
+   "x": 320.9,
+   "title": "Hirsutism",
+   "pdf_page": 3180,
+   "printed": "3137",
+   "first_pdf_page": 3180,
+   "last_pdf_page": 3185,
+   "title_outline": "Hirsutism"
+  },
+  {
+   "number": "407",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Menopause and Postmenopausal Hormone Therapy",
+   "pdf_page": 3185,
+   "printed": "3142",
+   "first_pdf_page": 3185,
+   "last_pdf_page": 3192,
+   "title_outline": "Menopause and Postmenopausal Hormone Therapy"
+  },
+  {
+   "number": "408",
+   "y": 30.1,
+   "x": 320.9,
+   "title": "Infertility and Contraception",
+   "pdf_page": 3192,
+   "printed": "3149",
+   "first_pdf_page": 3192,
+   "last_pdf_page": 3198,
+   "title_outline": "Infertility and Contraception"
+  },
+  {
+   "number": "409",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Sexual Dysfunction",
+   "pdf_page": 3198,
+   "printed": "3155",
+   "first_pdf_page": 3198,
+   "last_pdf_page": 3205,
+   "title_outline": "Sexual Dysfunction"
+  },
+  {
+   "number": "410",
+   "y": 157.1,
+   "x": 305.9,
+   "title": "Women’s Health",
+   "pdf_page": 3205,
+   "printed": "3162",
+   "first_pdf_page": 3205,
+   "last_pdf_page": 3211,
+   "title_outline": "Women’s Health"
+  },
+  {
+   "number": "411",
+   "y": 29.0,
+   "x": 306.0,
+   "title": "Men’s Health",
+   "pdf_page": 3211,
+   "printed": "3168",
+   "first_pdf_page": 3211,
+   "last_pdf_page": 3221,
+   "title_outline": "Men’s Health"
+  },
+  {
+   "number": "412",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Lesbian, Gay, Bisexual, Transgender, Queer or Questioning, Intersex, Asexual, and More (LGBTQIA+) Health",
+   "pdf_page": 3221,
+   "printed": "3178",
+   "first_pdf_page": 3221,
+   "last_pdf_page": 3224,
+   "title_outline": "Lesbian, Gay, Bisexual, Transgender, Queer or Questioning, Intersex, Asexual, and More (LGBTQIA+) Health"
+  },
+  {
+   "number": "413",
+   "y": 382.7,
+   "x": 55.4,
+   "title": "Pathobiology of Obesity",
+   "pdf_page": 3224,
+   "printed": "3181",
+   "first_pdf_page": 3224,
+   "last_pdf_page": 3230,
+   "title_outline": "Pathobiology of Obesity"
+  },
+  {
+   "number": "414",
+   "y": 623.3,
+   "x": 320.9,
+   "title": "Evaluation and Management of Obesity",
+   "pdf_page": 3230,
+   "printed": "3187",
+   "first_pdf_page": 3230,
+   "last_pdf_page": 3238,
+   "title_outline": "Evaluation and Management of Obesity"
+  },
+  {
+   "number": "415",
+   "y": 29.9,
+   "x": 320.9,
+   "title": "Diabetes Mellitus: Diagnosis, Classification, and Pathophysiology",
+   "pdf_page": 3238,
+   "printed": "3195",
+   "first_pdf_page": 3238,
+   "last_pdf_page": 3248,
+   "title_outline": "Diabetes Mellitus: Diagnosis, Classification, and Pathophysiology"
+  },
+  {
+   "number": "416",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Diabetes Mellitus: Management and Therapies",
+   "pdf_page": 3248,
+   "printed": "3205",
+   "first_pdf_page": 3248,
+   "last_pdf_page": 3264,
+   "title_outline": "Diabetes Mellitus: Management and Therapies"
+  },
+  {
+   "number": "417",
+   "y": 528.6,
+   "x": 320.9,
+   "title": "Diabetes Mellitus: Complications",
+   "pdf_page": 3264,
+   "printed": "3221",
+   "first_pdf_page": 3264,
+   "last_pdf_page": 3273,
+   "title_outline": "Diabetes Mellitus: Complications"
+  },
+  {
+   "number": "418",
+   "y": 331.1,
+   "x": 305.9,
+   "title": "Hypoglycemia",
+   "pdf_page": 3273,
+   "printed": "3230",
+   "first_pdf_page": 3273,
+   "last_pdf_page": 3280,
+   "title_outline": "Hypoglycemia"
+  },
+  {
+   "number": "419",
+   "y": 312.4,
+   "x": 55.4,
+   "title": "Disorders of Lipoprotein Metabolism",
+   "pdf_page": 3280,
+   "printed": "3237",
+   "first_pdf_page": 3280,
+   "last_pdf_page": 3295,
+   "title_outline": "Disorders of Lipoprotein Metabolism"
+  },
+  {
+   "number": "420",
+   "y": 29.6,
+   "x": 305.9,
+   "title": "The Metabolic Syndrome",
+   "pdf_page": 3295,
+   "printed": "3252",
+   "first_pdf_page": 3295,
+   "last_pdf_page": 3302,
+   "title_outline": "The Metabolic Syndrome"
+  },
+  {
+   "number": "421",
+   "y": 77.2,
+   "x": 55.4,
+   "title": "Bone and Mineral Metabolism in Health and Disease",
+   "pdf_page": 3302,
+   "printed": "3259",
+   "first_pdf_page": 3302,
+   "last_pdf_page": 3314,
+   "title_outline": "Bone and Mineral Metabolism in Health and Disease"
+  },
+  {
+   "number": "422",
+   "y": 575.6,
+   "x": 320.9,
+   "title": "Disorders of the Parathyroid Gland and Calcium Homeostasis",
+   "pdf_page": 3314,
+   "printed": "3271",
+   "first_pdf_page": 3314,
+   "last_pdf_page": 3334,
+   "title_outline": "Disorders of the Parathyroid Gland and Calcium Homeostasis"
+  },
+  {
+   "number": "423",
+   "y": 642.6,
+   "x": 55.4,
+   "title": "Osteoporosis",
+   "pdf_page": 3334,
+   "printed": "3291",
+   "first_pdf_page": 3334,
+   "last_pdf_page": 3354,
+   "title_outline": "Osteoporosis"
+  },
+  {
+   "number": "424",
+   "y": 459.7,
+   "x": 320.9,
+   "title": "Paget’s Disease and Other Dysplasias of Bone",
+   "pdf_page": 3354,
+   "printed": "3311",
+   "first_pdf_page": 3354,
+   "last_pdf_page": 3362,
+   "title_outline": "Paget’s Disease and Other Dysplasias of Bone"
+  },
+  {
+   "number": "425",
+   "y": 611.0,
+   "x": 320.9,
+   "title": "Heritable Disorders of Connective Tissue",
+   "pdf_page": 3362,
+   "printed": "3319",
+   "first_pdf_page": 3362,
+   "last_pdf_page": 3376,
+   "title_outline": "Heritable Disorders of Connective Tissue"
+  },
+  {
+   "number": "426",
+   "y": 526.6,
+   "x": 55.4,
+   "title": "Hemochromatosis",
+   "pdf_page": 3376,
+   "printed": "3333",
+   "first_pdf_page": 3376,
+   "last_pdf_page": 3381,
+   "title_outline": "Hemochromatosis"
+  },
+  {
+   "number": "427",
+   "y": 611.1,
+   "x": 40.4,
+   "title": "Wilson’s Disease",
+   "pdf_page": 3381,
+   "printed": "3338",
+   "first_pdf_page": 3381,
+   "last_pdf_page": 3383,
+   "title_outline": "Wilson’s Disease"
+  },
+  {
+   "number": "428",
+   "y": 497.3,
+   "x": 305.9,
+   "title": "The Porphyrias",
+   "pdf_page": 3383,
+   "printed": "3340",
+   "first_pdf_page": 3383,
+   "last_pdf_page": 3394,
+   "title_outline": "The Porphyrias"
+  },
+  {
+   "number": "429",
+   "y": 29.9,
+   "x": 320.9,
+   "title": "Lysosomal Storage Diseases",
+   "pdf_page": 3394,
+   "printed": "3351",
+   "first_pdf_page": 3394,
+   "last_pdf_page": 3401,
+   "title_outline": "Lysosomal Storage Diseases"
+  },
+  {
+   "number": "430",
+   "y": 349.6,
+   "x": 40.4,
+   "title": "Glycogen Storage Diseases and Other Inherited Disorders of Carbohydrate Metabolism",
+   "pdf_page": 3401,
+   "printed": "3358",
+   "first_pdf_page": 3401,
+   "last_pdf_page": 3410,
+   "title_outline": "Glycogen Storage Diseases and Other Inherited Disorders of Carbohydrate Metabolism"
+  },
+  {
+   "number": "431",
+   "y": 29.9,
+   "x": 320.9,
+   "title": "Inherited Disorders of Amino Acid Metabolism in Adults",
+   "pdf_page": 3410,
+   "printed": "3367",
+   "first_pdf_page": 3410,
+   "last_pdf_page": 3416,
+   "title_outline": "Inherited Disorders of Amino Acid Metabolism in Adults"
+  },
+  {
+   "number": "432",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Inherited Defects of Membrane Transport",
+   "pdf_page": 3416,
+   "printed": "3373",
+   "first_pdf_page": 3416,
+   "last_pdf_page": 3420,
+   "title_outline": "Inherited Defects of Membrane Transport"
+  },
+  {
+   "number": "433",
+   "y": 113.1,
+   "x": 55.4,
+   "title": "Approach to the Patient with Neurologic Disease",
+   "pdf_page": 3420,
+   "printed": "3377",
+   "first_pdf_page": 3420,
+   "last_pdf_page": 3426,
+   "title_outline": "Approach to the Patient with Neurologic Disease"
+  },
+  {
+   "number": "434",
+   "y": 316.1,
+   "x": 55.4,
+   "title": "Neuroimaging in Neurologic Disorders",
+   "pdf_page": 3426,
+   "printed": "3383",
+   "first_pdf_page": 3426,
+   "last_pdf_page": 3437,
+   "title_outline": "Neuroimaging in Neurologic Disorders"
+  },
+  {
+   "number": "435",
+   "y": 591.4,
+   "x": 40.4,
+   "title": "Pathobiology of Neurologic Diseases",
+   "pdf_page": 3437,
+   "printed": "3394",
+   "first_pdf_page": 3437,
+   "last_pdf_page": 3451,
+   "title_outline": "Pathobiology of Neurologic Diseases"
+  },
+  {
+   "number": "436",
+   "y": 545.9,
+   "x": 305.9,
+   "title": "Seizures and Epilepsy",
+   "pdf_page": 3451,
+   "printed": "3408",
+   "first_pdf_page": 3451,
+   "last_pdf_page": 3471,
+   "title_outline": "Seizures and Epilepsy"
+  },
+  {
+   "number": "437",
+   "y": 506.9,
+   "x": 40.4,
+   "title": "Introduction to Cerebrovascular Diseases",
+   "pdf_page": 3471,
+   "printed": "3428",
+   "first_pdf_page": 3471,
+   "last_pdf_page": 3482,
+   "title_outline": "Introduction to Cerebrovascular Diseases"
+  },
+  {
+   "number": "438",
+   "y": 213.4,
+   "x": 55.4,
+   "title": "Ischemic Stroke",
+   "pdf_page": 3482,
+   "printed": "3439",
+   "first_pdf_page": 3482,
+   "last_pdf_page": 3495,
+   "title_outline": "Ischemic Stroke"
+  },
+  {
+   "number": "439",
+   "y": 535.4,
+   "x": 305.9,
+   "title": "Intracerebral Hemorrhage",
+   "pdf_page": 3495,
+   "printed": "3452",
+   "first_pdf_page": 3495,
+   "last_pdf_page": 3500,
+   "title_outline": "Intracerebral Hemorrhage"
+  },
+  {
+   "number": "440",
+   "y": 617.1,
+   "x": 319.8,
+   "title": "Subarachnoid Hemorrhage",
+   "pdf_page": 3500,
+   "printed": "3457",
+   "first_pdf_page": 3500,
+   "last_pdf_page": 3505,
+   "title_outline": "Subarachnoid Hemorrhage"
+  },
+  {
+   "number": "441",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Migraine and Other Primary Headache Disorders",
+   "pdf_page": 3505,
+   "printed": "3462",
+   "first_pdf_page": 3505,
+   "last_pdf_page": 3518,
+   "title_outline": "Migraine and Other Primary Headache Disorders"
+  },
+  {
+   "number": "442",
+   "y": 30.0,
+   "x": 321.0,
+   "title": "Alzheimer’s Disease",
+   "pdf_page": 3518,
+   "printed": "3475",
+   "first_pdf_page": 3518,
+   "last_pdf_page": 3528,
+   "title_outline": "Alzheimer’s Disease"
+  },
+  {
+   "number": "443",
+   "y": 572.6,
+   "x": 320.8,
+   "title": "Frontotemporal Dementia",
+   "pdf_page": 3528,
+   "printed": "3485",
+   "first_pdf_page": 3528,
+   "last_pdf_page": 3532,
+   "title_outline": "Frontotemporal Dementia"
+  },
+  {
+   "number": "444",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Vascular Dementia",
+   "pdf_page": 3532,
+   "printed": "3489",
+   "first_pdf_page": 3532,
+   "last_pdf_page": 3534,
+   "title_outline": "Vascular Dementia"
+  },
+  {
+   "number": "445",
+   "y": 424.7,
+   "x": 320.9,
+   "title": "Dementia with Lewy Bodies",
+   "pdf_page": 3534,
+   "printed": "3491",
+   "first_pdf_page": 3534,
+   "last_pdf_page": 3536,
+   "title_outline": "Dementia with Lewy Bodies"
+  },
+  {
+   "number": "446",
+   "y": 562.9,
+   "x": 320.9,
+   "title": "Parkinson’s Disease",
+   "pdf_page": 3536,
+   "printed": "3493",
+   "first_pdf_page": 3536,
+   "last_pdf_page": 3551,
+   "title_outline": "Parkinson’s Disease"
+  },
+  {
+   "number": "447",
+   "y": 249.3,
+   "x": 305.9,
+   "title": "Tremor, Chorea, and Other Movement Disorders",
+   "pdf_page": 3551,
+   "printed": "3508",
+   "first_pdf_page": 3551,
+   "last_pdf_page": 3562,
+   "title_outline": "Tremor, Chorea, and Other Movement Disorders"
+  },
+  {
+   "number": "448",
+   "y": 247.8,
+   "x": 321.4,
+   "title": "Amyotrophic Lateral Sclerosis and Other Motor Neuron Diseases",
+   "pdf_page": 3562,
+   "printed": "3519",
+   "first_pdf_page": 3562,
+   "last_pdf_page": 3568,
+   "title_outline": "Amyotrophic Lateral Sclerosis and Other Motor Neuron Diseases"
+  },
+  {
+   "number": "449",
+   "y": 484.1,
+   "x": 320.8,
+   "title": "Prion Diseases",
+   "pdf_page": 3568,
+   "printed": "3525",
+   "first_pdf_page": 3568,
+   "last_pdf_page": 3576,
+   "title_outline": "Prion Diseases"
+  },
+  {
+   "number": "450",
+   "y": 496.1,
+   "x": 55.4,
+   "title": "Ataxic Disorders",
+   "pdf_page": 3576,
+   "printed": "3533",
+   "first_pdf_page": 3576,
+   "last_pdf_page": 3581,
+   "title_outline": "Ataxic Disorders"
+  },
+  {
+   "number": "451",
+   "y": 246.4,
+   "x": 40.5,
+   "title": "Disorders of the Autonomic Nervous System",
+   "pdf_page": 3581,
+   "printed": "3538",
+   "first_pdf_page": 3581,
+   "last_pdf_page": 3594,
+   "title_outline": "Disorders of the Autonomic Nervous System"
+  },
+  {
+   "number": "452",
+   "y": 251.6,
+   "x": 55.5,
+   "title": "Trigeminal Neuralgia, Bell’s Palsy, and Other Cranial Nerve Disorders",
+   "pdf_page": 3594,
+   "printed": "3551",
+   "first_pdf_page": 3594,
+   "last_pdf_page": 3602,
+   "title_outline": "Trigeminal Neuralgia, Bell’s Palsy, and Other Cranial Nerve Disorders"
+  },
+  {
+   "number": "453",
+   "y": 185.3,
+   "x": 320.9,
+   "title": "Diseases of the Spinal Cord",
+   "pdf_page": 3602,
+   "printed": "3559",
+   "first_pdf_page": 3602,
+   "last_pdf_page": 3613,
+   "title_outline": "Diseases of the Spinal Cord"
+  },
+  {
+   "number": "454",
+   "y": 307.5,
+   "x": 305.9,
+   "title": "Concussion and Other Traumatic Brain Injuries",
+   "pdf_page": 3613,
+   "printed": "3570",
+   "first_pdf_page": 3613,
+   "last_pdf_page": 3620,
+   "title_outline": "Concussion and Other Traumatic Brain Injuries"
+  },
+  {
+   "number": "455",
+   "y": 641.1,
+   "x": 55.4,
+   "title": "Multiple Sclerosis",
+   "pdf_page": 3620,
+   "printed": "3577",
+   "first_pdf_page": 3620,
+   "last_pdf_page": 3633,
+   "title_outline": "Multiple Sclerosis"
+  },
+  {
+   "number": "456",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Neuromyelitis Optica",
+   "pdf_page": 3633,
+   "printed": "3590",
+   "first_pdf_page": 3633,
+   "last_pdf_page": 3637,
+   "title_outline": "Neuromyelitis Optica"
+  },
+  {
+   "number": "457",
+   "y": 632.9,
+   "x": 305.9,
+   "title": "Peripheral Neuropathy",
+   "pdf_page": 3637,
+   "printed": "3594",
+   "first_pdf_page": 3637,
+   "last_pdf_page": 3660,
+   "title_outline": "Peripheral Neuropathy"
+  },
+  {
+   "number": "458",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies",
+   "pdf_page": 3660,
+   "printed": "3617",
+   "first_pdf_page": 3660,
+   "last_pdf_page": 3667,
+   "title_outline": "Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies"
+  },
+  {
+   "number": "459",
+   "y": 260.2,
+   "x": 305.9,
+   "title": "Myasthenia Gravis and Other Diseases of the Neuromuscular Junction",
+   "pdf_page": 3667,
+   "printed": "3624",
+   "first_pdf_page": 3667,
+   "last_pdf_page": 3677,
+   "title_outline": "Myasthenia Gravis and Other Diseases of the Neuromuscular Junction"
+  },
+  {
+   "number": "460",
+   "y": 307.1,
+   "x": 40.4,
+   "title": "Muscular Dystrophies and Other Muscle Diseases",
+   "pdf_page": 3677,
+   "printed": "3634",
+   "first_pdf_page": 3677,
+   "last_pdf_page": 3692,
+   "title_outline": "Muscular Dystrophies and Other Muscle Diseases"
+  },
+  {
+   "number": "461",
+   "y": 74.7,
+   "x": 56.7,
+   "title": "Myalgic Encephalomyelitis/ Chronic Fatigue Syndrome",
+   "pdf_page": 3692,
+   "printed": "3649",
+   "first_pdf_page": 3692,
+   "last_pdf_page": 3694,
+   "title_outline": "Myalgic Encephalomyelitis/ Chronic Fatigue Syndrome"
+  },
+  {
+   "number": "462",
+   "y": 609.9,
+   "x": 55.4,
+   "title": "Biology of Psychiatric Disorders",
+   "pdf_page": 3694,
+   "printed": "3651",
+   "first_pdf_page": 3694,
+   "last_pdf_page": 3700,
+   "title_outline": "Biology of Psychiatric Disorders"
+  },
+  {
+   "number": "463",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Psychiatric Disorders",
+   "pdf_page": 3700,
+   "printed": "3657",
+   "first_pdf_page": 3700,
+   "last_pdf_page": 3718,
+   "title_outline": "Psychiatric Disorders"
+  },
+  {
+   "number": "464",
+   "y": 30.0,
+   "x": 55.4,
+   "title": "Alcohol and Alcohol Use Disorders",
+   "pdf_page": 3718,
+   "printed": "3675",
+   "first_pdf_page": 3718,
+   "last_pdf_page": 3724,
+   "title_outline": "Alcohol and Alcohol Use Disorders"
+  },
+  {
+   "number": "465",
+   "y": 251.6,
+   "x": 320.9,
+   "title": "Nicotine Addiction",
+   "pdf_page": 3724,
+   "printed": "3681",
+   "first_pdf_page": 3724,
+   "last_pdf_page": 3729,
+   "title_outline": "Nicotine Addiction"
+  },
+  {
+   "number": "466",
+   "y": 257.7,
+   "x": 40.4,
+   "title": "Cannabis and Cannabis Use Disorder",
+   "pdf_page": 3729,
+   "printed": "3686",
+   "first_pdf_page": 3729,
+   "last_pdf_page": 3731,
+   "title_outline": "Cannabis and Cannabis Use Disorder"
+  },
+  {
+   "number": "467",
+   "y": 349.4,
+   "x": 305.8,
+   "title": "Opioid-Related Disorders",
+   "pdf_page": 3731,
+   "printed": "3688",
+   "first_pdf_page": 3731,
+   "last_pdf_page": 3735,
+   "title_outline": "Opioid-Related Disorders"
+  },
+  {
+   "number": "468",
+   "y": 459.1,
+   "x": 40.4,
+   "title": "Cocaine, Other Psychostimulants, and Hallucinogens",
+   "pdf_page": 3735,
+   "printed": "3692",
+   "first_pdf_page": 3735,
+   "last_pdf_page": 3742,
+   "title_outline": "Cocaine, Other Psychostimulants, and Hallucinogens"
+  },
+  {
+   "number": "469",
+   "y": 64.1,
+   "x": 55.4,
+   "title": "Heavy Metal Poisoning",
+   "pdf_page": 3742,
+   "printed": "3699",
+   "first_pdf_page": 3742,
+   "last_pdf_page": 3746,
+   "title_outline": "Heavy Metal Poisoning"
+  },
+  {
+   "number": "470",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Poisoning and Drug Overdose",
+   "pdf_page": 3746,
+   "printed": "3703",
+   "first_pdf_page": 3746,
+   "last_pdf_page": 3759,
+   "title_outline": "Poisoning and Drug Overdose"
+  },
+  {
+   "number": "471",
+   "y": 327.4,
+   "x": 305.9,
+   "title": "Disorders Caused by Venomous Snakebites and Marine Animal Exposures",
+   "pdf_page": 3759,
+   "printed": "3716",
+   "first_pdf_page": 3759,
+   "last_pdf_page": 3771,
+   "title_outline": "Disorders Caused by Venomous Snakebites and Marine Animal Exposures"
+  },
+  {
+   "number": "472",
+   "y": 235.9,
+   "x": 305.9,
+   "title": "Ectoparasite Infestations and Arthropod Injuries",
+   "pdf_page": 3771,
+   "printed": "3728",
+   "first_pdf_page": 3771,
+   "last_pdf_page": 3782,
+   "title_outline": "Ectoparasite Infestations and Arthropod Injuries"
+  },
+  {
+   "number": "473",
+   "y": 64.1,
+   "x": 55.4,
+   "title": "Health Effects of Climate Change",
+   "pdf_page": 3782,
+   "printed": "3739",
+   "first_pdf_page": 3782,
+   "last_pdf_page": 3787,
+   "title_outline": "Health Effects of Climate Change"
+  },
+  {
+   "number": "474",
+   "y": 602.6,
+   "x": 305.9,
+   "title": "Climate Change and Infectious Disease",
+   "pdf_page": 3787,
+   "printed": "3744",
+   "first_pdf_page": 3787,
+   "last_pdf_page": 3797,
+   "title_outline": "Climate Change and Infectious Disease"
+  },
+  {
+   "number": "475",
+   "y": 367.6,
+   "x": 305.9,
+   "title": "Altitude Illness",
+   "pdf_page": 3797,
+   "printed": "3754",
+   "first_pdf_page": 3797,
+   "last_pdf_page": 3803,
+   "title_outline": "Altitude Illness"
+  },
+  {
+   "number": "476",
+   "y": 582.7,
+   "x": 305.9,
+   "title": "Hyperbaric and Diving Medicine",
+   "pdf_page": 3803,
+   "printed": "3760",
+   "first_pdf_page": 3803,
+   "last_pdf_page": 3811,
+   "title_outline": "Hyperbaric and Diving Medicine"
+  },
+  {
+   "number": "477",
+   "y": 582.1,
+   "x": 40.3,
+   "title": "Hypothermia and Peripheral Cold Injuries",
+   "pdf_page": 3811,
+   "printed": "3768",
+   "first_pdf_page": 3811,
+   "last_pdf_page": 3815,
+   "title_outline": "Hypothermia and Peripheral Cold Injuries"
+  },
+  {
+   "number": "478",
+   "y": 424.1,
+   "x": 305.9,
+   "title": "Heat-Related Illnesses",
+   "pdf_page": 3815,
+   "printed": "3772",
+   "first_pdf_page": 3815,
+   "last_pdf_page": 3820,
+   "title_outline": "Heat-Related Illnesses"
+  },
+  {
+   "number": "479",
+   "y": 64.1,
+   "x": 55.4,
+   "title": "Principles of Human Genetics",
+   "pdf_page": 3820,
+   "printed": "3777",
+   "first_pdf_page": 3820,
+   "last_pdf_page": 3842,
+   "title_outline": "Principles of Human Genetics"
+  },
+  {
+   "number": "480",
+   "y": 438.5,
+   "x": 320.9,
+   "title": "The Integration of Inherited Genetics into Clinical Practice",
+   "pdf_page": 3842,
+   "printed": "3799",
+   "first_pdf_page": 3842,
+   "last_pdf_page": 3848,
+   "title_outline": "The Integration of Inherited Genetics into Clinical Practice"
+  },
+  {
+   "number": "481",
+   "y": 471.3,
+   "x": 320.9,
+   "title": "Mitochondrial DNA and Heritable Traits and Diseases",
+   "pdf_page": 3848,
+   "printed": "3805",
+   "first_pdf_page": 3848,
+   "last_pdf_page": 3861,
+   "title_outline": "Mitochondrial DNA and Heritable Traits and Diseases"
+  },
+  {
+   "number": "482",
+   "y": 180.7,
+   "x": 40.4,
+   "title": "Telomere Disease",
+   "pdf_page": 3861,
+   "printed": "3818",
+   "first_pdf_page": 3861,
+   "last_pdf_page": 3865,
+   "title_outline": "Telomere Disease"
+  },
+  {
+   "number": "483",
+   "y": 565.1,
+   "x": 305.9,
+   "title": "Gene and Cell-Based Therapy in Clinical Medicine",
+   "pdf_page": 3865,
+   "printed": "3822",
+   "first_pdf_page": 3865,
+   "last_pdf_page": 3873,
+   "title_outline": "Gene and Cell-Based Therapy in Clinical Medicine"
+  },
+  {
+   "number": "484",
+   "y": 29.6,
+   "x": 305.9,
+   "title": "The Human Microbiome in Health and Disease",
+   "pdf_page": 3873,
+   "printed": "3830",
+   "first_pdf_page": 3873,
+   "last_pdf_page": 3886,
+   "title_outline": "The Human Microbiome in Health and Disease"
+  },
+  {
+   "number": "485",
+   "y": 64.1,
+   "x": 55.4,
+   "title": "Global Issues in Medicine",
+   "pdf_page": 3886,
+   "printed": "3843",
+   "first_pdf_page": 3886,
+   "last_pdf_page": 3896,
+   "title_outline": "Global Issues in Medicine"
+  },
+  {
+   "number": "486",
+   "y": 424.8,
+   "x": 55.4,
+   "title": "Emerging and Re-Emerging Infectious Diseases",
+   "pdf_page": 3896,
+   "printed": "3853",
+   "first_pdf_page": 3896,
+   "last_pdf_page": 3902,
+   "title_outline": "Emerging and Re-Emerging Infectious Diseases"
+  },
+  {
+   "number": "487",
+   "y": 341.1,
+   "x": 55.4,
+   "title": "Primary Care and Global Health",
+   "pdf_page": 3902,
+   "printed": "3859",
+   "first_pdf_page": 3902,
+   "last_pdf_page": 3912,
+   "title_outline": "Primary Care and Global Health"
+  },
+  {
+   "number": "488",
+   "y": 64.1,
+   "x": 55.4,
+   "title": "Biology of Aging",
+   "pdf_page": 3912,
+   "printed": "3869",
+   "first_pdf_page": 3912,
+   "last_pdf_page": 3919,
+   "title_outline": "Biology of Aging"
+  },
+  {
+   "number": "489",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Caring for the Geriatric Patient",
+   "pdf_page": 3919,
+   "printed": "3876",
+   "first_pdf_page": 3919,
+   "last_pdf_page": 3940,
+   "title_outline": "Caring for the Geriatric Patient"
+  },
+  {
+   "number": "490",
+   "y": 64.1,
+   "x": 55.4,
+   "title": "Approach to Medical Consultation",
+   "pdf_page": 3940,
+   "printed": "3897",
+   "first_pdf_page": 3940,
+   "last_pdf_page": 3941,
+   "title_outline": "Approach to Medical Consultation"
+  },
+  {
+   "number": "491",
+   "y": 363.6,
+   "x": 305.9,
+   "title": "Medical Disorders During Pregnancy",
+   "pdf_page": 3941,
+   "printed": "3898",
+   "first_pdf_page": 3941,
+   "last_pdf_page": 3948,
+   "title_outline": "Medical Disorders During Pregnancy"
+  },
+  {
+   "number": "492",
+   "y": 204.6,
+   "x": 55.4,
+   "title": "Medical Evaluation of the Patient Undergoing Noncardiac Surgery",
+   "pdf_page": 3948,
+   "printed": "3905",
+   "first_pdf_page": 3948,
+   "last_pdf_page": 3954,
+   "title_outline": "Medical Evaluation of the Patient Undergoing Noncardiac Surgery"
+  },
+  {
+   "number": "493",
+   "y": 64.1,
+   "x": 55.4,
+   "title": "Point-of-Care Ultrasound",
+   "pdf_page": 3954,
+   "printed": "3911",
+   "first_pdf_page": 3954,
+   "last_pdf_page": 3958,
+   "title_outline": "Point-of-Care Ultrasound"
+  },
+  {
+   "number": "494",
+   "y": 29.9,
+   "x": 55.4,
+   "title": "Improving Health and Health Care Using Behavioral Economics",
+   "pdf_page": 3958,
+   "printed": "3915",
+   "first_pdf_page": 3958,
+   "last_pdf_page": 3967,
+   "title_outline": "Improving Health and Health Care Using Behavioral Economics"
+  },
+  {
+   "number": "495",
+   "y": 324.9,
+   "x": 40.8,
+   "title": "Complementary and Integrative Therapies and Practices",
+   "pdf_page": 3967,
+   "printed": "3924",
+   "first_pdf_page": 3967,
+   "last_pdf_page": 3973,
+   "title_outline": "Complementary and Integrative Therapies and Practices"
+  },
+  {
+   "number": "496",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Placebo and Nocebo Effects",
+   "pdf_page": 3973,
+   "printed": "3930",
+   "first_pdf_page": 3973,
+   "last_pdf_page": 3978,
+   "title_outline": "Placebo and Nocebo Effects"
+  },
+  {
+   "number": "497",
+   "y": 30.4,
+   "x": 320.8,
+   "title": "The Role of Epigenetics in Disease and Treatment",
+   "pdf_page": 3978,
+   "printed": "3935",
+   "first_pdf_page": 3978,
+   "last_pdf_page": 3986,
+   "title_outline": "The Role of Epigenetics in Disease and Treatment"
+  },
+  {
+   "number": "498",
+   "y": 181.6,
+   "x": 55.4,
+   "title": "The Role of Circadian Biology in Health and Disease",
+   "pdf_page": 3986,
+   "printed": "3943",
+   "first_pdf_page": 3986,
+   "last_pdf_page": 3998,
+   "title_outline": "The Role of Circadian Biology in Health and Disease"
+  },
+  {
+   "number": "499",
+   "y": 250.2,
+   "x": 55.4,
+   "title": "Network Medicine and Multiomic Approaches to Health and Disease",
+   "pdf_page": 3998,
+   "printed": "3955",
+   "first_pdf_page": 3998,
+   "last_pdf_page": 4006,
+   "title_outline": "Network Medicine and Multiomic Approaches to Health and Disease"
+  },
+  {
+   "number": "500",
+   "y": 393.9,
+   "x": 55.5,
+   "title": "Emerging Neurotherapeutic Technologies",
+   "pdf_page": 4006,
+   "printed": "3963",
+   "first_pdf_page": 4006,
+   "last_pdf_page": 4013,
+   "title_outline": "Emerging Neurotherapeutic Technologies"
+  },
+  {
+   "number": "501",
+   "y": 197.6,
+   "x": 40.4,
+   "title": "Machine Learning and Augmented Intelligence in Clinical Medicine",
+   "pdf_page": 4013,
+   "printed": "3970",
+   "first_pdf_page": 4013,
+   "last_pdf_page": 4017,
+   "title_outline": "Machine Learning and Augmented Intelligence in Clinical Medicine"
+  },
+  {
+   "number": "502",
+   "y": 235.5,
+   "x": 305.9,
+   "title": "Metabolomics",
+   "pdf_page": 4017,
+   "printed": "3974",
+   "first_pdf_page": 4017,
+   "last_pdf_page": 4023,
+   "title_outline": "Metabolomics"
+  },
+  {
+   "number": "503",
+   "y": 556.4,
+   "x": 40.4,
+   "title": "Circulating Nucleic Acids as Liquid Biopsies and Noninvasive Disease Biomarkers",
+   "pdf_page": 4023,
+   "printed": "3980",
+   "first_pdf_page": 4023,
+   "last_pdf_page": 4033,
+   "title_outline": "Circulating Nucleic Acids as Liquid Biopsies and Noninvasive Disease Biomarkers"
+  },
+  {
+   "number": "504",
+   "y": 29.9,
+   "x": 40.4,
+   "title": "Protein Folding Disorders",
+   "pdf_page": 4033,
+   "printed": "3990",
+   "first_pdf_page": 4033,
+   "last_pdf_page": 4038,
+   "title_outline": "Protein Folding Disorders"
+  },
+  {
+   "number": "505",
+   "y": 159.1,
+   "x": 55.4,
+   "title": "Novel Approaches to Diseases of Unknown Etiology",
+   "pdf_page": 4038,
+   "printed": "3995",
+   "first_pdf_page": 4038,
+   "last_pdf_page": null,
+   "title_outline": "Novel Approaches to Diseases of Unknown Etiology"
+  }
+ ],
+ "outline": [
+  {
+   "level": 1,
+   "title": "Cover",
+   "pdf_page": 1
+  },
+  {
+   "level": 1,
+   "title": "Title Page",
+   "pdf_page": 4
+  },
+  {
+   "level": 1,
+   "title": "Copyright Page",
+   "pdf_page": 5
+  },
+  {
+   "level": 1,
+   "title": "Contents",
+   "pdf_page": 7
+  },
+  {
+   "level": 1,
+   "title": "Contributors",
+   "pdf_page": 20
+  },
+  {
+   "level": 1,
+   "title": "Preface",
+   "pdf_page": 42
+  },
+  {
+   "level": 1,
+   "title": "Related Harrison’s Resources",
+   "pdf_page": 43
+  },
+  {
+   "level": 1,
+   "title": "PART 1 The Profession of Medicine",
+   "pdf_page": 44
+  },
+  {
+   "level": 2,
+   "title": "1 The Practice of Medicine",
+   "pdf_page": 44
+  },
+  {
+   "level": 2,
+   "title": "2 Promoting Good Health",
+   "pdf_page": 51
+  },
+  {
+   "level": 2,
+   "title": "3 Vaccine Opposition and Hesitancy",
+   "pdf_page": 57
+  },
+  {
+   "level": 2,
+   "title": "4 Decision-Making in Clinical Medicine",
+   "pdf_page": 63
+  },
+  {
+   "level": 2,
+   "title": "5 Precision Medicine and Clinical Care",
+   "pdf_page": 72
+  },
+  {
+   "level": 2,
+   "title": "6 Screening and Prevention of Disease",
+   "pdf_page": 80
+  },
+  {
+   "level": 2,
+   "title": "7 The Safety and Quality of Health Care",
+   "pdf_page": 85
+  },
+  {
+   "level": 2,
+   "title": "8 The Value of the Physical Examination in Modern Medicine",
+   "pdf_page": 89
+  },
+  {
+   "level": 2,
+   "title": "9 Physician Well-Being",
+   "pdf_page": 95
+  },
+  {
+   "level": 2,
+   "title": "10 Diagnosis: Reducing Errors and Improving Quality",
+   "pdf_page": 99
+  },
+  {
+   "level": 2,
+   "title": "11 Racial and Ethnic Disparities in Health Care",
+   "pdf_page": 104
+  },
+  {
+   "level": 2,
+   "title": "12 Ethical Issues in Clinical Medicine",
+   "pdf_page": 113
+  },
+  {
+   "level": 2,
+   "title": "13 Palliative and End-of-Life Care",
+   "pdf_page": 117
+  },
+  {
+   "level": 1,
+   "title": "PART 2 Cardinal Manifestations and Presentation of Diseases",
+   "pdf_page": 136
+  },
+  {
+   "level": 2,
+   "title": "SECTION 1 Pain",
+   "pdf_page": 136
+  },
+  {
+   "level": 3,
+   "title": "14 Pain: Pathophysiology and Management",
+   "pdf_page": 136
+  },
+  {
+   "level": 3,
+   "title": "15 Chest Discomfort",
+   "pdf_page": 145
+  },
+  {
+   "level": 3,
+   "title": "16 Abdominal Pain",
+   "pdf_page": 152
+  },
+  {
+   "level": 3,
+   "title": "17 Headache",
+   "pdf_page": 156
+  },
+  {
+   "level": 3,
+   "title": "18 Low Back Pain",
+   "pdf_page": 161
+  },
+  {
+   "level": 3,
+   "title": "19 Neck Pain",
+   "pdf_page": 172
+  },
+  {
+   "level": 2,
+   "title": "SECTION 2 Alterations in Body Temperature",
+   "pdf_page": 176
+  },
+  {
+   "level": 3,
+   "title": "20 Fever",
+   "pdf_page": 176
+  },
+  {
+   "level": 3,
+   "title": "21 Fever and Rash",
+   "pdf_page": 180
+  },
+  {
+   "level": 3,
+   "title": "22 Fever of Unknown Origin",
+   "pdf_page": 192
+  },
+  {
+   "level": 2,
+   "title": "SECTION 3 Nervous System Dysfunction",
+   "pdf_page": 198
+  },
+  {
+   "level": 3,
+   "title": "23 Syncope",
+   "pdf_page": 198
+  },
+  {
+   "level": 3,
+   "title": "24 Dizziness and Vertigo",
+   "pdf_page": 205
+  },
+  {
+   "level": 3,
+   "title": "25 Fatigue",
+   "pdf_page": 208
+  },
+  {
+   "level": 3,
+   "title": "26 Neurologic Causes of Weakness and Paralysis",
+   "pdf_page": 211
+  },
+  {
+   "level": 3,
+   "title": "27 Numbness, Tingling, and Sensory Loss",
+   "pdf_page": 215
+  },
+  {
+   "level": 3,
+   "title": "28 Gait Disorders, Imbalance, and Falls",
+   "pdf_page": 220
+  },
+  {
+   "level": 3,
+   "title": "29 Confusion and Delirium",
+   "pdf_page": 224
+  },
+  {
+   "level": 3,
+   "title": "30 Coma",
+   "pdf_page": 229
+  },
+  {
+   "level": 3,
+   "title": "31 Dementia",
+   "pdf_page": 236
+  },
+  {
+   "level": 3,
+   "title": "32 Aphasia, Memory Loss, and Other Cognitive Disorders",
+   "pdf_page": 243
+  },
+  {
+   "level": 3,
+   "title": "33 Sleep Disorders",
+   "pdf_page": 252
+  },
+  {
+   "level": 2,
+   "title": "SECTION 4 Disorders of Eyes, Ears, Nose, and Throat",
+   "pdf_page": 263
+  },
+  {
+   "level": 3,
+   "title": "34 Disorders of the Eye",
+   "pdf_page": 263
+  },
+  {
+   "level": 3,
+   "title": "35 Disorders of Smell and Taste",
+   "pdf_page": 280
+  },
+  {
+   "level": 3,
+   "title": "36 Disorders of Hearing",
+   "pdf_page": 287
+  },
+  {
+   "level": 3,
+   "title": "37 Upper Respiratory Symptoms, Including Earache, Sinus Symptoms, and Sore Throat",
+   "pdf_page": 295
+  },
+  {
+   "level": 3,
+   "title": "38 Oral Manifestations of Disease",
+   "pdf_page": 303
+  },
+  {
+   "level": 2,
+   "title": "SECTION 5 Alterations in Circulatory and Respiratory Functions",
+   "pdf_page": 310
+  },
+  {
+   "level": 3,
+   "title": "39 Dyspnea",
+   "pdf_page": 310
+  },
+  {
+   "level": 3,
+   "title": "40 Cough",
+   "pdf_page": 315
+  },
+  {
+   "level": 3,
+   "title": "41 Hemoptysis",
+   "pdf_page": 317
+  },
+  {
+   "level": 3,
+   "title": "42 Hypoxia and Cyanosis",
+   "pdf_page": 319
+  },
+  {
+   "level": 3,
+   "title": "43 Edema",
+   "pdf_page": 322
+  },
+  {
+   "level": 3,
+   "title": "44 Approach to the Patient with a Heart Murmur",
+   "pdf_page": 326
+  },
+  {
+   "level": 3,
+   "title": "45 Palpitations",
+   "pdf_page": 334
+  },
+  {
+   "level": 3,
+   "title": "46 Exercise Intolerance",
+   "pdf_page": 334
+  },
+  {
+   "level": 2,
+   "title": "SECTION 6 Alterations in Gastrointestinal Function",
+   "pdf_page": 336
+  },
+  {
+   "level": 3,
+   "title": "47 Dysphagia",
+   "pdf_page": 336
+  },
+  {
+   "level": 3,
+   "title": "48 Nausea, Vomiting, and Indigestion",
+   "pdf_page": 339
+  },
+  {
+   "level": 3,
+   "title": "49 Diarrhea and Constipation",
+   "pdf_page": 345
+  },
+  {
+   "level": 3,
+   "title": "50 Unintentional Weight Loss",
+   "pdf_page": 357
+  },
+  {
+   "level": 3,
+   "title": "51 Gastrointestinal Bleeding",
+   "pdf_page": 359
+  },
+  {
+   "level": 3,
+   "title": "52 Jaundice",
+   "pdf_page": 363
+  },
+  {
+   "level": 3,
+   "title": "53 Abdominal Swelling and Ascites",
+   "pdf_page": 369
+  },
+  {
+   "level": 2,
+   "title": "SECTION 7 Alterations in Renal and Urinary Tract Function",
+   "pdf_page": 373
+  },
+  {
+   "level": 3,
+   "title": "54 Interstitial Cystitis/Bladder Pain Syndrome",
+   "pdf_page": 373
+  },
+  {
+   "level": 3,
+   "title": "55 Azotemia and Urinary Abnormalities",
+   "pdf_page": 380
+  },
+  {
+   "level": 3,
+   "title": "56 Fluid and Electrolyte Disturbances",
+   "pdf_page": 387
+  },
+  {
+   "level": 3,
+   "title": "57 Hypercalcemia and Hypocalcemia",
+   "pdf_page": 405
+  },
+  {
+   "level": 3,
+   "title": "58 Acidosis and Alkalosis",
+   "pdf_page": 409
+  },
+  {
+   "level": 2,
+   "title": "SECTION 8 Alterations in the Skin",
+   "pdf_page": 420
+  },
+  {
+   "level": 3,
+   "title": "59 Approach to the Patient with a Skin Disorder",
+   "pdf_page": 420
+  },
+  {
+   "level": 3,
+   "title": "60 Eczema, Psoriasis, Cutaneous Infections, Acne, and Other Common Skin Disorders",
+   "pdf_page": 425
+  },
+  {
+   "level": 3,
+   "title": "61 Skin Manifestations of Internal Disease",
+   "pdf_page": 435
+  },
+  {
+   "level": 3,
+   "title": "62 Immunologically Mediated Skin Diseases",
+   "pdf_page": 452
+  },
+  {
+   "level": 3,
+   "title": "63 Cutaneous Drug Reactions",
+   "pdf_page": 459
+  },
+  {
+   "level": 3,
+   "title": "64 Photosensitivity and Other Reactions to Sunlight",
+   "pdf_page": 472
+  },
+  {
+   "level": 2,
+   "title": "SECTION 9 Hematologic Alterations",
+   "pdf_page": 480
+  },
+  {
+   "level": 3,
+   "title": "65 Interpreting Peripheral Blood Smears",
+   "pdf_page": 480
+  },
+  {
+   "level": 3,
+   "title": "66 Anemia and Polycythemia",
+   "pdf_page": 486
+  },
+  {
+   "level": 3,
+   "title": "67 Disorders of Granulocytes and Monocytes",
+   "pdf_page": 496
+  },
+  {
+   "level": 3,
+   "title": "68 Primary and Secondary Hemophagocytic Lymphohistiocytosis",
+   "pdf_page": 507
+  },
+  {
+   "level": 3,
+   "title": "69 Bleeding and Thrombosis",
+   "pdf_page": 512
+  },
+  {
+   "level": 3,
+   "title": "70 Enlargement of Lymph Nodes and Spleen",
+   "pdf_page": 519
+  },
+  {
+   "level": 1,
+   "title": "PART 3 Pharmacology",
+   "pdf_page": 526
+  },
+  {
+   "level": 2,
+   "title": "71 Principles of Clinical Pharmacology",
+   "pdf_page": 526
+  },
+  {
+   "level": 2,
+   "title": "72 Pharmacogenomics",
+   "pdf_page": 534
+  },
+  {
+   "level": 1,
+   "title": "PART 4 Oncology and Hematology",
+   "pdf_page": 540
+  },
+  {
+   "level": 2,
+   "title": "SECTION 1 Neoplastic Disorders",
+   "pdf_page": 540
+  },
+  {
+   "level": 3,
+   "title": "73 Approach to the Patient with Cancer",
+   "pdf_page": 540
+  },
+  {
+   "level": 3,
+   "title": "74 Symptom Control in Patients with Cancer",
+   "pdf_page": 549
+  },
+  {
+   "level": 3,
+   "title": "75 Prevention and Early Detection of Cancer",
+   "pdf_page": 554
+  },
+  {
+   "level": 3,
+   "title": "76 Cancer Genetics",
+   "pdf_page": 562
+  },
+  {
+   "level": 3,
+   "title": "77 Cancer Cell Biology",
+   "pdf_page": 571
+  },
+  {
+   "level": 3,
+   "title": "78 Principles of Cancer Treatment",
+   "pdf_page": 594
+  },
+  {
+   "level": 3,
+   "title": "79 Infections in Patients with Cancer",
+   "pdf_page": 619
+  },
+  {
+   "level": 3,
+   "title": "80 Oncologic Emergencies",
+   "pdf_page": 628
+  },
+  {
+   "level": 3,
+   "title": "81 Cancer of the Skin",
+   "pdf_page": 641
+  },
+  {
+   "level": 3,
+   "title": "82 Head and Neck Cancer",
+   "pdf_page": 653
+  },
+  {
+   "level": 3,
+   "title": "83 Neoplasms of the Lung",
+   "pdf_page": 657
+  },
+  {
+   "level": 3,
+   "title": "84 Breast Cancer",
+   "pdf_page": 675
+  },
+  {
+   "level": 3,
+   "title": "85 Upper Gastrointestinal Tract Cancers",
+   "pdf_page": 684
+  },
+  {
+   "level": 3,
+   "title": "86 Colorectal Cancer",
+   "pdf_page": 696
+  },
+  {
+   "level": 3,
+   "title": "87 Tumors of the Liver and Biliary Tree",
+   "pdf_page": 702
+  },
+  {
+   "level": 3,
+   "title": "88 Pancreatic Cancer",
+   "pdf_page": 714
+  },
+  {
+   "level": 3,
+   "title": "89 Gastrointestinal Neuroendocrine Tumors",
+   "pdf_page": 719
+  },
+  {
+   "level": 3,
+   "title": "90 Renal Cell Carcinoma",
+   "pdf_page": 730
+  },
+  {
+   "level": 3,
+   "title": "91 Cancer of the Bladder and Urinary Tract",
+   "pdf_page": 733
+  },
+  {
+   "level": 3,
+   "title": "92 Benign and Malignant Diseases of the Prostate",
+   "pdf_page": 738
+  },
+  {
+   "level": 3,
+   "title": "93 Testicular Cancer",
+   "pdf_page": 747
+  },
+  {
+   "level": 3,
+   "title": "94 Gynecologic Malignancies",
+   "pdf_page": 752
+  },
+  {
+   "level": 3,
+   "title": "95 Primary and Metastatic Tumors of the Nervous System",
+   "pdf_page": 759
+  },
+  {
+   "level": 3,
+   "title": "96 Soft Tissue and Bone Sarcomas and Bone Metastases",
+   "pdf_page": 770
+  },
+  {
+   "level": 3,
+   "title": "97 Carcinoma of Unknown Primary",
+   "pdf_page": 774
+  },
+  {
+   "level": 3,
+   "title": "98 Paraneoplastic Syndromes: Endocrinologic/Hematologic",
+   "pdf_page": 779
+  },
+  {
+   "level": 3,
+   "title": "99 Paraneoplastic Neurologic Syndromes and Autoimmune Encephalitis",
+   "pdf_page": 786
+  },
+  {
+   "level": 3,
+   "title": "100 Cancer Survivorship and the Long-Term Impact of Cancer and Its Treatment",
+   "pdf_page": 795
+  },
+  {
+   "level": 2,
+   "title": "SECTION 2 Hematopoietic Disorders",
+   "pdf_page": 801
+  },
+  {
+   "level": 3,
+   "title": "101 Hematopoietic Stem Cells",
+   "pdf_page": 801
+  },
+  {
+   "level": 3,
+   "title": "102 Iron Deficiency and Other Acquired Anemias Due to Decreased Erythrocyte Production",
+   "pdf_page": 805
+  },
+  {
+   "level": 3,
+   "title": "103 Disorders of Hemoglobin",
+   "pdf_page": 812
+  },
+  {
+   "level": 3,
+   "title": "104 Megaloblastic Anemias",
+   "pdf_page": 823
+  },
+  {
+   "level": 3,
+   "title": "105 Hemolytic Anemias",
+   "pdf_page": 834
+  },
+  {
+   "level": 3,
+   "title": "106 Anemia Due to Acute Blood Loss",
+   "pdf_page": 850
+  },
+  {
+   "level": 3,
+   "title": "107 Bone Marrow Failure Syndromes Including Aplastic Anemia and Myelodysplasia",
+   "pdf_page": 851
+  },
+  {
+   "level": 3,
+   "title": "108 Polycythemia Vera and Other Myeloproliferative Neoplasms",
+   "pdf_page": 861
+  },
+  {
+   "level": 3,
+   "title": "109 Acute Myeloid Leukemia",
+   "pdf_page": 868
+  },
+  {
+   "level": 3,
+   "title": "110 Chronic Myeloid Leukemia",
+   "pdf_page": 877
+  },
+  {
+   "level": 3,
+   "title": "111 Acute Lymphoid Leukemia",
+   "pdf_page": 887
+  },
+  {
+   "level": 3,
+   "title": "112 Chronic Lymphocytic Leukemia",
+   "pdf_page": 892
+  },
+  {
+   "level": 3,
+   "title": "113 Non-Hodgkin’s Lymphoma",
+   "pdf_page": 900
+  },
+  {
+   "level": 3,
+   "title": "114 Hodgkin’s Lymphoma",
+   "pdf_page": 911
+  },
+  {
+   "level": 3,
+   "title": "115 Less Common Lymphoid and Myeloid Malignancies",
+   "pdf_page": 914
+  },
+  {
+   "level": 3,
+   "title": "116 Plasma Cell Disorders",
+   "pdf_page": 926
+  },
+  {
+   "level": 3,
+   "title": "117 Amyloidosis",
+   "pdf_page": 938
+  },
+  {
+   "level": 3,
+   "title": "118 Transfusion Therapy and Biology",
+   "pdf_page": 944
+  },
+  {
+   "level": 3,
+   "title": "119 Hematopoietic Cell Transplantation",
+   "pdf_page": 957
+  },
+  {
+   "level": 2,
+   "title": "SECTION 3 Disorders of Hemostasis",
+   "pdf_page": 964
+  },
+  {
+   "level": 3,
+   "title": "120 Disorders of Platelets and Vessel Wall",
+   "pdf_page": 964
+  },
+  {
+   "level": 3,
+   "title": "121 Coagulation Disorders",
+   "pdf_page": 971
+  },
+  {
+   "level": 3,
+   "title": "122 Arterial and Venous Thrombosis",
+   "pdf_page": 980
+  },
+  {
+   "level": 3,
+   "title": "123 Antiplatelet, Anticoagulant, and Fibrinolytic Drugs",
+   "pdf_page": 984
+  },
+  {
+   "level": 1,
+   "title": "PART 5 Infectious Diseases",
+   "pdf_page": 1000
+  },
+  {
+   "level": 2,
+   "title": "SECTION 1 Basic Considerations in Infectious Diseases",
+   "pdf_page": 1000
+  },
+  {
+   "level": 3,
+   "title": "124 Approach to the Patient with an Infectious Disease",
+   "pdf_page": 1000
+  },
+  {
+   "level": 3,
+   "title": "125 Molecular Mechanisms of Microbial Pathogenesis",
+   "pdf_page": 1007
+  },
+  {
+   "level": 3,
+   "title": "126 Microbial Genomics and Infectious Disease",
+   "pdf_page": 1018
+  },
+  {
+   "level": 3,
+   "title": "127 Approach to the Acutely Ill Infected Febrile Patient",
+   "pdf_page": 1032
+  },
+  {
+   "level": 3,
+   "title": "128 Principles of Immunization",
+   "pdf_page": 1039
+  },
+  {
+   "level": 3,
+   "title": "129 Immunization Principles and Vaccine Use",
+   "pdf_page": 1044
+  },
+  {
+   "level": 3,
+   "title": "130 Health Recommendations for International Travel",
+   "pdf_page": 1053
+  },
+  {
+   "level": 2,
+   "title": "SECTION 2 Clinical Syndromes: Community-Acquired Infections",
+   "pdf_page": 1066
+  },
+  {
+   "level": 3,
+   "title": "131 Pneumonia",
+   "pdf_page": 1066
+  },
+  {
+   "level": 3,
+   "title": "132 Lung Abscess",
+   "pdf_page": 1077
+  },
+  {
+   "level": 3,
+   "title": "133 Infective Endocarditis",
+   "pdf_page": 1079
+  },
+  {
+   "level": 3,
+   "title": "134 Infections of the Skin, Muscles, and Soft Tissues",
+   "pdf_page": 1092
+  },
+  {
+   "level": 3,
+   "title": "135 Infectious Arthritis",
+   "pdf_page": 1098
+  },
+  {
+   "level": 3,
+   "title": "136 Osteomyelitis",
+   "pdf_page": 1104
+  },
+  {
+   "level": 3,
+   "title": "137 Intraabdominal Infections and Abscesses",
+   "pdf_page": 1112
+  },
+  {
+   "level": 3,
+   "title": "138 Acute Infectious Diarrheal Diseases and Bacterial Food Poisoning",
+   "pdf_page": 1119
+  },
+  {
+   "level": 3,
+   "title": "139 Clostridioides difficile Infection, Including Pseudomembranous Colitis",
+   "pdf_page": 1125
+  },
+  {
+   "level": 3,
+   "title": "140 Urinary Tract Infections: Cystitis, Prostatitis, and Pyelonephritis",
+   "pdf_page": 1129
+  },
+  {
+   "level": 3,
+   "title": "141 Sexually Transmitted Infections: Overview and Clinical Approach",
+   "pdf_page": 1139
+  },
+  {
+   "level": 3,
+   "title": "142 Encephalitis",
+   "pdf_page": 1154
+  },
+  {
+   "level": 3,
+   "title": "143 Acute Meningitis",
+   "pdf_page": 1161
+  },
+  {
+   "level": 3,
+   "title": "144 Chronic and Recurrent Meningitis",
+   "pdf_page": 1171
+  },
+  {
+   "level": 3,
+   "title": "145 Brain Abscess and Empyema",
+   "pdf_page": 1178
+  },
+  {
+   "level": 3,
+   "title": "146 Infectious Complications of Bites",
+   "pdf_page": 1185
+  },
+  {
+   "level": 2,
+   "title": "SECTION 3 Clinical Syndromes: Health Care–Associated Infections",
+   "pdf_page": 1189
+  },
+  {
+   "level": 3,
+   "title": "147 Infections Acquired in Health Care Facilities",
+   "pdf_page": 1189
+  },
+  {
+   "level": 3,
+   "title": "148 Infections in Transplant Recipients",
+   "pdf_page": 1197
+  },
+  {
+   "level": 2,
+   "title": "SECTION 4 Therapy for Bacterial Diseases",
+   "pdf_page": 1208
+  },
+  {
+   "level": 3,
+   "title": "149 Treatment and Prophylaxis of Bacterial Infections",
+   "pdf_page": 1208
+  },
+  {
+   "level": 3,
+   "title": "150 Bacterial Resistance to Antimicrobial Agents",
+   "pdf_page": 1224
+  },
+  {
+   "level": 2,
+   "title": "SECTION 5 Diseases Caused by Gram-Positive Bacteria",
+   "pdf_page": 1230
+  },
+  {
+   "level": 3,
+   "title": "151 Pneumococcal Infections",
+   "pdf_page": 1230
+  },
+  {
+   "level": 3,
+   "title": "152 Staphylococcal Infections",
+   "pdf_page": 1238
+  },
+  {
+   "level": 3,
+   "title": "153 Streptococcal Infections",
+   "pdf_page": 1249
+  },
+  {
+   "level": 3,
+   "title": "154 Enterococcal Infections",
+   "pdf_page": 1258
+  },
+  {
+   "level": 3,
+   "title": "155 Diphtheria and Other Corynebacterial Infections",
+   "pdf_page": 1264
+  },
+  {
+   "level": 3,
+   "title": "156 Listeria monocytogenes Infections",
+   "pdf_page": 1270
+  },
+  {
+   "level": 3,
+   "title": "157 Tetanus",
+   "pdf_page": 1273
+  },
+  {
+   "level": 3,
+   "title": "158 Botulism",
+   "pdf_page": 1276
+  },
+  {
+   "level": 3,
+   "title": "159 Gas Gangrene and Other Clostridial Infections",
+   "pdf_page": 1281
+  },
+  {
+   "level": 2,
+   "title": "SECTION 6 Diseases Caused by Gram-Negative Bacteria",
+   "pdf_page": 1287
+  },
+  {
+   "level": 3,
+   "title": "160 Meningococcal Infections",
+   "pdf_page": 1287
+  },
+  {
+   "level": 3,
+   "title": "161 Gonococcal Infections",
+   "pdf_page": 1296
+  },
+  {
+   "level": 3,
+   "title": "162 Haemophilus and Moraxella Infections",
+   "pdf_page": 1303
+  },
+  {
+   "level": 3,
+   "title": "163 Infections Due to the HACEK Group and Miscellaneous Gram-Negative Bacteria",
+   "pdf_page": 1308
+  },
+  {
+   "level": 3,
+   "title": "164 Legionella Infections",
+   "pdf_page": 1312
+  },
+  {
+   "level": 3,
+   "title": "165 Pertussis and Other Bordetella Infections",
+   "pdf_page": 1319
+  },
+  {
+   "level": 3,
+   "title": "166 Diseases Caused by Gram-Negative Enteric Bacilli",
+   "pdf_page": 1324
+  },
+  {
+   "level": 3,
+   "title": "167 Acinetobacter Infections",
+   "pdf_page": 1337
+  },
+  {
+   "level": 3,
+   "title": "168 Helicobacter pylori Infections",
+   "pdf_page": 1341
+  },
+  {
+   "level": 3,
+   "title": "169 Infections Due to Campylobacter and Related Organisms",
+   "pdf_page": 1346
+  },
+  {
+   "level": 3,
+   "title": "170 Infections Due to Pseudomonas, Burkholderia, and Stenotrophomonas Species",
+   "pdf_page": 1350
+  },
+  {
+   "level": 3,
+   "title": "171 Salmonellosis",
+   "pdf_page": 1357
+  },
+  {
+   "level": 3,
+   "title": "172 Shigellosis",
+   "pdf_page": 1365
+  },
+  {
+   "level": 3,
+   "title": "173 Cholera and Other Vibrioses",
+   "pdf_page": 1368
+  },
+  {
+   "level": 3,
+   "title": "174 Brucellosis",
+   "pdf_page": 1374
+  },
+  {
+   "level": 3,
+   "title": "175 Tularemia",
+   "pdf_page": 1378
+  },
+  {
+   "level": 3,
+   "title": "176 Plague and Other Yersinia Infections",
+   "pdf_page": 1384
+  },
+  {
+   "level": 3,
+   "title": "177 Bartonella Infections, Including Cat-Scratch Disease",
+   "pdf_page": 1393
+  },
+  {
+   "level": 3,
+   "title": "178 Donovanosis",
+   "pdf_page": 1399
+  },
+  {
+   "level": 2,
+   "title": "SECTION 7 Miscellaneous Bacterial Infections",
+   "pdf_page": 1401
+  },
+  {
+   "level": 3,
+   "title": "179 Nocardiosis",
+   "pdf_page": 1401
+  },
+  {
+   "level": 3,
+   "title": "180 Actinomycosis",
+   "pdf_page": 1406
+  },
+  {
+   "level": 3,
+   "title": "181 Whipple Disease",
+   "pdf_page": 1410
+  },
+  {
+   "level": 3,
+   "title": "182 Infections Due to Mixed Anaerobic Organisms",
+   "pdf_page": 1414
+  },
+  {
+   "level": 2,
+   "title": "SECTION 8 Mycobacterial Diseases",
+   "pdf_page": 1423
+  },
+  {
+   "level": 3,
+   "title": "183 Tuberculosis",
+   "pdf_page": 1423
+  },
+  {
+   "level": 3,
+   "title": "184 Leprosy",
+   "pdf_page": 1447
+  },
+  {
+   "level": 3,
+   "title": "185 Nontuberculous Mycobacterial Infections",
+   "pdf_page": 1457
+  },
+  {
+   "level": 3,
+   "title": "186 Antimycobacterial Agents",
+   "pdf_page": 1461
+  },
+  {
+   "level": 2,
+   "title": "SECTION 9 Spirochetal Diseases",
+   "pdf_page": 1471
+  },
+  {
+   "level": 3,
+   "title": "187 Syphilis",
+   "pdf_page": 1471
+  },
+  {
+   "level": 3,
+   "title": "188 Endemic Treponematoses",
+   "pdf_page": 1479
+  },
+  {
+   "level": 3,
+   "title": "189 Leptospirosis",
+   "pdf_page": 1482
+  },
+  {
+   "level": 3,
+   "title": "190 Relapsing Fever",
+   "pdf_page": 1487
+  },
+  {
+   "level": 3,
+   "title": "191 Lyme Borreliosis",
+   "pdf_page": 1491
+  },
+  {
+   "level": 2,
+   "title": "SECTION 10 Diseases Caused by Rickettsiae, Mycoplasmas, and Chlamydiae",
+   "pdf_page": 1497
+  },
+  {
+   "level": 3,
+   "title": "192 Rickettsial Diseases",
+   "pdf_page": 1497
+  },
+  {
+   "level": 3,
+   "title": "193 Infections Due to Mycoplasmas",
+   "pdf_page": 1507
+  },
+  {
+   "level": 3,
+   "title": "194 Chlamydial Infections",
+   "pdf_page": 1510
+  },
+  {
+   "level": 2,
+   "title": "SECTION 11 Viral Diseases: General Considerations",
+   "pdf_page": 1520
+  },
+  {
+   "level": 3,
+   "title": "195 Principles of Medical Virology",
+   "pdf_page": 1520
+  },
+  {
+   "level": 3,
+   "title": "196 Antiviral Chemotherapy, Excluding Antiretroviral Drugs",
+   "pdf_page": 1527
+  },
+  {
+   "level": 2,
+   "title": "SECTION 12 Infections Due to DNA Viruses",
+   "pdf_page": 1538
+  },
+  {
+   "level": 3,
+   "title": "197 Herpes Simplex Virus Infections",
+   "pdf_page": 1538
+  },
+  {
+   "level": 3,
+   "title": "198 Varicella-Zoster Virus Infections",
+   "pdf_page": 1547
+  },
+  {
+   "level": 3,
+   "title": "199 Epstein-Barr Virus Infections, Including Infectious Mononucleosis",
+   "pdf_page": 1551
+  },
+  {
+   "level": 3,
+   "title": "200 Cytomegalovirus and Human Herpesvirus Types 6, 7, and 8",
+   "pdf_page": 1555
+  },
+  {
+   "level": 3,
+   "title": "201 Monkeypox, Molluscum Contagiosum, and Other Poxvirus Infections",
+   "pdf_page": 1560
+  },
+  {
+   "level": 3,
+   "title": "202 Parvovirus Infections",
+   "pdf_page": 1565
+  },
+  {
+   "level": 3,
+   "title": "203 Human Papillomavirus Infections",
+   "pdf_page": 1568
+  },
+  {
+   "level": 2,
+   "title": "SECTION 13 Infections Due to DNA and RNA Respiratory Viruses",
+   "pdf_page": 1574
+  },
+  {
+   "level": 3,
+   "title": "204 Common Viral Respiratory Infections, Other Than COVID-19",
+   "pdf_page": 1574
+  },
+  {
+   "level": 3,
+   "title": "205 SARS-CoV-2 and COVID-19",
+   "pdf_page": 1582
+  },
+  {
+   "level": 3,
+   "title": "206 Influenza",
+   "pdf_page": 1587
+  },
+  {
+   "level": 2,
+   "title": "SECTION 14 Infections Due to Human Immunodeficiency Virus and Other Human Retroviruses",
+   "pdf_page": 1593
+  },
+  {
+   "level": 3,
+   "title": "207 The Human Retroviruses",
+   "pdf_page": 1593
+  },
+  {
+   "level": 3,
+   "title": "208 Human Immunodeficiency Virus Disease: AIDS and Related Disorders",
+   "pdf_page": 1599
+  },
+  {
+   "level": 2,
+   "title": "SECTION 15 Infections Due to RNA Viruses",
+   "pdf_page": 1670
+  },
+  {
+   "level": 3,
+   "title": "209 Viral Gastroenteritis",
+   "pdf_page": 1670
+  },
+  {
+   "level": 3,
+   "title": "210 Enterovirus, Parechovirus, and Reovirus Infections",
+   "pdf_page": 1675
+  },
+  {
+   "level": 3,
+   "title": "211 Measles (Rubeola)",
+   "pdf_page": 1681
+  },
+  {
+   "level": 3,
+   "title": "212 Rubella (German Measles)",
+   "pdf_page": 1686
+  },
+  {
+   "level": 3,
+   "title": "213 Mumps",
+   "pdf_page": 1689
+  },
+  {
+   "level": 3,
+   "title": "214 Rabies and Other Rhabdovirus Infections",
+   "pdf_page": 1693
+  },
+  {
+   "level": 3,
+   "title": "215 Arthropod-Borne and Rodent-Borne Virus Infections",
+   "pdf_page": 1698
+  },
+  {
+   "level": 3,
+   "title": "216 The Filovirids: Orthoebolavirus and Orthomarburgvirus Infections",
+   "pdf_page": 1722
+  },
+  {
+   "level": 2,
+   "title": "SECTION 16 Fungal Infections",
+   "pdf_page": 1730
+  },
+  {
+   "level": 3,
+   "title": "217 Pathogenesis, Diagnosis, and Treatment of Fungal Infections",
+   "pdf_page": 1730
+  },
+  {
+   "level": 3,
+   "title": "218 Histoplasmosis",
+   "pdf_page": 1735
+  },
+  {
+   "level": 3,
+   "title": "219 Coccidioidomycosis",
+   "pdf_page": 1739
+  },
+  {
+   "level": 3,
+   "title": "220 Blastomycosis",
+   "pdf_page": 1742
+  },
+  {
+   "level": 3,
+   "title": "221 Cryptococcosis",
+   "pdf_page": 1746
+  },
+  {
+   "level": 3,
+   "title": "222 Candidiasis",
+   "pdf_page": 1749
+  },
+  {
+   "level": 3,
+   "title": "223 Aspergillosis",
+   "pdf_page": 1756
+  },
+  {
+   "level": 3,
+   "title": "224 Mucormycosis",
+   "pdf_page": 1760
+  },
+  {
+   "level": 3,
+   "title": "225 Superficial Fungal Infections",
+   "pdf_page": 1765
+  },
+  {
+   "level": 3,
+   "title": "226 Uncommon Disseminated Fungal Infections",
+   "pdf_page": 1768
+  },
+  {
+   "level": 3,
+   "title": "227 Pneumocystis Infections",
+   "pdf_page": 1773
+  },
+  {
+   "level": 2,
+   "title": "SECTION 17 Protozoal and Helminthic Infections: General Considerations",
+   "pdf_page": 1778
+  },
+  {
+   "level": 3,
+   "title": "228 Introduction to Parasitic Infections",
+   "pdf_page": 1778
+  },
+  {
+   "level": 3,
+   "title": "229 Agents Used to Treat Parasitic Infections",
+   "pdf_page": 1783
+  },
+  {
+   "level": 2,
+   "title": "SECTION 18 Protozoal Infections",
+   "pdf_page": 1796
+  },
+  {
+   "level": 3,
+   "title": "230 Amebiasis and Infection with Free-Living Amebae",
+   "pdf_page": 1796
+  },
+  {
+   "level": 3,
+   "title": "231 Malaria",
+   "pdf_page": 1803
+  },
+  {
+   "level": 3,
+   "title": "232 Babesiosis",
+   "pdf_page": 1818
+  },
+  {
+   "level": 3,
+   "title": "233 Leishmaniasis",
+   "pdf_page": 1824
+  },
+  {
+   "level": 3,
+   "title": "234 Chagas Disease and African Trypanosomiasis",
+   "pdf_page": 1831
+  },
+  {
+   "level": 3,
+   "title": "235 Toxoplasma Infections",
+   "pdf_page": 1840
+  },
+  {
+   "level": 3,
+   "title": "236 Protozoal Intestinal Infections and Trichomoniasis",
+   "pdf_page": 1847
+  },
+  {
+   "level": 2,
+   "title": "SECTION 19 Helminthic Infections",
+   "pdf_page": 1852
+  },
+  {
+   "level": 3,
+   "title": "237 Introduction to Helminthic Infections",
+   "pdf_page": 1852
+  },
+  {
+   "level": 3,
+   "title": "238 Trichinellosis and Other Tissue Nematode Infections",
+   "pdf_page": 1853
+  },
+  {
+   "level": 3,
+   "title": "239 Intestinal Nematode Infections",
+   "pdf_page": 1857
+  },
+  {
+   "level": 3,
+   "title": "240 Filarial and Related Infections",
+   "pdf_page": 1862
+  },
+  {
+   "level": 3,
+   "title": "241 Schistosomiasis and Other Trematode Infections",
+   "pdf_page": 1868
+  },
+  {
+   "level": 3,
+   "title": "242 Cestode Infections",
+   "pdf_page": 1875
+  },
+  {
+   "level": 1,
+   "title": "PART 6 Disorders of the Cardiovascular System",
+   "pdf_page": 1884
+  },
+  {
+   "level": 2,
+   "title": "SECTION 1 Introduction to Cardiovascular Disorders",
+   "pdf_page": 1884
+  },
+  {
+   "level": 3,
+   "title": "243 Approach to the Patient with Possible Cardiovascular Disease",
+   "pdf_page": 1884
+  },
+  {
+   "level": 3,
+   "title": "244 Basic Biology of the Cardiovascular System",
+   "pdf_page": 1886
+  },
+  {
+   "level": 3,
+   "title": "245 Epidemiology of Cardiovascular Disease",
+   "pdf_page": 1897
+  },
+  {
+   "level": 2,
+   "title": "SECTION 2 Diagnosis of Cardiovascular Disorders",
+   "pdf_page": 1902
+  },
+  {
+   "level": 3,
+   "title": "246 Physical Examination of the Cardiovascular System",
+   "pdf_page": 1902
+  },
+  {
+   "level": 3,
+   "title": "247 Electrocardiography",
+   "pdf_page": 1911
+  },
+  {
+   "level": 3,
+   "title": "248 Noninvasive Cardiac Imaging: Echocardiography, Nuclear Cardiology, and Magnetic Resonance/ Computed Tomography Imaging",
+   "pdf_page": 1919
+  },
+  {
+   "level": 3,
+   "title": "249 Diagnostic Cardiac Catheterization and Coronary Angiography",
+   "pdf_page": 1946
+  },
+  {
+   "level": 2,
+   "title": "SECTION 3 Disorders of Rhythm",
+   "pdf_page": 1953
+  },
+  {
+   "level": 3,
+   "title": "250 Principles of Clinical Cardiac Electrophysiology",
+   "pdf_page": 1953
+  },
+  {
+   "level": 3,
+   "title": "251 The Bradyarrhythmias: Disorders of the Sinoatrial Node",
+   "pdf_page": 1960
+  },
+  {
+   "level": 3,
+   "title": "252 The Bradyarrhythmias: Disorders of the Atrioventricular Node",
+   "pdf_page": 1967
+  },
+  {
+   "level": 3,
+   "title": "253 Approach to Supraventricular Arrhythmias",
+   "pdf_page": 1975
+  },
+  {
+   "level": 3,
+   "title": "254 Physiologic and Nonphysiologic Sinus Rhythm",
+   "pdf_page": 1978
+  },
+  {
+   "level": 3,
+   "title": "255 Focal Atrial Tachycardia",
+   "pdf_page": 1980
+  },
+  {
+   "level": 3,
+   "title": "256 Paroxysmal Supraventricular Tachycardias",
+   "pdf_page": 1981
+  },
+  {
+   "level": 3,
+   "title": "257 Common Atrial Flutter and Macroreentrant and Multifocal Atrial Tachycardias",
+   "pdf_page": 1986
+  },
+  {
+   "level": 3,
+   "title": "258 Atrial Fibrillation",
+   "pdf_page": 1990
+  },
+  {
+   "level": 3,
+   "title": "259 Approach to Ventricular Arrhythmias",
+   "pdf_page": 1997
+  },
+  {
+   "level": 3,
+   "title": "260 Premature Ventricular Contractions, Nonsustained Ventricular Tachycardia, and Accelerated Idioventricular Rhythm",
+   "pdf_page": 2003
+  },
+  {
+   "level": 3,
+   "title": "261 Sustained Ventricular Tachycardia",
+   "pdf_page": 2006
+  },
+  {
+   "level": 3,
+   "title": "262 Polymorphic Ventricular Tachycardia and Ventricular Fibrillation",
+   "pdf_page": 2011
+  },
+  {
+   "level": 3,
+   "title": "263 Electrical Storm and Incessant Ventricular Tachycardia",
+   "pdf_page": 2015
+  },
+  {
+   "level": 2,
+   "title": "SECTION 4 Disorders of the Heart, Muscles, Valves, and Pericardium",
+   "pdf_page": 2018
+  },
+  {
+   "level": 3,
+   "title": "264 Heart Failure: Pathophysiology and Diagnosis",
+   "pdf_page": 2018
+  },
+  {
+   "level": 3,
+   "title": "265 Heart Failure: Management",
+   "pdf_page": 2030
+  },
+  {
+   "level": 3,
+   "title": "266 Classification of Cardiomyopathy",
+   "pdf_page": 2044
+  },
+  {
+   "level": 3,
+   "title": "267 Genetic Cardiomyopathies",
+   "pdf_page": 2046
+  },
+  {
+   "level": 3,
+   "title": "268 Acute and Chronic Myocarditis",
+   "pdf_page": 2054
+  },
+  {
+   "level": 3,
+   "title": "269 Dilated Cardiomyopathies",
+   "pdf_page": 2058
+  },
+  {
+   "level": 3,
+   "title": "270 Amyloidosis and Other Restrictive Cardiomyopathies",
+   "pdf_page": 2063
+  },
+  {
+   "level": 3,
+   "title": "271 Cardiac Transplantation and Prolonged Assisted Circulation",
+   "pdf_page": 2071
+  },
+  {
+   "level": 3,
+   "title": "272 Aortic Stenosis",
+   "pdf_page": 2076
+  },
+  {
+   "level": 3,
+   "title": "273 Aortic Regurgitation",
+   "pdf_page": 2086
+  },
+  {
+   "level": 3,
+   "title": "274 Mitral Stenosis",
+   "pdf_page": 2091
+  },
+  {
+   "level": 3,
+   "title": "275 Mitral Regurgitation",
+   "pdf_page": 2095
+  },
+  {
+   "level": 3,
+   "title": "276 Mitral Valve Prolapse",
+   "pdf_page": 2100
+  },
+  {
+   "level": 3,
+   "title": "277 Tricuspid Valve Disease",
+   "pdf_page": 2102
+  },
+  {
+   "level": 3,
+   "title": "278 Pulmonic Valve Disease",
+   "pdf_page": 2106
+  },
+  {
+   "level": 3,
+   "title": "279 Multiple and Mixed Valvular Heart Disease",
+   "pdf_page": 2108
+  },
+  {
+   "level": 3,
+   "title": "280 Congenital Heart Disease in the Adult",
+   "pdf_page": 2110
+  },
+  {
+   "level": 3,
+   "title": "281 Pericardial Disease",
+   "pdf_page": 2121
+  },
+  {
+   "level": 3,
+   "title": "282 Atrial Myxoma and Other Cardiac Tumors",
+   "pdf_page": 2127
+  },
+  {
+   "level": 3,
+   "title": "283 Cardiac Trauma",
+   "pdf_page": 2130
+  },
+  {
+   "level": 2,
+   "title": "SECTION 5 Coronary and Peripheral Vascular Disease",
+   "pdf_page": 2133
+  },
+  {
+   "level": 3,
+   "title": "284 Ischemic Heart Disease",
+   "pdf_page": 2133
+  },
+  {
+   "level": 3,
+   "title": "285 Non-ST-Segment Elevation Acute Coronary Syndrome (Non-ST-Segment Elevation Myocardial Infarction and Unstable Angina)",
+   "pdf_page": 2149
+  },
+  {
+   "level": 3,
+   "title": "286 ST-Segment Elevation Myocardial Infarction",
+   "pdf_page": 2156
+  },
+  {
+   "level": 3,
+   "title": "287 Percutaneous Coronary Interventions and Other Interventional Procedures",
+   "pdf_page": 2169
+  },
+  {
+   "level": 3,
+   "title": "288 Hypertension",
+   "pdf_page": 2176
+  },
+  {
+   "level": 3,
+   "title": "289 Renovascular Disease",
+   "pdf_page": 2193
+  },
+  {
+   "level": 3,
+   "title": "290 Deep-Venous Thrombosis and Pulmonary Thromboembolism",
+   "pdf_page": 2197
+  },
+  {
+   "level": 3,
+   "title": "291 Diseases of the Aorta",
+   "pdf_page": 2208
+  },
+  {
+   "level": 3,
+   "title": "292 Arterial Diseases of the Extremities",
+   "pdf_page": 2215
+  },
+  {
+   "level": 3,
+   "title": "293 Chronic Venous Disease and Lymphedema",
+   "pdf_page": 2222
+  },
+  {
+   "level": 3,
+   "title": "294 Pulmonary Hypertension",
+   "pdf_page": 2228
+  },
+  {
+   "level": 1,
+   "title": "PART 7 Disorders of the Respiratory System",
+   "pdf_page": 2242
+  },
+  {
+   "level": 2,
+   "title": "SECTION 1 Diagnosis of Respiratory Disorders",
+   "pdf_page": 2242
+  },
+  {
+   "level": 3,
+   "title": "295 Approach to the Patient with Disease of the Respiratory System",
+   "pdf_page": 2242
+  },
+  {
+   "level": 3,
+   "title": "296 Disturbances of Respiratory Function",
+   "pdf_page": 2244
+  },
+  {
+   "level": 3,
+   "title": "297 Diagnostic Procedures in Respiratory Disease",
+   "pdf_page": 2250
+  },
+  {
+   "level": 2,
+   "title": "SECTION 2 Diseases of the Respiratory System",
+   "pdf_page": 2258
+  },
+  {
+   "level": 3,
+   "title": "298 Asthma",
+   "pdf_page": 2258
+  },
+  {
+   "level": 3,
+   "title": "299 Hypersensitivity Pneumonitis and Pulmonary Infiltrates with Eosinophilia",
+   "pdf_page": 2271
+  },
+  {
+   "level": 3,
+   "title": "300 Occupational and Environmental Lung Disease",
+   "pdf_page": 2277
+  },
+  {
+   "level": 3,
+   "title": "301 Bronchiectasis",
+   "pdf_page": 2285
+  },
+  {
+   "level": 3,
+   "title": "302 Cystic Fibrosis",
+   "pdf_page": 2288
+  },
+  {
+   "level": 3,
+   "title": "303 Chronic Obstructive Pulmonary Disease",
+   "pdf_page": 2292
+  },
+  {
+   "level": 3,
+   "title": "304 Interstitial Lung Disease",
+   "pdf_page": 2302
+  },
+  {
+   "level": 3,
+   "title": "305 Disorders of the Pleura",
+   "pdf_page": 2310
+  },
+  {
+   "level": 3,
+   "title": "306 Disorders of the Mediastinum",
+   "pdf_page": 2314
+  },
+  {
+   "level": 3,
+   "title": "307 Disorders of Ventilation",
+   "pdf_page": 2316
+  },
+  {
+   "level": 3,
+   "title": "308 Sleep Apnea",
+   "pdf_page": 2320
+  },
+  {
+   "level": 3,
+   "title": "309 Lung Transplantation",
+   "pdf_page": 2326
+  },
+  {
+   "level": 3,
+   "title": "310 Interventional Pulmonary Medicine",
+   "pdf_page": 2330
+  },
+  {
+   "level": 1,
+   "title": "PART 8 Critical Care Medicine",
+   "pdf_page": 2334
+  },
+  {
+   "level": 2,
+   "title": "SECTION 1 Respiratory Critical Care",
+   "pdf_page": 2334
+  },
+  {
+   "level": 3,
+   "title": "311 Approach to the Patient with Critical Illness",
+   "pdf_page": 2334
+  },
+  {
+   "level": 3,
+   "title": "312 Acute Respiratory Distress Syndrome",
+   "pdf_page": 2342
+  },
+  {
+   "level": 3,
+   "title": "313 Mechanical Ventilatory Support",
+   "pdf_page": 2347
+  },
+  {
+   "level": 2,
+   "title": "SECTION 2 Shock and Cardiac Arrest",
+   "pdf_page": 2352
+  },
+  {
+   "level": 3,
+   "title": "314 Approach to the Patient with Shock",
+   "pdf_page": 2352
+  },
+  {
+   "level": 3,
+   "title": "315 Sepsis and Septic Shock",
+   "pdf_page": 2359
+  },
+  {
+   "level": 3,
+   "title": "316 Cardiogenic Shock and Pulmonary Edema",
+   "pdf_page": 2367
+  },
+  {
+   "level": 3,
+   "title": "317 Cardiovascular Collapse, Cardiac Arrest, and Sudden Cardiac Death",
+   "pdf_page": 2375
+  },
+  {
+   "level": 2,
+   "title": "SECTION 3 Neurologic Critical Care",
+   "pdf_page": 2385
+  },
+  {
+   "level": 3,
+   "title": "318 Nervous System Disorders in Critical Care",
+   "pdf_page": 2385
+  },
+  {
+   "level": 1,
+   "title": "PART 9 Disorders of the Kidney and Urinary Tract",
+   "pdf_page": 2396
+  },
+  {
+   "level": 2,
+   "title": "319 Approach to the Patient with Renal Disease or Urinary Tract Disease",
+   "pdf_page": 2396
+  },
+  {
+   "level": 2,
+   "title": "320 Cell Biology and Physiology of the Kidney",
+   "pdf_page": 2406
+  },
+  {
+   "level": 2,
+   "title": "321 Acute Kidney Injury",
+   "pdf_page": 2415
+  },
+  {
+   "level": 2,
+   "title": "322 Chronic Kidney Disease",
+   "pdf_page": 2428
+  },
+  {
+   "level": 2,
+   "title": "323 Dialysis in the Treatment of Kidney Failure",
+   "pdf_page": 2441
+  },
+  {
+   "level": 2,
+   "title": "324 Interventional Nephrology",
+   "pdf_page": 2445
+  },
+  {
+   "level": 2,
+   "title": "325 Kidney Transplantation",
+   "pdf_page": 2448
+  },
+  {
+   "level": 2,
+   "title": "326 Glomerular Diseases",
+   "pdf_page": 2454
+  },
+  {
+   "level": 2,
+   "title": "327 Polycystic Kidney Disease and Other Inherited Disorders of Tubule Growth and Development",
+   "pdf_page": 2473
+  },
+  {
+   "level": 2,
+   "title": "328 Tubulointerstitial Diseases of the Kidney",
+   "pdf_page": 2480
+  },
+  {
+   "level": 2,
+   "title": "329 Thrombotic Renovascular Disorders",
+   "pdf_page": 2487
+  },
+  {
+   "level": 2,
+   "title": "330 Nephrolithiasis",
+   "pdf_page": 2491
+  },
+  {
+   "level": 2,
+   "title": "331 Urinary Tract Obstruction",
+   "pdf_page": 2496
+  },
+  {
+   "level": 1,
+   "title": "PART 10 Disorders of the Gastrointestinal System",
+   "pdf_page": 2502
+  },
+  {
+   "level": 2,
+   "title": "SECTION 1 Disorders of the Alimentary Tract",
+   "pdf_page": 2502
+  },
+  {
+   "level": 3,
+   "title": "332 Approach to the Patient with Gastrointestinal Disease",
+   "pdf_page": 2502
+  },
+  {
+   "level": 3,
+   "title": "333 Gastrointestinal Endoscopy",
+   "pdf_page": 2507
+  },
+  {
+   "level": 3,
+   "title": "334 Diseases of the Esophagus",
+   "pdf_page": 2546
+  },
+  {
+   "level": 3,
+   "title": "335 Peptic Ulcer Disease and Related Disorders",
+   "pdf_page": 2557
+  },
+  {
+   "level": 3,
+   "title": "336 Disorders of Absorption",
+   "pdf_page": 2583
+  },
+  {
+   "level": 3,
+   "title": "337 Inflammatory Bowel Disease",
+   "pdf_page": 2594
+  },
+  {
+   "level": 3,
+   "title": "338 Irritable Bowel Syndrome",
+   "pdf_page": 2614
+  },
+  {
+   "level": 3,
+   "title": "339 Diverticular Disease and Common Anorectal Disorders",
+   "pdf_page": 2621
+  },
+  {
+   "level": 3,
+   "title": "340 Mesenteric Vascular Insufficiency",
+   "pdf_page": 2629
+  },
+  {
+   "level": 3,
+   "title": "341 Acute Intestinal Obstruction",
+   "pdf_page": 2632
+  },
+  {
+   "level": 3,
+   "title": "342 Acute Appendicitis and Peritonitis",
+   "pdf_page": 2637
+  },
+  {
+   "level": 2,
+   "title": "SECTION 2 Nutrition",
+   "pdf_page": 2641
+  },
+  {
+   "level": 3,
+   "title": "343 Nutrient Requirements and Dietary Assessment",
+   "pdf_page": 2641
+  },
+  {
+   "level": 3,
+   "title": "344 Vitamin and Trace Mineral Deficiency and Excess",
+   "pdf_page": 2648
+  },
+  {
+   "level": 3,
+   "title": "345 Malnutrition and Nutritional Assessment",
+   "pdf_page": 2658
+  },
+  {
+   "level": 3,
+   "title": "346 Enteral and Parenteral Nutrition",
+   "pdf_page": 2662
+  },
+  {
+   "level": 2,
+   "title": "SECTION 3 Liver and Biliary Tract Disease",
+   "pdf_page": 2670
+  },
+  {
+   "level": 3,
+   "title": "347 Approach to the Patient with Liver Disease",
+   "pdf_page": 2670
+  },
+  {
+   "level": 3,
+   "title": "348 Evaluation of Liver Function",
+   "pdf_page": 2676
+  },
+  {
+   "level": 3,
+   "title": "349 The Hyperbilirubinemias",
+   "pdf_page": 2680
+  },
+  {
+   "level": 3,
+   "title": "350 Acute Viral Hepatitis",
+   "pdf_page": 2686
+  },
+  {
+   "level": 3,
+   "title": "351 Toxic and Drug-Induced Hepatitis",
+   "pdf_page": 2708
+  },
+  {
+   "level": 3,
+   "title": "352 Chronic Hepatitis",
+   "pdf_page": 2716
+  },
+  {
+   "level": 3,
+   "title": "353 Alcohol-Associated Liver Disease",
+   "pdf_page": 2740
+  },
+  {
+   "level": 3,
+   "title": "354 Metabolic Dysfunction–Associated Steatotic Liver Disease and Steatohepatitis",
+   "pdf_page": 2743
+  },
+  {
+   "level": 3,
+   "title": "355 Cirrhosis and Its Complications",
+   "pdf_page": 2751
+  },
+  {
+   "level": 3,
+   "title": "356 Liver Transplantation",
+   "pdf_page": 2761
+  },
+  {
+   "level": 3,
+   "title": "357 Diseases of the Gallbladder and Bile Ducts",
+   "pdf_page": 2770
+  },
+  {
+   "level": 2,
+   "title": "SECTION 4 Disorders of the Pancreas",
+   "pdf_page": 2781
+  },
+  {
+   "level": 3,
+   "title": "358 Approach to the Patient with Pancreatic Disease",
+   "pdf_page": 2781
+  },
+  {
+   "level": 3,
+   "title": "359 Acute and Chronic Pancreatitis",
+   "pdf_page": 2785
+  },
+  {
+   "level": 1,
+   "title": "PART 11 Immune-Mediated, Inflammatory, and Rheumatologic Disorders",
+   "pdf_page": 2798
+  },
+  {
+   "level": 2,
+   "title": "SECTION 1 The Immune System in Health and Disease",
+   "pdf_page": 2798
+  },
+  {
+   "level": 3,
+   "title": "360 Introduction to the Immune System",
+   "pdf_page": 2798
+  },
+  {
+   "level": 3,
+   "title": "361 Mechanisms of Regulation and Dysregulation of the Immune System",
+   "pdf_page": 2827
+  },
+  {
+   "level": 3,
+   "title": "362 Primary Immune Deficiency Diseases",
+   "pdf_page": 2836
+  },
+  {
+   "level": 2,
+   "title": "SECTION 2 Disorders of Immune-Mediated Injury",
+   "pdf_page": 2847
+  },
+  {
+   "level": 3,
+   "title": "363 Urticaria, Angioedema, and Allergic Rhinitis",
+   "pdf_page": 2847
+  },
+  {
+   "level": 3,
+   "title": "364 Anaphylaxis",
+   "pdf_page": 2855
+  },
+  {
+   "level": 3,
+   "title": "365 Desensitization",
+   "pdf_page": 2857
+  },
+  {
+   "level": 3,
+   "title": "366 Mastocytosis",
+   "pdf_page": 2862
+  },
+  {
+   "level": 3,
+   "title": "367 Autoimmunity and Autoimmune Diseases",
+   "pdf_page": 2864
+  },
+  {
+   "level": 3,
+   "title": "368 Systemic Lupus Erythematosus",
+   "pdf_page": 2870
+  },
+  {
+   "level": 3,
+   "title": "369 Antiphospholipid Syndrome",
+   "pdf_page": 2880
+  },
+  {
+   "level": 3,
+   "title": "370 Rheumatoid Arthritis",
+   "pdf_page": 2882
+  },
+  {
+   "level": 3,
+   "title": "371 Acute Rheumatic Fever",
+   "pdf_page": 2897
+  },
+  {
+   "level": 3,
+   "title": "372 Systemic Sclerosis (Scleroderma) and Related Disorders",
+   "pdf_page": 2902
+  },
+  {
+   "level": 3,
+   "title": "373 Sjögren’s Disease",
+   "pdf_page": 2919
+  },
+  {
+   "level": 3,
+   "title": "374 Spondyloarthritis",
+   "pdf_page": 2922
+  },
+  {
+   "level": 3,
+   "title": "375 The Vasculitis Syndromes",
+   "pdf_page": 2936
+  },
+  {
+   "level": 3,
+   "title": "376 Behçet Syndrome",
+   "pdf_page": 2951
+  },
+  {
+   "level": 3,
+   "title": "377 Inflammatory Myopathies",
+   "pdf_page": 2952
+  },
+  {
+   "level": 3,
+   "title": "378 Relapsing Polychondritis",
+   "pdf_page": 2960
+  },
+  {
+   "level": 3,
+   "title": "379 Sarcoidosis",
+   "pdf_page": 2964
+  },
+  {
+   "level": 3,
+   "title": "380 IgG4-Related Disease",
+   "pdf_page": 2973
+  },
+  {
+   "level": 3,
+   "title": "381 Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases",
+   "pdf_page": 2977
+  },
+  {
+   "level": 2,
+   "title": "SECTION 3 Disorders of the Joints and Adjacent Tissues",
+   "pdf_page": 2981
+  },
+  {
+   "level": 3,
+   "title": "382 Approach to Articular and Musculoskeletal Disorders",
+   "pdf_page": 2981
+  },
+  {
+   "level": 3,
+   "title": "383 Osteoarthritis",
+   "pdf_page": 2992
+  },
+  {
+   "level": 3,
+   "title": "384 Gout and Other Crystal-Associated Arthropathies",
+   "pdf_page": 2999
+  },
+  {
+   "level": 3,
+   "title": "385 Fibromyalgia",
+   "pdf_page": 3006
+  },
+  {
+   "level": 3,
+   "title": "386 Arthritis Associated with Systemic Disease, and Other Arthritides",
+   "pdf_page": 3009
+  },
+  {
+   "level": 3,
+   "title": "387 Periarticular Disorders of the Extremities",
+   "pdf_page": 3016
+  },
+  {
+   "level": 1,
+   "title": "PART 12 Endocrinology and Metabolism",
+   "pdf_page": 3020
+  },
+  {
+   "level": 2,
+   "title": "SECTION 1 Endocrinology",
+   "pdf_page": 3020
+  },
+  {
+   "level": 3,
+   "title": "388 Approach to the Patient with Endocrine Disorders",
+   "pdf_page": 3020
+  },
+  {
+   "level": 3,
+   "title": "389 Mechanisms of Hormone Action",
+   "pdf_page": 3023
+  },
+  {
+   "level": 3,
+   "title": "390 Physiology of Anterior Pituitary Hormones",
+   "pdf_page": 3030
+  },
+  {
+   "level": 3,
+   "title": "391 Hypopituitarism",
+   "pdf_page": 3035
+  },
+  {
+   "level": 3,
+   "title": "392 Pituitary Tumor Syndromes",
+   "pdf_page": 3041
+  },
+  {
+   "level": 3,
+   "title": "393 Disorders of the Neurohypophysis",
+   "pdf_page": 3057
+  },
+  {
+   "level": 3,
+   "title": "394 Thyroid Gland Physiology and Testing",
+   "pdf_page": 3063
+  },
+  {
+   "level": 3,
+   "title": "395 Hypothyroidism",
+   "pdf_page": 3070
+  },
+  {
+   "level": 3,
+   "title": "396 Hyperthyroidism and Other Causes of Thyrotoxicosis",
+   "pdf_page": 3075
+  },
+  {
+   "level": 3,
+   "title": "397 Thyroid Nodular Disease and Thyroid Cancer",
+   "pdf_page": 3083
+  },
+  {
+   "level": 3,
+   "title": "398 Disorders of the Adrenal Cortex",
+   "pdf_page": 3093
+  },
+  {
+   "level": 3,
+   "title": "399 Pheochromocytoma",
+   "pdf_page": 3116
+  },
+  {
+   "level": 3,
+   "title": "400 Multiple Endocrine Neoplasia Syndromes",
+   "pdf_page": 3122
+  },
+  {
+   "level": 3,
+   "title": "401 Autoimmune Polyendocrine Syndromes",
+   "pdf_page": 3132
+  },
+  {
+   "level": 2,
+   "title": "SECTION 2 Sex- and Gender-Based Medicine",
+   "pdf_page": 3137
+  },
+  {
+   "level": 3,
+   "title": "402 Sex Development",
+   "pdf_page": 3137
+  },
+  {
+   "level": 3,
+   "title": "403 Disorders of the Testes and Male Reproductive System",
+   "pdf_page": 3145
+  },
+  {
+   "level": 3,
+   "title": "404 Disorders of the Female Reproductive System",
+   "pdf_page": 3167
+  },
+  {
+   "level": 3,
+   "title": "405 Menstrual Disorders and Pelvic Pain",
+   "pdf_page": 3175
+  },
+  {
+   "level": 3,
+   "title": "406 Hirsutism",
+   "pdf_page": 3180
+  },
+  {
+   "level": 3,
+   "title": "407 Menopause and Postmenopausal Hormone Therapy",
+   "pdf_page": 3185
+  },
+  {
+   "level": 3,
+   "title": "408 Infertility and Contraception",
+   "pdf_page": 3192
+  },
+  {
+   "level": 3,
+   "title": "409 Sexual Dysfunction",
+   "pdf_page": 3198
+  },
+  {
+   "level": 3,
+   "title": "410 Women’s Health",
+   "pdf_page": 3205
+  },
+  {
+   "level": 3,
+   "title": "411 Men’s Health",
+   "pdf_page": 3211
+  },
+  {
+   "level": 3,
+   "title": "412 Lesbian, Gay, Bisexual, Transgender, Queer or Questioning, Intersex, Asexual, and More (LGBTQIA+) Health",
+   "pdf_page": 3221
+  },
+  {
+   "level": 2,
+   "title": "SECTION 3 Obesity, Diabetes Mellitus, and Metabolic Syndrome",
+   "pdf_page": 3224
+  },
+  {
+   "level": 3,
+   "title": "413 Pathobiology of Obesity",
+   "pdf_page": 3224
+  },
+  {
+   "level": 3,
+   "title": "414 Evaluation and Management of Obesity",
+   "pdf_page": 3230
+  },
+  {
+   "level": 3,
+   "title": "415 Diabetes Mellitus: Diagnosis, Classification, and Pathophysiology",
+   "pdf_page": 3238
+  },
+  {
+   "level": 3,
+   "title": "416 Diabetes Mellitus: Management and Therapies",
+   "pdf_page": 3248
+  },
+  {
+   "level": 3,
+   "title": "417 Diabetes Mellitus: Complications",
+   "pdf_page": 3264
+  },
+  {
+   "level": 3,
+   "title": "418 Hypoglycemia",
+   "pdf_page": 3273
+  },
+  {
+   "level": 3,
+   "title": "419 Disorders of Lipoprotein Metabolism",
+   "pdf_page": 3280
+  },
+  {
+   "level": 3,
+   "title": "420 The Metabolic Syndrome",
+   "pdf_page": 3295
+  },
+  {
+   "level": 2,
+   "title": "SECTION 4 Disorders of Bone and Mineral Metabolism",
+   "pdf_page": 3302
+  },
+  {
+   "level": 3,
+   "title": "421 Bone and Mineral Metabolism in Health and Disease",
+   "pdf_page": 3302
+  },
+  {
+   "level": 3,
+   "title": "422 Disorders of the Parathyroid Gland and Calcium Homeostasis",
+   "pdf_page": 3314
+  },
+  {
+   "level": 3,
+   "title": "423 Osteoporosis",
+   "pdf_page": 3334
+  },
+  {
+   "level": 3,
+   "title": "424 Paget’s Disease and Other Dysplasias of Bone",
+   "pdf_page": 3354
+  },
+  {
+   "level": 2,
+   "title": "SECTION 5 Disorders of Intermediary Metabolism",
+   "pdf_page": 3362
+  },
+  {
+   "level": 3,
+   "title": "425 Heritable Disorders of Connective Tissue",
+   "pdf_page": 3362
+  },
+  {
+   "level": 3,
+   "title": "426 Hemochromatosis",
+   "pdf_page": 3376
+  },
+  {
+   "level": 3,
+   "title": "427 Wilson’s Disease",
+   "pdf_page": 3381
+  },
+  {
+   "level": 3,
+   "title": "428 The Porphyrias",
+   "pdf_page": 3383
+  },
+  {
+   "level": 3,
+   "title": "429 Lysosomal Storage Diseases",
+   "pdf_page": 3394
+  },
+  {
+   "level": 3,
+   "title": "430 Glycogen Storage Diseases and Other Inherited Disorders of Carbohydrate Metabolism",
+   "pdf_page": 3401
+  },
+  {
+   "level": 3,
+   "title": "431 Inherited Disorders of Amino Acid Metabolism in Adults",
+   "pdf_page": 3410
+  },
+  {
+   "level": 3,
+   "title": "432 Inherited Defects of Membrane Transport",
+   "pdf_page": 3416
+  },
+  {
+   "level": 1,
+   "title": "PART 13 Neurologic Disorders",
+   "pdf_page": 3420
+  },
+  {
+   "level": 2,
+   "title": "SECTION 1 Diagnosis of Neurologic Disorders",
+   "pdf_page": 3420
+  },
+  {
+   "level": 3,
+   "title": "433 Approach to the Patient with Neurologic Disease",
+   "pdf_page": 3420
+  },
+  {
+   "level": 3,
+   "title": "434 Neuroimaging in Neurologic Disorders",
+   "pdf_page": 3426
+  },
+  {
+   "level": 3,
+   "title": "435 Pathobiology of Neurologic Diseases",
+   "pdf_page": 3437
+  },
+  {
+   "level": 2,
+   "title": "SECTION 2 Diseases of the Central Nervous System",
+   "pdf_page": 3451
+  },
+  {
+   "level": 3,
+   "title": "436 Seizures and Epilepsy",
+   "pdf_page": 3451
+  },
+  {
+   "level": 3,
+   "title": "437 Introduction to Cerebrovascular Diseases",
+   "pdf_page": 3471
+  },
+  {
+   "level": 3,
+   "title": "438 Ischemic Stroke",
+   "pdf_page": 3482
+  },
+  {
+   "level": 3,
+   "title": "439 Intracerebral Hemorrhage",
+   "pdf_page": 3495
+  },
+  {
+   "level": 3,
+   "title": "440 Subarachnoid Hemorrhage",
+   "pdf_page": 3500
+  },
+  {
+   "level": 3,
+   "title": "441 Migraine and Other Primary Headache Disorders",
+   "pdf_page": 3505
+  },
+  {
+   "level": 3,
+   "title": "442 Alzheimer’s Disease",
+   "pdf_page": 3518
+  },
+  {
+   "level": 3,
+   "title": "443 Frontotemporal Dementia",
+   "pdf_page": 3528
+  },
+  {
+   "level": 3,
+   "title": "444 Vascular Dementia",
+   "pdf_page": 3532
+  },
+  {
+   "level": 3,
+   "title": "445 Dementia with Lewy Bodies",
+   "pdf_page": 3534
+  },
+  {
+   "level": 3,
+   "title": "446 Parkinson’s Disease",
+   "pdf_page": 3536
+  },
+  {
+   "level": 3,
+   "title": "447 Tremor, Chorea, and Other Movement Disorders",
+   "pdf_page": 3551
+  },
+  {
+   "level": 3,
+   "title": "448 Amyotrophic Lateral Sclerosis and Other Motor Neuron Diseases",
+   "pdf_page": 3562
+  },
+  {
+   "level": 3,
+   "title": "449 Prion Diseases",
+   "pdf_page": 3568
+  },
+  {
+   "level": 3,
+   "title": "450 Ataxic Disorders",
+   "pdf_page": 3576
+  },
+  {
+   "level": 3,
+   "title": "451 Disorders of the Autonomic Nervous System",
+   "pdf_page": 3581
+  },
+  {
+   "level": 3,
+   "title": "452 Trigeminal Neuralgia, Bell’s Palsy, and Other Cranial Nerve Disorders",
+   "pdf_page": 3594
+  },
+  {
+   "level": 3,
+   "title": "453 Diseases of the Spinal Cord",
+   "pdf_page": 3602
+  },
+  {
+   "level": 3,
+   "title": "454 Concussion and Other Traumatic Brain Injuries",
+   "pdf_page": 3613
+  },
+  {
+   "level": 3,
+   "title": "455 Multiple Sclerosis",
+   "pdf_page": 3620
+  },
+  {
+   "level": 3,
+   "title": "456 Neuromyelitis Optica",
+   "pdf_page": 3633
+  },
+  {
+   "level": 2,
+   "title": "SECTION 3 Nerve and Muscle Disorders",
+   "pdf_page": 3637
+  },
+  {
+   "level": 3,
+   "title": "457 Peripheral Neuropathy",
+   "pdf_page": 3637
+  },
+  {
+   "level": 3,
+   "title": "458 Guillain-Barré Syndrome and Other Immune-Mediated Neuropathies",
+   "pdf_page": 3660
+  },
+  {
+   "level": 3,
+   "title": "459 Myasthenia Gravis and Other Diseases of the Neuromuscular Junction",
+   "pdf_page": 3667
+  },
+  {
+   "level": 3,
+   "title": "460 Muscular Dystrophies and Other Muscle Diseases",
+   "pdf_page": 3677
+  },
+  {
+   "level": 2,
+   "title": "SECTION 4 Syndromes Associated with Chronic Fatigue",
+   "pdf_page": 3692
+  },
+  {
+   "level": 3,
+   "title": "461 Myalgic Encephalomyelitis/ Chronic Fatigue Syndrome",
+   "pdf_page": 3692
+  },
+  {
+   "level": 2,
+   "title": "SECTION 5 Psychiatric and Addiction Disorders",
+   "pdf_page": 3694
+  },
+  {
+   "level": 3,
+   "title": "462 Biology of Psychiatric Disorders",
+   "pdf_page": 3694
+  },
+  {
+   "level": 3,
+   "title": "463 Psychiatric Disorders",
+   "pdf_page": 3700
+  },
+  {
+   "level": 3,
+   "title": "464 Alcohol and Alcohol Use Disorders",
+   "pdf_page": 3718
+  },
+  {
+   "level": 3,
+   "title": "465 Nicotine Addiction",
+   "pdf_page": 3724
+  },
+  {
+   "level": 3,
+   "title": "466 Cannabis and Cannabis Use Disorder",
+   "pdf_page": 3729
+  },
+  {
+   "level": 3,
+   "title": "467 Opioid-Related Disorders",
+   "pdf_page": 3731
+  },
+  {
+   "level": 3,
+   "title": "468 Cocaine, Other Psychostimulants, and Hallucinogens",
+   "pdf_page": 3735
+  },
+  {
+   "level": 1,
+   "title": "PART 14 Poisoning, Drug Overdose, and Envenomation",
+   "pdf_page": 3742
+  },
+  {
+   "level": 2,
+   "title": "469 Heavy Metal Poisoning",
+   "pdf_page": 3742
+  },
+  {
+   "level": 2,
+   "title": "470 Poisoning and Drug Overdose",
+   "pdf_page": 3746
+  },
+  {
+   "level": 2,
+   "title": "471 Disorders Caused by Venomous Snakebites and Marine Animal Exposures",
+   "pdf_page": 3759
+  },
+  {
+   "level": 2,
+   "title": "472 Ectoparasite Infestations and Arthropod Injuries",
+   "pdf_page": 3771
+  },
+  {
+   "level": 1,
+   "title": "PART 15 Disorders Associated with Environmental Exposures",
+   "pdf_page": 3782
+  },
+  {
+   "level": 2,
+   "title": "473 Health Effects of Climate Change",
+   "pdf_page": 3782
+  },
+  {
+   "level": 2,
+   "title": "474 Climate Change and Infectious Disease",
+   "pdf_page": 3787
+  },
+  {
+   "level": 2,
+   "title": "475 Altitude Illness",
+   "pdf_page": 3797
+  },
+  {
+   "level": 2,
+   "title": "476 Hyperbaric and Diving Medicine",
+   "pdf_page": 3803
+  },
+  {
+   "level": 2,
+   "title": "477 Hypothermia and Peripheral Cold Injuries",
+   "pdf_page": 3811
+  },
+  {
+   "level": 2,
+   "title": "478 Heat-Related Illnesses",
+   "pdf_page": 3815
+  },
+  {
+   "level": 1,
+   "title": "PART 16 Genes, the Environment, and Disease",
+   "pdf_page": 3820
+  },
+  {
+   "level": 2,
+   "title": "479 Principles of Human Genetics",
+   "pdf_page": 3820
+  },
+  {
+   "level": 2,
+   "title": "480 The Integration of Inherited Genetics into Clinical Practice",
+   "pdf_page": 3842
+  },
+  {
+   "level": 2,
+   "title": "481 Mitochondrial DNA and Heritable Traits and Diseases",
+   "pdf_page": 3848
+  },
+  {
+   "level": 2,
+   "title": "482 Telomere Disease",
+   "pdf_page": 3861
+  },
+  {
+   "level": 2,
+   "title": "483 Gene and Cell-Based Therapy in Clinical Medicine",
+   "pdf_page": 3865
+  },
+  {
+   "level": 2,
+   "title": "484 The Human Microbiome in Health and Disease",
+   "pdf_page": 3873
+  },
+  {
+   "level": 1,
+   "title": "PART 17 Global Medicine",
+   "pdf_page": 3886
+  },
+  {
+   "level": 2,
+   "title": "485 Global Issues in Medicine",
+   "pdf_page": 3886
+  },
+  {
+   "level": 2,
+   "title": "486 Emerging and Re-Emerging Infectious Diseases",
+   "pdf_page": 3896
+  },
+  {
+   "level": 2,
+   "title": "487 Primary Care and Global Health",
+   "pdf_page": 3902
+  },
+  {
+   "level": 1,
+   "title": "PART 18 Aging",
+   "pdf_page": 3912
+  },
+  {
+   "level": 2,
+   "title": "488 Biology of Aging",
+   "pdf_page": 3912
+  },
+  {
+   "level": 2,
+   "title": "489 Caring for the Geriatric Patient",
+   "pdf_page": 3919
+  },
+  {
+   "level": 1,
+   "title": "PART 19 Consultative Medicine",
+   "pdf_page": 3940
+  },
+  {
+   "level": 2,
+   "title": "490 Approach to Medical Consultation",
+   "pdf_page": 3940
+  },
+  {
+   "level": 2,
+   "title": "491 Medical Disorders During Pregnancy",
+   "pdf_page": 3941
+  },
+  {
+   "level": 2,
+   "title": "492 Medical Evaluation of the Patient Undergoing Noncardiac Surgery",
+   "pdf_page": 3948
+  },
+  {
+   "level": 1,
+   "title": "PART 20 Emerging Topics in Clinical Medicine",
+   "pdf_page": 3954
+  },
+  {
+   "level": 2,
+   "title": "493 Point-of-Care Ultrasound",
+   "pdf_page": 3954
+  },
+  {
+   "level": 2,
+   "title": "494 Improving Health and Health Care Using Behavioral Economics",
+   "pdf_page": 3958
+  },
+  {
+   "level": 2,
+   "title": "495 Complementary and Integrative Therapies and Practices",
+   "pdf_page": 3967
+  },
+  {
+   "level": 2,
+   "title": "496 Placebo and Nocebo Effects",
+   "pdf_page": 3973
+  },
+  {
+   "level": 2,
+   "title": "497 The Role of Epigenetics in Disease and Treatment",
+   "pdf_page": 3978
+  },
+  {
+   "level": 2,
+   "title": "498 The Role of Circadian Biology in Health and Disease",
+   "pdf_page": 3986
+  },
+  {
+   "level": 2,
+   "title": "499 Network Medicine and Multiomic Approaches to Health and Disease",
+   "pdf_page": 3998
+  },
+  {
+   "level": 2,
+   "title": "500 Emerging Neurotherapeutic Technologies",
+   "pdf_page": 4006
+  },
+  {
+   "level": 2,
+   "title": "501 Machine Learning and Augmented Intelligence in Clinical Medicine",
+   "pdf_page": 4013
+  },
+  {
+   "level": 2,
+   "title": "502 Metabolomics",
+   "pdf_page": 4017
+  },
+  {
+   "level": 2,
+   "title": "503 Circulating Nucleic Acids as Liquid Biopsies and Noninvasive Disease Biomarkers",
+   "pdf_page": 4023
+  },
+  {
+   "level": 2,
+   "title": "504 Protein Folding Disorders",
+   "pdf_page": 4033
+  },
+  {
+   "level": 2,
+   "title": "505 Novel Approaches to Diseases of Unknown Etiology",
+   "pdf_page": 4038
+  },
+  {
+   "level": 1,
+   "title": "Index",
+   "pdf_page": 4044
+  }
+ ]
+}

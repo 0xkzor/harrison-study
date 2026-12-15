@@ -1,0 +1,88 @@
+{
+ "chapter": "24",
+ "title": "Dizziness and Vertigo",
+ "pdf_pages": [
+  205,
+  208
+ ],
+ "printed_pages": [
+  "162",
+  "165"
+ ],
+ "files": [
+  "ch24_01_approach-to-the-patient.md"
+ ],
+ "words_pdf": 3595,
+ "words_book": 3596,
+ "words_only_in_pdf": {
+  "Daroff*": 1
+ },
+ "words_only_in_book": {
+  "Daroff": 1,
+  "*": 1
+ },
+ "running_text_order_diffs": [
+  [
+   "replace",
+   [
+    "Daroff*"
+   ],
+   [
+    "Daroff",
+    "*"
+   ]
+  ]
+ ],
+ "n_order_diffs": 1,
+ "tables": [
+  {
+   "label": "24-1",
+   "pdf_page": 206,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 13,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch24_table24-1.md",
+   "image": "images/ch24_p0206_table24-1.png",
+   "verified": false
+  },
+  {
+   "label": "24-2",
+   "pdf_page": 208,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 6,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch24_table24-2.md",
+   "image": "images/ch24_p0208_table24-2.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 162: text outside the normal layout kept as its own paragraph: 'HISTORY When a patient presents with dizziness, the first st'",
+  "p. 162: text outside the normal layout kept as its own paragraph: 'Timing   Dizziness can be divided into episodes that last fo'",
+  "p. 162: text outside the normal layout kept as its own paragraph: 'Associated Symptoms   Symptoms that accompany vertigo may be'",
+  "p. 162: text outside the normal layout kept as its own paragraph: 'EXAMINATION Because dizziness and imbalance can be a manifes'",
+  "p. 162: text outside the normal layout kept as its own paragraph: 'Ocular Motility   The range of eye movements and whether the'",
+  "TABLE 24-1 (p. 163) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 163: text outside the normal layout kept as its own paragraph: 'Head Impulse Test   The most useful bedside test of peripher'",
+  "p. 163: text outside the normal layout kept as its own paragraph: 'Positioning Maneuvers   All patients with episodic dizziness'",
+  "p. 163: text outside the normal layout kept as its own paragraph: 'Dynamic Visual Acuity   This is a functional test that can b'",
+  "p. 163: text outside the normal layout kept as its own paragraph: 'ANCILLARY TESTING The choice of ancillary tests should be gu'"
+ ],
+ "joins": 57,
+ "pages_with_little_text": [],
+ "text_check": "FAIL",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": false
+}

@@ -1,0 +1,14 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 84: Breast Cancer. Part 3 of 6. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch084_02_prevention.md -->
+
+## SCREENING
+
+[p. 634]
+
+Breast cancer screening has been an area of active investigation and controversy for decades. Issues include lack of consensus around the goal of screening, the target population (e.g., age, risk), and the type and frequency of screening. Multiple guidelines exist and continue to evolve. Initial trials focused on three modalities: breast self-exam, clinical breast exam (CBE), and mammography. Though widely promoted in the past, emphasis on breast self-exam has waned, in part because of two randomized clinical trials in China and Russia that showed no benefit. In contrast, a randomized trial in India of CBE every 2 years in women aged 35–64 years with no history of breast cancer indicated that CBE led to a significant reduction in the proportion of women diagnosed with stage III or IV disease and a nonsignificant 15% reduction in breast cancer mortality, largely in women ≥50 years.
+
+Nine randomized trials have studied screening mammography. In aggregate, they demonstrated that screening mammography reduced breast cancer mortality by about 20–25% in women ≥50 years without an impact on overall mortality. The UK Age trial suggested a similar benefit for women who began screening at 40 years. Screening frequency has varied from 1–2 years across trials. Mammography techniques have evolved over the years, and a current U.S. trial is evaluating the role of tomosynthesis as a means of improving benefit from mammography. Multiple guidelines exist and continue to evolve. Most recommend that women aged 50–70 years have mammography every 1–3 years, and many recommend screening for women aged 40–50 years as well. When to stop is not known, but it is generally accepted that benefits are limited to women with a predicted life expectancy of at least 10 years.
+
+The role of magnetic resonance imaging (MRI) as a screening modality is less well studied. MRI is more sensitive, less specific, and more complex to perform. Some guidelines suggest that it be used for women who have a lifetime predicted risk of ≥20%, which includes those with germline pathogenic mutations in the BRCA genes. Its use has also been suggested for those with very dense breasts on mammography, but clear evidence of benefit is lacking. Screening ultrasound has also been studied, but evidence supporting its routine use is lacking.
+
+There is considerable interest in the use of multicancer early detection (MCED) tests using circulating DNA as a screening test for diseases like breast cancer. Initial studies have not shown that these tests can substitute for or augment conventional mammographic screening, and women who do have MCED assays performed should still undergo mammographic screening, even if the MCED test is negative.

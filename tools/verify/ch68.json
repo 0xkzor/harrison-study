@@ -1,0 +1,57 @@
+{
+ "chapter": "68",
+ "title": "Primary and Secondary Hemophagocytic Lymphohistiocytosis",
+ "pdf_pages": [
+  507,
+  512
+ ],
+ "printed_pages": [
+  "464",
+  "469"
+ ],
+ "files": [
+  "ch68_01_primary-hemophagocytic-lymphohistiocytosis.md",
+  "ch68_02_approach-to-the-patient.md",
+  "ch68_03_secondary-hemophagocytic-lymphohistiocytosis.md",
+  "ch68_04_conclusion.md"
+ ],
+ "words_pdf": 5202,
+ "words_book": 5202,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "68-1",
+   "pdf_page": 507,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 30,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch68_table68-1.md",
+   "image": "images/ch68_p0507_table68-1.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "TABLE 68-1 (p. 464) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 465: display-type text kept as its own paragraph: 'Possible Primary Hemophagocytic'",
+  "p. 465: display-type text kept as its own paragraph: 'Lymphohistiocytosis'",
+  "p. 465: text outside the normal layout kept as its own paragraph: 'CLINICAL DIAGNOSTIC CRITERIA The diagnosis of FHL can be mad'",
+  "p. 465: text outside the normal layout kept as its own paragraph: 'GENETIC AND CELLULAR DIAGNOSTIC ASSAYS Confirmation of patho'",
+  "p. 465: text outside the normal layout kept as its own paragraph: 'TREATMENT At diagnosis, the patients are often critically il'",
+  "p. 466: text outside the normal layout kept as its own paragraph: 'Pretransplant Therapy  The most established treatments are t'",
+  "p. 466: text outside the normal layout kept as its own paragraph: 'Hematopoietic Stem Cell Transplantation  Allogeneic HSCT is '"
+ ],
+ "joins": 92,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

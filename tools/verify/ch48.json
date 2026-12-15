@@ -1,0 +1,106 @@
+{
+ "chapter": "48",
+ "title": "Nausea, Vomiting, and Indigestion",
+ "pdf_pages": [
+  339,
+  345
+ ],
+ "printed_pages": [
+  "296",
+  "302"
+ ],
+ "files": [
+  "ch48_01_nausea-and-vomiting.md",
+  "ch48_02_approach-to-the-patient.md",
+  "ch48_03_treatment.md",
+  "ch48_04_indigestion.md",
+  "ch48_05_approach-to-the-patient.md",
+  "ch48_06_treatment.md"
+ ],
+ "words_pdf": 5450,
+ "words_book": 5449,
+ "words_only_in_pdf": {
+  "restless": 1,
+  "disease/": 1
+ },
+ "words_only_in_book": {
+  "disease/restless": 1
+ },
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "48-1",
+   "pdf_page": 340,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 2,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch48_table48-1.md",
+   "image": "images/ch48_p0340_table48-1.png",
+   "verified": true
+  },
+  {
+   "label": "48-2",
+   "pdf_page": 342,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 22,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch48_table48-2.md",
+   "image": "images/ch48_p0342_table48-2.png",
+   "verified": true
+  },
+  {
+   "label": "48-3",
+   "pdf_page": 344,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 8,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch48_table48-3.md",
+   "image": "images/ch48_p0344_table48-3.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "p. 298: display-type text kept as its own paragraph: 'Nausea and Vomiting'",
+  "p. 298: text outside the normal layout kept as its own paragraph: 'HISTORY AND PHYSICAL EXAMINATION The history helps define th'",
+  "p. 298: text outside the normal layout kept as its own paragraph: 'DIAGNOSTIC TESTING For intractable symptoms or an elusive di'",
+  "p. 298: display-type text kept as its own paragraph: 'Nausea and Vomiting'",
+  "p. 298: text outside the normal layout kept as its own paragraph: 'GENERAL PRINCIPLES Therapy of vomiting is tailored to correc'",
+  "p. 298: text outside the normal layout kept as its own paragraph: 'ANTIEMETIC MEDICATIONS Most antiemetic agents act on CNS sit'",
+  "p. 299: text outside the normal layout kept as its own paragraph: 'Tricyclic antidepressants can reduce symptoms in CVS and fun'",
+  "p. 299: text outside the normal layout kept as its own paragraph: 'SAFETY CONSIDERATIONS Safety concerns have been raised about'",
+  "p. 299: text outside the normal layout kept as its own paragraph: 'OTHER CLINICAL SETTINGS Combining a 5-HT<sub>3</sub> antagon'",
+  "p. 301: display-type text kept as its own paragraph: 'Indigestion'",
+  "p. 301: text outside the normal layout kept as its own paragraph: 'HISTORY AND PHYSICAL EXAMINATION Managing indigestion requir'",
+  "p. 301: text outside the normal layout kept as its own paragraph: 'DIAGNOSTIC TESTING Because indigestion is prevalent and most'",
+  "TABLE 48-3 (p. 301) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 301: display-type text kept as its own paragraph: 'Indigestion'",
+  "p. 301: text outside the normal layout kept as its own paragraph: 'LIFESTYLE, DIET, AND NONMEDICATION RECOMMENDATIONS Patients '",
+  "p. 302: text outside the normal layout kept as its own paragraph: 'Antacids are useful for short-term control of mild GERD but '",
+  "p. 302: text outside the normal layout kept as its own paragraph: 'AGENTS THAT MODIFY GASTROINTESTINAL MOTOR ACTIVITY The γ-ami'",
+  "p. 302: text outside the normal layout kept as its own paragraph: 'CENTRALLY ACTING NEUROMODULATORS Some patients with refracto'"
+ ],
+ "joins": 108,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": false
+}

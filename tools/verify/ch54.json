@@ -1,0 +1,101 @@
+{
+ "chapter": "54",
+ "title": "Interstitial Cystitis/Bladder Pain Syndrome",
+ "pdf_pages": [
+  373,
+  380
+ ],
+ "printed_pages": [
+  "330",
+  "337"
+ ],
+ "files": [
+  "ch54_01_definition.md",
+  "ch54_02_etiology-and-pathogenesis.md",
+  "ch54_03_epidemiology.md",
+  "ch54_04_clinical-manifestations.md",
+  "ch54_05_approach-to-the-patient.md",
+  "ch54_06_diagnosis.md",
+  "ch54_07_treatment.md",
+  "ch54_08_complications-and-prognosis.md",
+  "ch54_09_global-considerations.md"
+ ],
+ "words_pdf": 7188,
+ "words_book": 7189,
+ "words_only_in_pdf": {
+  "Cystitis/Bladder": 1
+ },
+ "words_only_in_book": {
+  "Cystitis/": 1,
+  "Bladder": 1
+ },
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "54-1",
+   "pdf_page": 375,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 5,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch54_table54-1.md",
+   "image": "images/ch54_p0375_table54-1.png",
+   "verified": true
+  },
+  {
+   "label": "54-2",
+   "pdf_page": 376,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 6,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch54_table54-2.md",
+   "image": "images/ch54_p0376_table54-2.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 332: display-type text kept as its own paragraph: 'Interstitial Cystitis/Bladder Pain Syndrome'",
+  "p. 332: text outside the normal layout kept as its own paragraph: '<sup>a</sup>See text.'",
+  "p. 334: text outside the normal layout kept as its own paragraph: 'CLINICAL PHENOTYPING Clinically phenotyping patients has lon'",
+  "p. 334: text outside the normal layout kept as its own paragraph: 'Pelvic Pain Only and Widespread Pain  The most clear distinc'",
+  "p. 334: text outside the normal layout kept as its own paragraph: 'Hunner Lesions  Another distinct phenotype to be considered '",
+  "p. 334: text outside the normal layout kept as its own paragraph: 'Pelvic Floor Tenderness  Patients with pelvic floor tenderne'",
+  "p. 334: text outside the normal layout kept as its own paragraph: 'Infection  Interstitial cystitis/bladder pain syndrome patie'",
+  "p. 334: text outside the normal layout kept as its own paragraph: 'Psychosocial  It has long been recognized that patients with'",
+  "p. 334: text outside the normal layout kept as its own paragraph: 'Although many of these treatments would be considered outsid'",
+  "p. 334: text outside the normal layout kept as its own paragraph: 'Patient Education  Patient education and empowerment are par'",
+  "p. 334: text outside the normal layout kept as its own paragraph: 'Dietary Modifications  Although limited evidence supports th'",
+  "p. 334: text outside the normal layout kept as its own paragraph: 'Pelvic Floor Physiotherapy  Involvement of the pelvic floor '",
+  "p. 335: text outside the normal layout kept as its own paragraph: 'Psychological Interventions  Mental health and psychosocial '",
+  "p. 335: text outside the normal layout kept as its own paragraph: 'MEDICAL THERAPIES Only two medications are currently approve'",
+  "p. 335: text outside the normal layout kept as its own paragraph: 'Oral Therapies  • PPS  The only FDA-approved oral medication'",
+  "p. 335: text outside the normal layout kept as its own paragraph: 'Antibiotics IC/BPS is not an infectious condition, and thus '",
+  "p. 335: text outside the normal layout kept as its own paragraph: 'not unreasonable to administer a single course of antibiotic'",
+  "p. 335: text outside the normal layout kept as its own paragraph: 'After the modest success reported for hydroxyzine, cimetidin'",
+  "p. 336: text outside the normal layout kept as its own paragraph: 'Intravesical Therapies  Intravesical instillations remain a '",
+  "p. 336: text outside the normal layout kept as its own paragraph: 'Trigger Point Injection  Injection of a local anesthetic int'",
+  "p. 336: text outside the normal layout kept as its own paragraph: 'SURGICAL THERAPIES'",
+  "p. 336: text outside the normal layout kept as its own paragraph: 'Treatment of Hunner Lesions  A unique subset of IC/BPS patie'",
+  "p. 336: text outside the normal layout kept as its own paragraph: 'Hydrodistension  Recent reports confirm that one of the olde'",
+  "p. 336: text outside the normal layout kept as its own paragraph: 'Onabotulinum Toxin A  Onabotulinum toxin A (i.e., Botox) has'",
+  "p. 336: text outside the normal layout kept as its own paragraph: 'Sacral Neuromodulation  In properly selected patients, sacra'",
+  "p. 336: text outside the normal layout kept as its own paragraph: 'Radical Surgery  Radical surgery for the treatment of IC/BPS'"
+ ],
+ "joins": 130,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": true
+}

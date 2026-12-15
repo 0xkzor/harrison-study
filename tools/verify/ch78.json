@@ -1,0 +1,280 @@
+{
+ "chapter": "78",
+ "title": "Principles of Cancer Treatment",
+ "pdf_pages": [
+  594,
+  619
+ ],
+ "printed_pages": [
+  "551",
+  "576"
+ ],
+ "files": [
+  "ch78_01_cancer-presentation.md",
+  "ch78_02_cancer-treatment.md",
+  "ch78_03_localized-cancer-treatments.md",
+  "ch78_04_systemic-cancer-treatments.md",
+  "ch78_05_resistance-to-cancer-treatments.md",
+  "ch78_06_supportive-care-during-cancer-treatment.md"
+ ],
+ "words_pdf": 24346,
+ "words_book": 24350,
+ "words_only_in_pdf": {
+  "antigen–specific": 1,
+  "(pediatric/adult)": 1,
+  "mutations/megabase)": 1,
+  "Agentsa": 1
+ },
+ "words_only_in_book": {
+  "a": 1,
+  "specific": 1,
+  "(pediatric/": 1,
+  "adult)": 1,
+  "mutations/": 1,
+  "megabase)": 1,
+  "antigen–": 1,
+  "Agents": 1
+ },
+ "running_text_order_diffs": [
+  [
+   "replace",
+   [
+    "antigen–specific"
+   ],
+   [
+    "antigen–",
+    "specific"
+   ]
+  ]
+ ],
+ "n_order_diffs": 1,
+ "tables": [
+  {
+   "label": "78-1",
+   "pdf_page": 595,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 30,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch78_table78-1.md",
+   "image": "images/ch78_p0595_table78-1.png",
+   "verified": false
+  },
+  {
+   "label": "78-2",
+   "pdf_page": 595,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 51,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch78_table78-2.md",
+   "image": "images/ch78_p0595_table78-2.png",
+   "verified": false
+  },
+  {
+   "label": "78-3",
+   "pdf_page": 601,
+   "status": "no-hrules",
+   "cols": 2,
+   "rows": 76,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch78_table78-3.md",
+   "image": "images/ch78_p0601_table78-3.png",
+   "verified": false
+  },
+  {
+   "label": "78-4",
+   "pdf_page": 603,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 59,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch78_table78-4.md",
+   "image": "images/ch78_p0603_table78-4.png",
+   "verified": false
+  },
+  {
+   "label": "78-5",
+   "pdf_page": 605,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 12,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {
+    "Agentsa": 1
+   },
+   "block_check_extra": {
+    "Agents": 1,
+    "a": 1
+   },
+   "file": "tables/ch78_table78-5.md",
+   "image": "images/ch78_p0605_table78-5.png",
+   "verified": false
+  },
+  {
+   "label": "78-5",
+   "pdf_page": 606,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 3,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch78_table78-5_2.md",
+   "image": "images/ch78_p0606_table78-5.png",
+   "verified": true
+  },
+  {
+   "label": "78-6",
+   "pdf_page": 609,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 7,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch78_table78-6.md",
+   "image": "images/ch78_p0609_table78-6.png",
+   "verified": true
+  },
+  {
+   "label": "78-7",
+   "pdf_page": 611,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 5,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch78_table78-7.md",
+   "image": "images/ch78_p0611_table78-7.png",
+   "verified": true
+  },
+  {
+   "label": "78-7",
+   "pdf_page": 612,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 6,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch78_table78-7_2.md",
+   "image": "images/ch78_p0612_table78-7.png",
+   "verified": true
+  },
+  {
+   "label": "78-7",
+   "pdf_page": 613,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 17,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch78_table78-7_3.md",
+   "image": "images/ch78_p0613_table78-7.png",
+   "verified": true
+  },
+  {
+   "label": "78-7",
+   "pdf_page": 614,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 10,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch78_table78-7_4.md",
+   "image": "images/ch78_p0614_table78-7.png",
+   "verified": true
+  },
+  {
+   "label": "78-7",
+   "pdf_page": 615,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 2,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch78_table78-7_5.md",
+   "image": "images/ch78_p0615_table78-7.png",
+   "verified": true
+  },
+  {
+   "label": "78-8",
+   "pdf_page": 618,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 39,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch78_table78-8.md",
+   "image": "images/ch78_p0618_table78-8.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "TABLE 78-1 (p. 552) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "TABLE 78-2 (p. 552) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "TABLE 78-3 (p. 558) not verified: no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "TABLE 78-4 (p. 560) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 560: text outside the normal layout kept as its own paragraph: '<sup>a</sup>Chimeric antigen receptor (CAR)-modified autolog'",
+  "TABLE 78-5 (p. 562) not verified: ruled, missing 0 [], extra 0 [], block check missing ['Agentsa'] extra ['Agents', 'a']",
+  "TABLE 78-8 (p. 575) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []"
+ ],
+ "joins": 315,
+ "pages_with_little_text": [],
+ "text_check": "FAIL",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": false
+}

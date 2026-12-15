@@ -1,0 +1,52 @@
+{
+ "chapter": "27",
+ "title": "Numbness, Tingling, and Sensory Loss",
+ "pdf_pages": [
+  215,
+  219
+ ],
+ "printed_pages": [
+  "172",
+  "176"
+ ],
+ "files": [
+  "ch27_01_27-numbness-tingling-and-sensory-loss.md",
+  "ch27_02_approach-to-the-patient.md"
+ ],
+ "words_pdf": 4003,
+ "words_book": 4003,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "27-1",
+   "pdf_page": 217,
+   "status": "ruled",
+   "cols": 5,
+   "rows": 7,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch27_table27-1.md",
+   "image": "images/ch27_p0217_table27-1.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 173: display-type text kept as its own paragraph: 'Clinical Examination of Sensation'",
+  "p. 173: text outside the normal layout kept as its own paragraph: 'PRIMARY SENSATION The sense of pain usually is tested with a'",
+  "p. 173: text outside the normal layout kept as its own paragraph: 'CORTICAL SENSATION The most commonly used tests of cortical '",
+  "p. 175: text outside the normal layout kept as its own paragraph: 'QUANTITATIVE SENSORY TESTING Effective sensory testing devic'",
+  "p. 175: text outside the normal layout kept as its own paragraph: 'ELECTRODIAGNOSTIC STUDIES AND NERVE BIOPSY Nerve conduction '"
+ ],
+ "joins": 54,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

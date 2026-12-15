@@ -1,0 +1,11 @@
+<!-- TABLE 56-1, printed p. 349 (PDF p. 392). Grid built automatically from the printed rules (ruled); word check: 0 missing, 0 extra. Picture: images/02-cardinal-manifestations-and-presentation-of-diseas/ch056_p0392_table56-1.png -->
+
+**TABLE 56-1 Causes of the Syndrome of Inappropriate Antidiuresis (SIAD)**
+
+| MALIGNANT DISEASES | PULMONARY DISORDERS | DISORDERS OF THE CENTRAL NERVOUS SYSTEM | DRUGS | OTHER CAUSES |
+|---|---|---|---|---|
+| Carcinoma<br>Lung<br>&emsp;Small cell<br>&emsp;Mesothelioma<br>Oropharynx<br>Gastrointestinal tract<br>&emsp;Stomach<br>&emsp;Duodenum<br>&emsp;Pancreas<br>Genitourinary tract<br>&emsp;Ureter<br>&emsp;Bladder<br>&emsp;Prostate<br>&emsp;Endometrium<br>Endocrine thymoma<br>Lymphomas<br>Sarcomas<br>&emsp;Ewing’s sarcoma | Infections<br>Bacterial pneumonia<br>Viral pneumonia<br>Pulmonary abscess<br>Tuberculosis<br>Aspergillosis<br>Asthma<br>Cystic fibrosis<br>Respiratory failure associated with positive-pressure breathing | Infection<br>Encephalitis<br>Meningitis<br>Brain abscess<br>Rocky Mountain spotted fever<br>AIDS<br>Bleeding and masses<br>&emsp;Subdural hematoma<br>&emsp;Subarachnoid hemorrhage<br>&emsp;Cerebrovascular accident<br>&emsp;Brain tumors<br>&emsp;Head trauma<br>&emsp;Hydrocephalus<br>&emsp;Cavernous sinus thrombosis<br>Other<br>&emsp;Multiple sclerosis<br>&emsp;Guillain-Barré syndrome<br>&emsp;Shy-Drager syndrome<br>&emsp;Delirium tremens<br>&emsp;Acute intermittent porphyria | Drugs that stimulate release of AVP or enhance its action<br>Chlorpropamide<br>SSRIs<br>Tricyclic antidepressants<br>Clofibrate<br>Carbamazepine<br>Vincristine<br>Nicotine<br>Narcotics<br>Antipsychotic drugs<br>Ifosfamide<br>Cyclophosphamide<br>Nonsteroidal anti-inflammatory drugs<br>MDMA (“Ecstasy”, “Molly”)<br>AVP analogues<br>Desmopressin<br>Oxytocin<br>Vasopressin | Hereditary (gain-of-function mutations in the vasopressin V<sub>2</sub> receptor)<br>Idiopathic<br>Transient<br>Endurance exercise<br>General anesthesia<br>Nausea<br>Pain<br>Stress |
+
+Abbreviations: AVP, vasopressin; MDMA; 3,4-methylenedioxymethamphetamine; SSRI, selective serotonin reuptake inhibitor.
+
+Source: From DH Ellison, T Berl: The syndrome of inappropriate antidiuresis. N Engl J Med 356:2064, 2007. Copyright © 2007 Massachusetts Medical Society. Reprinted with permission from Massachusetts Medical Society.

@@ -1,0 +1,282 @@
+{
+ "chapter": "102",
+ "pages": [
+  805,
+  806,
+  807,
+  808,
+  809,
+  810,
+  811,
+  812
+ ],
+ "problems": [],
+ "review_pages": [
+  805,
+  806,
+  807,
+  808,
+  809,
+  810,
+  811,
+  812
+ ],
+ "coverage": [
+  [
+   805,
+   true,
+   "native (PyMuPDF + pdfplumber)"
+  ],
+  [
+   806,
+   true,
+   "native (PyMuPDF + pdfplumber)"
+  ],
+  [
+   807,
+   true,
+   "native (PyMuPDF + pdfplumber)"
+  ],
+  [
+   808,
+   true,
+   "native (PyMuPDF + pdfplumber)"
+  ],
+  [
+   809,
+   true,
+   "native (PyMuPDF + pdfplumber)"
+  ],
+  [
+   810,
+   true,
+   "native (PyMuPDF + pdfplumber)"
+  ],
+  [
+   811,
+   true,
+   "native (PyMuPDF + pdfplumber)"
+  ],
+  [
+   812,
+   true,
+   "native (PyMuPDF + pdfplumber)"
+  ]
+ ],
+ "cross_check": [
+  {
+   "page": 805,
+   "chars_pymupdf": 6642,
+   "chars_pdfplumber": 6656,
+   "only_pymupdf": {
+    "■": 2
+   },
+   "only_pdfplumber": {
+    "-": 16
+   }
+  },
+  {
+   "page": 806,
+   "chars_pymupdf": 3448,
+   "chars_pdfplumber": 3457,
+   "only_pymupdf": {},
+   "only_pdfplumber": {
+    "-": 9
+   }
+  },
+  {
+   "page": 807,
+   "chars_pymupdf": 3715,
+   "chars_pdfplumber": 3718,
+   "only_pymupdf": {
+    "■": 3
+   },
+   "only_pdfplumber": {
+    "-": 6
+   }
+  },
+  {
+   "page": 808,
+   "chars_pymupdf": 3328,
+   "chars_pdfplumber": 3340,
+   "only_pymupdf": {
+    "■": 1
+   },
+   "only_pdfplumber": {
+    "D": 3,
+    "R": 1,
+    "S": 3,
+    "-": 4,
+    "8": 1,
+    "4": 1
+   }
+  },
+  {
+   "page": 809,
+   "chars_pymupdf": 5876,
+   "chars_pdfplumber": 5888,
+   "only_pymupdf": {
+    "■": 1
+   },
+   "only_pdfplumber": {
+    "-": 13
+   }
+  },
+  {
+   "page": 810,
+   "chars_pymupdf": 5147,
+   "chars_pdfplumber": 5154,
+   "only_pymupdf": {
+    "■": 2
+   },
+   "only_pdfplumber": {
+    "-": 9
+   }
+  },
+  {
+   "page": 811,
+   "chars_pymupdf": 4726,
+   "chars_pdfplumber": 4739,
+   "only_pymupdf": {
+    "■": 1
+   },
+   "only_pdfplumber": {
+    "-": 14
+   }
+  },
+  {
+   "page": 812,
+   "chars_pymupdf": 6571,
+   "chars_pdfplumber": 6585,
+   "only_pymupdf": {
+    "■": 2
+   },
+   "only_pdfplumber": {
+    "-": 16
+   }
+  }
+ ],
+ "images": [
+  {
+   "page": 805,
+   "unique_embedded": 1,
+   "saved": 1,
+   "placements": 1,
+   "pdfplumber": 1,
+   "ok": true
+  },
+  {
+   "page": 806,
+   "unique_embedded": 15,
+   "saved": 15,
+   "placements": 15,
+   "pdfplumber": 15,
+   "ok": true
+  },
+  {
+   "page": 807,
+   "unique_embedded": 1,
+   "saved": 1,
+   "placements": 1,
+   "pdfplumber": 1,
+   "ok": true
+  },
+  {
+   "page": 808,
+   "unique_embedded": 12,
+   "saved": 12,
+   "placements": 12,
+   "pdfplumber": 12,
+   "ok": true
+  },
+  {
+   "page": 809,
+   "unique_embedded": 0,
+   "saved": 0,
+   "placements": 0,
+   "pdfplumber": 0,
+   "ok": true
+  },
+  {
+   "page": 810,
+   "unique_embedded": 0,
+   "saved": 0,
+   "placements": 0,
+   "pdfplumber": 0,
+   "ok": true
+  },
+  {
+   "page": 811,
+   "unique_embedded": 13,
+   "saved": 13,
+   "placements": 17,
+   "pdfplumber": 17,
+   "ok": true
+  },
+  {
+   "page": 812,
+   "unique_embedded": 1,
+   "saved": 1,
+   "placements": 1,
+   "pdfplumber": 1,
+   "ok": true
+  }
+ ],
+ "references": [
+  {
+   "ref": "Fig 102-1",
+   "this_chapter": true,
+   "files": [
+    "images/ch102_p0806_fig102-1.png"
+   ]
+  },
+  {
+   "ref": "Fig 102-2",
+   "this_chapter": true,
+   "files": [
+    "images/ch102_p0807_fig102-2.png",
+    "images/ch102_p0808_fig102-2.png"
+   ]
+  },
+  {
+   "ref": "Fig 102-3",
+   "this_chapter": true,
+   "files": [
+    "images/ch102_p0811_fig102-3.png"
+   ]
+  },
+  {
+   "ref": "Table 102-1",
+   "this_chapter": true,
+   "files": [
+    "tables/ch102_table102-1.md"
+   ]
+  },
+  {
+   "ref": "Table 102-2",
+   "this_chapter": true,
+   "files": [
+    "tables/ch102_table102-2.md"
+   ]
+  },
+  {
+   "ref": "Table 102-3",
+   "this_chapter": true,
+   "files": [
+    "tables/ch102_table102-3.md"
+   ]
+  },
+  {
+   "ref": "Table 102-4",
+   "this_chapter": true,
+   "files": [
+    "tables/ch102_table102-4.md"
+   ]
+  }
+ ],
+ "words_pdf": 5854,
+ "words_book": 5854,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "body_sequence_diffs": []
+}

@@ -1,0 +1,23 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 257: Common Atrial Flutter and Macroreentrant and Multifocal Atrial Tachycardias. Part 1 of 3. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+
+# 257 Common Atrial Flutter and Macroreentrant and Multifocal Atrial Tachycardias
+
+[p. 1943]
+
+William H. Sauer, Jorge E. Romero, Paul C. Zei
+
+Macroreentrant atrial tachycardia is characterized by a large anatomic reentry circuit, often associated with areas of atrial scar tissue with slow conduction. Common or typical right atrial flutter is attributed to a wavefront of electrical propagation encircling the tricuspid valve annulus, bounded anteriorly by the annulus and posteriorly by the inferior vena cava and the Eustachian ridge. The wavefront passes between the inferior vena cava and the tricuspid valve annulus, known as the sub-Eustachian or cavotricuspid isthmus, where it is susceptible to interruption by catheter ablation. Thus, common atrial flutter is also known as cavotricuspid isthmus-dependent atrial flutter. This circuit most commonly revolves in a counterclockwise direction (as viewed looking toward the tricuspid annulus from the ventricular apex), which produces the characteristic negative sawtooth flutter waves in leads II, III, and aVF and positive P waves in lead V<sub>1</sub>. When the direction is reversed, clockwise rotation produces the opposite P-wave vector in those leads and is called “reverse typical atrial flutter.” The atrial rate is typically 240–300 beats/min but may be slower in the presence of atrial disease or antiarrhythmic drugs. It often conducts to the ventricles with 2:1 atrioventricular (AV) block, creating a regular tachycardia at 140–150 beats/min, with flutter waves that may be difficult to discern from the T wave. Maneuvers that increase AV nodal block will typically expose flutter waves, allowing diagnosis. AV nodal disease or AV nodal–blocking agents may render the conduction ratio between atrium and ventricle higher, resulting in more obvious flutter waves (Fig. 257-1). However, controlling ventricular rates during atrial flutter with AV nodal–blocking agents is frequently challenging.
+
+Common or typical right atrial flutter often occurs alongside atrial fibrillation and is frequently associated with atrial scarring from senescence or prior cardiac surgery. Nonetheless, the onset of typical atrial flutter has been proposed to be preceded by atrial fibrillation, indicating a potential transition from atrial fibrillation to atrial flutter due to a line of functional block or the coalescence of fibrillatory wavelets surrounding anatomic barriers such as the crista terminalis and eustachian valve. Interestingly, some patients with atrial fibrillation treated with antiarrhythmic drugs, particularly flecainide, propafenone, or amiodarone, may present with atrial flutter rather than atrial fibrillation, because these agents slow atrial conduction velocity and can promote reentry, in addition to suppressing ectopic atrial triggers. This mechanism highlights the complex interplay between atrial fibrillation and atrial flutter, as well as the influence of antiarrhythmic medications on arrhythmia presentation.
+
+Macroreentrant atrial tachycardias (ATs) that are not dependent on conduction through the cavotricuspid isthmus are referred to as atypical atrial flutters, also known as “non-cavotricuspid isthmus–dependent” atrial flutters. They can occur in either atrium and are almost universally associated with areas of atrial scar. Right atrial atypical flutter often occurs after cardiac surgery if an atriotomy is performed in the right atrium as part of the surgery. Left atrial flutter and perimitral left [p. 1944] atrial flutter are commonly seen after extensive left atrial ablation for atrial fibrillation or mitral valve surgery (Fig. 257-2). While the clinical presentation resembles common atrial flutter, it exhibits different P-wave morphologies. They can be difficult to distinguish from focal AT, and in most cases, the underlying mechanism can only be confirmed by an electrophysiology study (Fig. 257-3).
+
+<!-- float -->
+[p. 1944]
+
+![FIGURE 257-1](../../images/06-disorders-of-the-cardiovascular-system/ch257_p1987_fig257-1.png)
+
+FIGURE 257-1 A 12-lead electrocardiogram (ECG) of typical or common atrial flutter (counterclockwise activation) is shown. Note the sawtooth pattern of atrial activation, with negative flutter (F) waves in inferior limb lead and positive flutter waves in lead V<sub>1</sub>, as well as 4:1 atrioventricular (AV) conduction during flutter. CTI, cavotricuspid isthmus.
+
+Description (added): none written. Open the picture to see the figure.
+<!-- /float -->

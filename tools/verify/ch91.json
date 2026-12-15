@@ -1,0 +1,67 @@
+{
+ "chapter": "91",
+ "title": "Cancer of the Bladder and Urinary Tract",
+ "pdf_pages": [
+  733,
+  738
+ ],
+ "printed_pages": [
+  "690",
+  "695"
+ ],
+ "files": [
+  "ch91_01_global-considerations.md",
+  "ch91_02_introduction.md"
+ ],
+ "words_pdf": 3969,
+ "words_book": 3969,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "91-1",
+   "pdf_page": 736,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 4,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch91_table91-1.md",
+   "image": "images/ch91_p0736_table91-1.png",
+   "verified": true
+  },
+  {
+   "label": "91-2",
+   "pdf_page": 736,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 7,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch91_table91-2.md",
+   "image": "images/ch91_p0736_table91-2.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 693: text outside the normal layout kept as its own paragraph: 'Aorta'",
+  "p. 693: text outside the normal layout kept as its own paragraph: 'Common iliac artery'",
+  "p. 693: text outside the normal layout kept as its own paragraph: 'N2'",
+  "p. 693: text outside the normal layout kept as its own paragraph: 'N2'"
+ ],
+ "joins": 65,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

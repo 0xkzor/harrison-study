@@ -1,0 +1,138 @@
+{
+ "chapter": "75",
+ "title": "Prevention and Early Detection of Cancer",
+ "pdf_pages": [
+  554,
+  562
+ ],
+ "printed_pages": [
+  "511",
+  "519"
+ ],
+ "files": [
+  "ch75_01_education-and-healthful-habits.md",
+  "ch75_02_cancer-chemoprevention.md",
+  "ch75_03_surgical-prevention-of-cancer.md"
+ ],
+ "words_pdf": 9294,
+ "words_book": 9282,
+ "words_only_in_pdf": {
+  "sensitivity": 1,
+  "=": 1,
+  "PPV": 1,
+  "+": 1,
+  "(prevalence": 1,
+  "sensitivity)": 1,
+  "(1": 1,
+  "prevalence)(1": 1,
+  "specificity)": 1,
+  "×": 2,
+  "−": 2
+ },
+ "words_only_in_book": {
+  "sensitivity×": 1
+ },
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "75-1",
+   "pdf_page": 555,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 29,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch75_table75-1.md",
+   "image": "images/ch75_p0555_table75-1.png",
+   "verified": true
+  },
+  {
+   "label": "75-2",
+   "pdf_page": 557,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 12,
+   "missing_words": 13,
+   "extra_words": 1,
+   "missing_sample": [
+    "=",
+    "+",
+    "PPV",
+    "sensitivity",
+    "(prevalence",
+    "sensitivity)",
+    "(1",
+    "prevalence)(1"
+   ],
+   "extra_sample": [
+    "sensitivity×"
+   ],
+   "block_check_missing": {
+    "=": 1,
+    "+": 1,
+    "PPV": 1,
+    "sensitivity": 1,
+    "(prevalence": 1,
+    "sensitivity)": 1,
+    "(1": 1,
+    "prevalence)(1": 1,
+    "specificity)": 1,
+    "×": 2,
+    "−": 2
+   },
+   "block_check_extra": {
+    "sensitivity×": 1
+   },
+   "file": "tables/ch75_table75-2.md",
+   "image": "images/ch75_p0557_table75-2.png",
+   "verified": false
+  },
+  {
+   "label": "75-3",
+   "pdf_page": 559,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 15,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch75_table75-3.md",
+   "image": "images/ch75_p0559_table75-3.png",
+   "verified": true
+  },
+  {
+   "label": "75-3",
+   "pdf_page": 560,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 5,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch75_table75-3_2.md",
+   "image": "images/ch75_p0560_table75-3.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 512: text outside the normal layout kept as its own paragraph: '<sup>a</sup>Agents that are thought to act as cancer initiat'",
+  "TABLE 75-2 (p. 514) not verified: ruled, missing 13 ['=', '+', 'PPV', 'sensitivity', '(prevalence', 'sensitivity)', '(1', 'prevalence)(1'], extra 1 ['sensitivity×'], block check missing ['=', '+', 'PPV', 'sensitivity', '(prevalence', 'sensitivity)'] extra ['sensitivity×']",
+  "p. 514: text outside the normal layout kept as its own paragraph: '<sup>a</sup>For diseases of low prevalence, such as cancer, '"
+ ],
+ "joins": 99,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": false
+}

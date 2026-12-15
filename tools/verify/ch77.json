@@ -1,0 +1,106 @@
+{
+ "chapter": "77",
+ "title": "Cancer Cell Biology",
+ "pdf_pages": [
+  571,
+  594
+ ],
+ "printed_pages": [
+  "528",
+  "551"
+ ],
+ "files": [
+  "ch77_01_77-cancer-cell-biology.md",
+  "ch77_02_apoptosis-and-other-mechanisms-of-cell-death.md",
+  "ch77_03_plasticity-and-resistance.md",
+  "ch77_04_impact-of-understanding-cancer-biology-on-prevention-and-ear.md",
+  "ch77_05_summary.md"
+ ],
+ "words_pdf": 21956,
+ "words_book": 21956,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "77-1",
+   "pdf_page": 572,
+   "status": "ruled",
+   "cols": 1,
+   "rows": 13,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch77_table77-1.md",
+   "image": "images/ch77_p0572_table77-1.png",
+   "verified": true
+  },
+  {
+   "label": "77-2",
+   "pdf_page": 576,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 35,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch77_table77-2.md",
+   "image": "images/ch77_p0576_table77-2.png",
+   "verified": true
+  },
+  {
+   "label": "77-2",
+   "pdf_page": 577,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 36,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch77_table77-2_2.md",
+   "image": "images/ch77_p0577_table77-2.png",
+   "verified": true
+  },
+  {
+   "label": "77-2",
+   "pdf_page": 578,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 18,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch77_table77-2_3.md",
+   "image": "images/ch77_p0578_table77-2.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 550: text outside the normal layout kept as its own paragraph: 'T-cell inactivation'",
+  "p. 550: text outside the normal layout kept as its own paragraph: 'Induction of CTLA-4'",
+  "p. 550: text outside the normal layout kept as its own paragraph: 'Induction of PD-1'",
+  "p. 550: text outside the normal layout kept as its own paragraph: 'Cell signaling disruption'",
+  "p. 550: text outside the normal layout kept as its own paragraph: 'STAT-3 signaling loss in T cells'",
+  "p. 550: text outside the normal layout kept as its own paragraph: 'Class I MHC loss in tumor cells'",
+  "p. 550: text outside the normal layout kept as its own paragraph: 'Generation of indoleamine 2, 3-dioxygenase'",
+  "p. 550: text outside the normal layout kept as its own paragraph: 'Degradation of T-cell receptor ζ chain'"
+ ],
+ "joins": 246,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

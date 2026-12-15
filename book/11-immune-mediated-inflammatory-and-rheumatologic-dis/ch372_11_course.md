@@ -1,0 +1,8 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 372: Systemic Sclerosis (Scleroderma) and Related Disorders. Part 11 of 15. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch372_10_treatment.md -->
+
+## COURSE
+
+[p. 2875]
+
+The natural history of SSc is highly variable and difficult to predict, especially in early stages of the disease. Patients with dcSSc tend to have a more rapidly progressive course and worse prognosis than those with lcSSc. Inflammatory symptoms of early dcSSc, such as fatigue, edema, joint pain, and pruritus, subside, and skin thickening reaches a plateau at 2–4 years after disease onset. It is during the early edematous/inflammatory stage that life-threatening visceral organ involvement may develop. While existing visceral organ involvement, such as ILD, may progress even after skin involvement peaks, new organ involvement is rare. Scleroderma renal crisis generally occurs within the first 4 years of disease. In late-stage disease (>6 years), the skin is usually soft and atrophic. Skin regression characteristically occurs in an order that is the reverse of initial involvement, with softening on the trunks followed by proximal and finally distal extremities; however, sclerodactyly and fixed finger contractures generally persist. Relapse or recurrence of skin thickening after peak skin involvement has been reached is uncommon. Patients with lcSSc follow a clinical course that is markedly different than that of dcSSc. Raynaud’s phenomenon typically precedes other disease manifestations by years or even decades, and visceral organ complications such as PAH generally develop late and progress slowly.

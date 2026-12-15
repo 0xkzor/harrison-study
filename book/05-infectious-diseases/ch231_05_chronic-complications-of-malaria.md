@@ -1,0 +1,18 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 231: Malaria. Part 5 of 9. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch231_04_clinical-features.md -->
+
+## CHRONIC COMPLICATIONS OF MALARIA
+
+[p. 1766]
+
+### HYPERREACTIVE MALARIAL SPLENOMEGALY
+
+Chronic or repeated malarial infections produce hypergammaglobulinemia; normochromic, normocytic anemia; and, in certain situations, splenomegaly. Some residents of malaria-endemic areas in tropical countries exhibit an abnormal immunologic response to repeated infections that is characterized by massive splenomegaly, hepatomegaly, marked elevations in serum IgM and malarial antibody titers, hepatic sinusoidal lymphocytosis, and (in Africa) peripheral B-cell lymphocytosis. This syndrome has been associated with the production of cytotoxic IgM antibodies to CD8+ T lymphocytes, antibodies to CD5+ T lymphocytes, and an increase in the ratio of CD4+ to CD8+ T cells. These events may lead to uninhibited B-cell production of IgM and the formation of cryoglobulins (IgM aggregates and immune complexes). This immunologic process stimulates lymphoid hyperplasia and clearance activity and eventually produces splenomegaly. Patients with hyperreactive malarial splenomegaly present with an abdominal mass or a dragging sensation in the abdomen and occasional sharp abdominal pains suggesting perisplenitis. There is usually anemia and some degree of pancytopenia (hypersplenism). In some cases, malaria parasites cannot be found in peripheral-blood smears by microscopy. Respiratory and skin infections are common and many patients die of overwhelming sepsis. Persons with hyperreactive malarial splenomegaly living in endemic areas should receive antimalarial chemoprophylaxis; the results are usually good. In nonendemic areas, antimalarial treatment is advised. Some cases have been mistaken for hematologic malignancy. However, in other cases refractory to therapy, clonal lymphoproliferation may develop, and this can evolve into a malignant lymphoproliferative disorder.
+
+### QUARTAN MALARIAL NEPHROPATHY
+
+Chronic or repeated infections with P. malariae (and possibly with other malarial species) may cause soluble immune complex injury to the renal glomeruli, resulting in the nephrotic syndrome. Other unidentified factors must contribute to this process since only a very small proportion of infected patients develop renal disease. The histologic appearance is that of focal or segmental glomerulonephritis with splitting of the capillary basement membrane. Subendothelial dense deposits are seen on electron microscopy, and immunofluorescence reveals deposits of complement and immunoglobulins and P. malariae antigens are often visible. A coarse-granular pattern of basement membrane immunofluorescent deposits (predominantly IgG3) with selective proteinuria carries a better prognosis than a fine-granular, predominantly IgG2 pattern with nonselective proteinuria. Quartan nephropathy is mainly a disease of children and is rarely reported nowadays. It usually responds poorly to treatment with either antimalarial agents or glucocorticoids and cytotoxic drugs.
+
+### BURKITT’S LYMPHOMA AND EPSTEIN-BARR VIRUS INFECTION
+
+It is possible that malaria-related immune dysregulation provokes infection with lymphoma viruses. Childhood Burkitt’s lymphoma is strongly associated with Epstein-Barr virus (EBV) and with high transmission of P. falciparum. Chronic P. falciparum malaria drives large numbers of EBV-infected cells through the lymph node germinal centers and deregulates activation-induced cytidine deaminase, resulting in DNA damage, c-myc translocations, and sometimes lymphoma.

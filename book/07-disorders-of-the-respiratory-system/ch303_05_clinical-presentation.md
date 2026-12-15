@@ -1,0 +1,49 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 303: Chronic Obstructive Pulmonary Disease. Part 5 of 6. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch303_04_natural-history.md -->
+
+## CLINICAL PRESENTATION
+
+[p. 2254]
+
+### HISTORY
+
+The three most common symptoms in COPD are cough, sputum production, and exertional dyspnea. Many patients have such symptoms for months or years before seeking medical attention. Although the development of airflow obstruction is a gradual process, many patients date the onset of their disease to an acute illness or exacerbation. A careful history, however, usually reveals the presence of respiratory symptoms prior to the acute exacerbation. The development of exertional dyspnea, often described as increased effort to breathe, heaviness, air hunger, or gasping, can be insidious. It is best elicited by a careful history focused on typical physical activities and how the patient’s ability to perform them has changed. Activities involving significant arm work, particularly at or above shoulder level, are particularly difficult for many patients with COPD. Conversely, activities that allow the patient to brace the arms and use accessory muscles of respiration are better tolerated. Examples of such activities include pushing a shopping cart or walking on a treadmill. As COPD advances, the principal feature is worsening dyspnea on exertion with increasing intrusion on the ability to perform vocational or avocational activities. In the most advanced stages, patients are breathless doing basic activities of daily living. Validated questionnaires such as the COPD Assessment Test (CAT) and Modified Medical Research Council dyspnea scale may be used to reliably capture symptoms and activity limitations.
+
+Accompanying worsening airflow obstruction is an increased frequency of exacerbations (described below). Patients may also develop resting hypoxemia and require institution of supplemental oxygen. A thorough history must consider symptoms of common comorbidities, such cardiovascular disease, gastroesophageal reflux, osteoporosis, frailty, depression, and anxiety.
+
+### PHYSICAL EXAMINATION
+
+In the early stages of COPD, patients usually have an entirely normal physical examination. In patients with more severe disease, the physical examination of the lungs is notable for a prolonged expiratory phase and may include expiratory wheezing. In addition, signs of hyperinflation include a barrel chest and enlarged lung volumes with poor diaphragmatic excursion as assessed by percussion. Patients with severe airflow obstruction may also exhibit use of accessory muscles of respiration, sitting in the characteristic “tripod” position to facilitate the actions of the sternocleidomastoid, scalene, and intercostal muscles. Patients may develop cyanosis, visible in the lips and nail beds.
+
+Advanced disease may be accompanied by cachexia, with significant weight loss and diffuse loss of subcutaneous adipose tissue. This syndrome has been associated with both inadequate oral intake and elevated levels of inflammatory cytokines (e.g., TNF-α). Such wasting is an independent poor prognostic factor in COPD.
+
+Signs of overt right heart failure, termed cor pulmonale, are relatively infrequent since the advent of supplemental oxygen therapy, but pulmonary hypertension must be considered in patients with persistent activity limitations or lower extremity edema.
+
+Clubbing of the digits is not a sign of COPD, and its presence should alert the clinician to initiate an investigation for causes of clubbing. In COPD patients, the development of lung cancer is the most likely explanation for newly developed clubbing.
+
+### LABORATORY FINDINGS
+
+The hallmark of COPD is airflow obstruction (discussed above). Pulmonary function testing shows airflow obstruction with a reduction in FEV<sub>1</sub> and FEV<sub>1</sub>/FVC (Chap. 296). With worsening disease severity, lung volumes may increase, resulting in an increase in total lung capacity, functional residual capacity, and residual volume. In patients with emphysema, the diffusing capacity may be reduced, reflecting the lung parenchymal destruction characteristic of the disease. The degree of airflow obstruction is an important prognostic factor in COPD. For spirometric severity grading, the Global Initiative for Chronic Obstructive Lung Disease (GOLD) has consistently used thresholds of FEV<sub>1</sub> as a percentage of predicted value based on population reference equations. The American Thoracic Society and European Respiratory Society have recently advocated grading severity of lung function impairment using population-defined Z-scores (Table 303-1). Pulmonary function interpretation has traditionally used race-specific reference values; however, race-neutral interpretation of pulmonary function tests may be preferable. Although the degree of airflow obstruction generally correlates with the presence and severity of respiratory symptoms, exacerbations, emphysema, and hypoxemia, the correlations are far from perfect. Thus, clinical features should be carefully assessed in each individual patient with COPD to determine the most appropriate therapies. It has been shown that a multifactorial index (BODE), incorporating body mass index, airflow obstruction, dyspnea, and exercise performance, is a better predictor of mortality. Exercise capacity can be quantified by the distance a patient is able to walk in 6 min. The GOLD COPD classification system incorporates respiratory symptoms and exacerbation history; these metrics are used to guide COPD treatment (see below).
+
+Arterial blood gases and oximetry may demonstrate resting or exertional hypoxemia. Arterial blood gases provide additional information about alveolar ventilation and acid-base status by measuring arterial [p. 2255] Pco<sub>2</sub> and pH. The change in pH with Pco<sub>2</sub> is 0.08 units/10 mmHg acutely and 0.03 units/10 mmHg in the chronic state. Knowledge of the arterial pH therefore allows the classification of ventilatory failure, defined as Pco<sub>2</sub> >45 mmHg, into acute or chronic conditions with acute respiratory failure being associated with acidemia. The arterial blood gas is an important component of the evaluation of patients presenting with symptoms of an exacerbation. An elevated hematocrit suggests the presence of chronic hypoxemia, as does the presence of signs of right ventricular hypertrophy. The blood eosinophil count, measured on a complete blood count with differential, is used to guide therapy, with the goal of reducing exacerbation risk
+
+<!-- float -->
+[p. 2255]
+
+![picture of TABLE 303-1](../../images/07-disorders-of-the-respiratory-system/ch303_p2298_table303-1.png)
+
+**TABLE 303-1 Comparison of GOLD and ATS/ERS Criteria for Severity of Airflow Obstruction**
+
+| GOLD *(added: over this and the next column)*<br>SEVERITY | SPIROMETRY | ERS/ATS *(added: over this and the next column)*<br>SEVERITY | SPIROMETRY |
+|---|---|---|---|
+| Mild | FEV<sub>1</sub>/FVC <0.7 and FEV<sub>1</sub> ≥80% predicted | <sup>a</sup> | FEV<sub>1</sub>/FVC <LLN and zFEV<sub>1</sub> > –1.645 |
+| Moderate | FEV<sub>1</sub>/FVC <0.7 and FEV<sub>1</sub> ≥50% but <80% predicted | Mild | FEV<sub>1</sub>/FVC <LLN and zFEV<sub>1</sub> between –1.65 and –2.5 |
+| Severe | FEV<sub>1</sub>/FVC <0.7 and FEV<sub>1</sub> ≥30% but <50% predicted | Moderate | FEV<sub>1</sub>/FVC <LLN and zFEV<sub>1</sub> between –2.51 and –4 |
+| Very severe | FEV<sub>1</sub>/FVC <0.7 and FEV<sub>1</sub> <30% predicted | Severe | FEV<sub>1</sub>/FVC <LLN and zFEV<sub>1</sub> < –4.1 |
+
+<sup>a</sup>The ERS/ATS document does not provide a term for this category. Some authors have called it “borderline” or “minimal.” Abbreviations: ATS, American Thoracic Society; COPD, chronic obstructive pulmonary disease; ERS, European Respiratory Society; FEV<sub>1</sub>, forced expiratory volume in 1 s; FVC, forced vital capacity; GOLD, Global Initiative for Chronic Obstructive Lung Disease; LLN, lower limit of normal; zFEV<sub>1</sub>, z-score of FEV<sub>1</sub>.
+<!-- /float -->
+
+Radiographic studies may assist in the classification of the type of COPD. Chest x-ray findings may be consistent with COPD but cannot be used reliably to make the diagnosis. Increased lung volumes and flattening of the diaphragm suggest hyperinflation but do not provide information about chronicity of the changes. Obvious bullae, paucity of parenchymal markings, or hyperlucency on chest x-ray suggests the presence of emphysema. Chest CT scan is the current definitive test for establishing the presence or absence of emphysema, the pattern of emphysema, and the presence of significant disease involving medium and large airways (Fig. 303-1). It also enables the discovery of coexisting interstitial lung disease and bronchiectasis. Smokers with COPD are at high risk for development of lung cancer; annual low-dose chest CT scans for lung cancer screening have been demonstrated to reduce mortality in selected current and former smokers. In advanced COPD, CT scans can help determine the possible value of surgical or bronchoscopic therapy (described below).
+
+Guidelines suggest testing for α<sub>1</sub>AT deficiency in all subjects with COPD or asthma with chronic airflow obstruction. Measurement of the serum α<sub>1</sub>AT level is the usual initial test. For subjects with low α<sub>1</sub>AT levels, the definitive diagnosis of α<sub>1</sub>AT deficiency requires PI type determination. This is typically performed by isoelectric focusing of serum or plasma, which reflects the genotype at the PI locus for the common alleles and many of the rare PI alleles as well. Mass spectrometry or molecular genotyping can be performed for the common PI variants (M, S, and Z), and DNA sequencing can detect other rare deficiency variants.

@@ -1,0 +1,66 @@
+{
+ "chapter": "87",
+ "title": "Tumors of the Liver and Biliary Tree",
+ "pdf_pages": [
+  702,
+  713
+ ],
+ "printed_pages": [
+  "659",
+  "670"
+ ],
+ "files": [
+  "ch87_01_hepatocellular-carcinoma.md",
+  "ch87_02_cholangiocarcinoma.md",
+  "ch87_03_benign-liver-tumors.md"
+ ],
+ "words_pdf": 9530,
+ "words_book": 9530,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "87-1",
+   "pdf_page": 704,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 15,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch87_table87-1.md",
+   "image": "images/ch87_p0704_table87-1.png",
+   "verified": true
+  },
+  {
+   "label": "87-2",
+   "pdf_page": 707,
+   "status": "ruled",
+   "cols": 5,
+   "rows": 23,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch87_table87-2.md",
+   "image": "images/ch87_p0707_table87-2.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 663: text outside the normal layout kept as its own paragraph: '<sup>*</sup>Around 70–80% of patients are expected to receiv'",
+  "p. 663: text outside the normal layout kept as its own paragraph: '<sup>##</sup>Based on low or moderate level of evidence stud'"
+ ],
+ "joins": 128,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

@@ -1,0 +1,138 @@
+{
+ "chapter": "14",
+ "title": "Pain: Pathophysiology and Management",
+ "pdf_pages": [
+  136,
+  144
+ ],
+ "printed_pages": [
+  "93",
+  "101"
+ ],
+ "files": [
+  "ch14_01_the-pain-sensory-system.md",
+  "ch14_02_treatment.md",
+  "ch14_03_chronic-pain.md",
+  "ch14_04_treatment.md"
+ ],
+ "words_pdf": 8764,
+ "words_book": 8772,
+ "words_only_in_pdf": {
+  "—5–10": 1,
+  "—10-40": 1,
+  "—15–60": 1,
+  "—1–2": 1,
+  "—72-h": 1,
+  "—50–100": 1,
+  "Antiarrythmicsa": 1,
+  "drug-related": 1
+ },
+ "words_only_in_book": {
+  "a": 1,
+  "related": 1,
+  "15–60": 1,
+  "—": 6,
+  "5–10": 1,
+  "10-40": 1,
+  "1–2": 1,
+  "50–100": 1,
+  "72-h": 1,
+  "Antiarrythmics": 1,
+  "drug-": 1
+ },
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "14-1",
+   "pdf_page": 140,
+   "status": "ruled",
+   "cols": 15,
+   "rows": 42,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {
+    "Antiarrythmicsa": 1
+   },
+   "block_check_extra": {
+    "a": 1,
+    "Antiarrythmics": 1
+   },
+   "file": "tables/ch14_table14-1.md",
+   "image": "images/ch14_p0140_table14-1.png",
+   "verified": false
+  },
+  {
+   "label": "14-2",
+   "pdf_page": 143,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 10,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch14_table14-2.md",
+   "image": "images/ch14_p0143_table14-2.png",
+   "verified": false
+  },
+  {
+   "label": "14-3",
+   "pdf_page": 144,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 33,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch14_table14-3.md",
+   "image": "images/ch14_p0144_table14-3.png",
+   "verified": false
+  },
+  {
+   "label": "14-4",
+   "pdf_page": 144,
+   "status": "no-vrules",
+   "cols": 2,
+   "rows": 4,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch14_table14-4.md",
+   "image": "images/ch14_p0144_table14-4.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "p. 96: display-type text kept as its own paragraph: 'Acute Pain'",
+  "p. 96: text outside the normal layout kept as its own paragraph: 'ASPIRIN, ACETAMINOPHEN, AND NONSTEROIDAL ANTI-INFLAMMATORY A'",
+  "TABLE 14-1 (p. 97) not verified: ruled, missing 0 [], extra 0 [], block check missing ['Antiarrythmicsa'] extra ['a', 'Antiarrythmics']",
+  "p. 98: text outside the normal layout kept as its own paragraph: 'OPIOID ANALGESICS Opioids are the most potent pain-relieving'",
+  "p. 98: text outside the normal layout kept as its own paragraph: 'Opioid and COX Inhibitor Combinations  When used in combinat'",
+  "p. 99: display-type text kept as its own paragraph: 'Chronic Pain'",
+  "p. 99: text outside the normal layout kept as its own paragraph: 'ANTIDEPRESSANT MEDICATIONS The tricyclic antidepressants (TC'",
+  "TABLE 14-2 (p. 100) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 100: text outside the normal layout kept as its own paragraph: 'ANTICONVULSANTS AND ANTIARRHYTHMICS These drugs are useful p'",
+  "p. 100: text outside the normal layout kept as its own paragraph: 'CANNABINOIDS These agents are widely used for their analgesi'",
+  "p. 100: text outside the normal layout kept as its own paragraph: 'CHRONIC OPIOID MEDICATION The long-term use of opioids is ac'",
+  "p. 100: text outside the normal layout kept as its own paragraph: 'TREATMENT OF NEUROPATHIC PAIN It is important to individuali'",
+  "TABLE 14-3 (p. 101) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "TABLE 14-4 (p. 101) not verified: no-vrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 101: text outside the normal layout kept as its own paragraph: 'Source: Centers for Disease Control and Prevention, availabl'"
+ ],
+ "joins": 114,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": false
+}

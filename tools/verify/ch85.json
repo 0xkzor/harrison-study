@@ -1,0 +1,114 @@
+{
+ "chapter": "85",
+ "title": "Upper Gastrointestinal Tract Cancers",
+ "pdf_pages": [
+  684,
+  696
+ ],
+ "printed_pages": [
+  "641",
+  "653"
+ ],
+ "files": [
+  "ch85_01_esophageal-cancer.md",
+  "ch85_02_clinical-features.md",
+  "ch85_03_treatment.md",
+  "ch85_04_tumors-of-the-stomach.md",
+  "ch85_05_treatment.md",
+  "ch85_06_gastric-lymphomas.md",
+  "ch85_07_treatment.md",
+  "ch85_08_uncommon-tumors-of-the-esophagus-and-stomach.md",
+  "ch85_09_treatment.md",
+  "ch85_10_neuroendocrine-tumors-of-the-esophagus-stomach-and-small-bow.md",
+  "ch85_11_treatment.md",
+  "ch85_12_treatment.md"
+ ],
+ "words_pdf": 11112,
+ "words_book": 11113,
+ "words_only_in_pdf": {
+  "Adenocarcinomas": 1
+ },
+ "words_only_in_book": {
+  "Adeno": 1,
+  "carcinomas": 1
+ },
+ "running_text_order_diffs": [
+  [
+   "replace",
+   [
+    "Adenocarcinomas"
+   ],
+   [
+    "Adeno",
+    "carcinomas"
+   ]
+  ]
+ ],
+ "n_order_diffs": 1,
+ "tables": [
+  {
+   "label": "85-1",
+   "pdf_page": 686,
+   "status": "ruled",
+   "cols": 5,
+   "rows": 16,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch85_table85-1.md",
+   "image": "images/ch85_p0686_table85-1.png",
+   "verified": true
+  },
+  {
+   "label": "85-2",
+   "pdf_page": 688,
+   "status": "ruled",
+   "cols": 5,
+   "rows": 11,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch85_table85-2.md",
+   "image": "images/ch85_p0688_table85-2.png",
+   "verified": true
+  },
+  {
+   "label": "85-3",
+   "pdf_page": 688,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 6,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch85_table85-3.md",
+   "image": "images/ch85_p0688_table85-3.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 644: display-type text kept as its own paragraph: 'Esophageal Cancer'",
+  "p. 647: display-type text kept as its own paragraph: 'Gastric Cancer'",
+  "p. 647: text outside the normal layout kept as its own paragraph: 'POTENTIALLY CURABLE GASTRIC CANCER: SURGERY Surgical removal'",
+  "p. 648: text outside the normal layout kept as its own paragraph: 'NEOADJUVANT AND POSTOPERATIVE ADJUVANT THERAPY FOR RESECTABL'",
+  "p. 649: text outside the normal layout kept as its own paragraph: 'PALLIATIVE THERAPY FOR INCURABLE GASTRIC CANCER Patients wit'",
+  "p. 650: display-type text kept as its own paragraph: 'Gastric Lymphoma'",
+  "p. 651: display-type text kept as its own paragraph: 'Small-Bowel Adenocarcinomas'",
+  "p. 652: display-type text kept as its own paragraph: 'Esophageal Neuroendocrine Tumors'",
+  "p. 652: display-type text kept as its own paragraph: 'Gastric Neuroendocrine Tumors'"
+ ],
+ "joins": 166,
+ "pages_with_little_text": [],
+ "text_check": "FAIL",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": true
+}

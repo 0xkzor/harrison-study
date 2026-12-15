@@ -1,0 +1,22 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 84: Breast Cancer. Part 4 of 6. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch084_03_screening.md -->
+
+## DIAGNOSIS AND STAGING
+
+[p. 634]
+
+Clinical signs and symptoms suggestive of breast cancer may include a breast lump or skin or nipple changes or palpable regional nodes. Thanks to mammographic screening, many patients present with abnormal mammographic findings including a mass, distortion, and/or suspicious microcalcifications without any symptoms or physical exam findings. Figure 84-2 shows an algorithm for diagnostic evaluation of breast abnormalities noted on physical exam or imaging. Final diagnosis rests on pathologic confirmation, which is generally carried out by image-guided core biopsy to confirm diagnosis, assess tumor grade and morphology, and carry out biomarker evaluation for expression of estrogen receptor (ER) and progesterone receptor (PR) and HER2 proteins and potentially HER2 gene amplification. Suspicious axillary lymph nodes should also be biopsied via image-guided techniques. It is important to image both breasts because up to 3% of women with newly diagnosed breast cancer have unsuspected contralateral disease. Evaluation of the breasts with MRI after a biopsy-proven diagnosis is controversial. On the one hand, MRI is more sensitive than radiologic mammography and will commonly detect previously unidentified disease. On the other hand, this observation may lead to additional surgery, including mastectomy, without obvious improvements in outcomes.
+
+Staging is a cornerstone for breast cancer management because it provides information about natural history and informs decisions about therapy. The traditional TNM (tumor-node-metastasis) staging system has evolved to consider molecular testing including biomarkers as above and certain genomic tests such as the Oncotype 21 gene assay. Staging may take place at time of diagnosis (c or clinical staging) or after surgery (p or pathologic staging) or after preoperative systemic therapy followed by surgery (designated with a “y” prefix). For most asymptomatic individuals presenting with early breast cancer, a careful history and physical exam will be sufficient, and testing can be limited to breast imaging and any testing needed to ensure a safe surgical procedure. Individuals who present with symptoms suggestive of metastatic disease or physical findings of more advanced disease (e.g., large [p. 635] tumor, skin changes, extensive regional adenopathy) should undergo radiologic imaging with computed tomography and radionuclide scanning to look for overt metastatic disease. Suspicious lesions should be biopsied whenever possible to confirm a diagnosis of metastatic breast cancer because of the implications for prognosis and selection of therapy. Less than 10% of patients present with de novo metastatic breast cancer.
+
+<!-- float -->
+[p. 635]
+
+![FIGURE 84-2](../../images/04-oncology-and-hematology/ch084_p0678_fig84-2.png)
+
+FIGURE 84-2 Evaluation and workup of breast lesions. For more extensive details, see https://www.nccn.org/professionals/physician_gls/pdf/breast-screening.pdf. (Mammographic images courtesy of Drs. Mark Helvie and Colleen Neal, Department of Radiology, Michigan Medicine. Photomicrographs courtesy of Dr. Celina Kleer, Department of Pathology, Michigan Medicine.)
+
+Description (added): none written. Open the picture to see the figure.
+<!-- /float -->
+
+Breast cancer staging is currently carried out according to the guidelines of the American Joint Committee on Cancer (AJCC) eighth edition. Conceptually, stages I and II represent early-stage disease, which is confined to breast and ipsilateral nodes, whereas stage III comprises locally advanced breast cancer and stage IV denotes de novo metastatic breast cancer, designated as M1 in the current staging system. Common sites for breast cancer metastasis include soft tissues, lung, bone, liver, and brain. One study suggested that M1 disease can be further divided into at least four subgroups with substantially different prognoses, based on sites and burden of disease as well as biological features. However, these findings have not yet been incorporated into the formal AJCC staging system. Outcomes are directly related to stage at presentation and vary by race and ethnicity in the United States, as shown in Table 84-1.

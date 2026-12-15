@@ -1,0 +1,15 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 372: Systemic Sclerosis (Scleroderma) and Related Disorders. Part 1 of 15. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+
+# 372 Systemic Sclerosis (Scleroderma) and Related Disorders
+
+[p. 2859]
+
+John Varga
+
+## DEFINITION AND CLASSIFICATION
+
+Systemic sclerosis (SSc) is an orphan disease of unknown etiology, complex pathogenesis, and variable clinical presentations. SSc follows a chronic and often progressive course and is associated with significant disability and mortality. Virtually every organ can be affected (Fig. 372-1).
+
+There is marked variability among SSc patients in patterns of skin involvement and organ complications, rates of disease progression, response to treatment, disease severity, and survival. The early stages of SSc may be associated with prominent inflammatory features such as edema, but over time, structural alterations in multiple vascular beds and visceral organ dysfunction due to fibrosis and atrophy progressively dominate the clinical picture. Classification criteria for the diagnosis of SSc (shown in Table 372-1) are >90% specific and sensitive, although they are intended to be used in clinical research rather than clinical practice.
+
+Although thickened and indurated skin (scleroderma) is the distinguishing hallmark of SSc, similar skin changes can also be seen in localized forms of scleroderma, along with a variety of metabolic, inherited, autoimmune, and iatrogenic conditions (Table 372-2). Patients with SSc can be broadly segregated into two major subsets defined by the pattern of skin involvement and associated with characteristic clinical and serologic features and natural history (Table 372-3). Patients with diffuse cutaneous SSc (dcSSc) have extensive skin induration, starting in the fingers (sclerodactyly) and ascending from distal to proximal limbs and the trunk. In these patients, progressive skin disease, interstitial lung disease (ILD), and less commonly acute renal involvement may develop relatively early. In contrast, in patients with limited cutaneous SSc (lcSSc), Raynaud’s phenomenon generally precedes sclerodactyly and other disease manifestations, sometimes by years. In these patients, skin involvement remains confined to the fingers, distal limbs, and face, while the trunk is spared. A subset of patients with lcSSc display a distinct constellation of findings (calcinosis cutis, Raynaud’s phenomenon, esophageal dysmotility, sclerodactyly, and telangiectasia), historically termed the CREST syndrome. In lcSSc, visceral organ involvement tends to follow a more insidious and occasionally benign course, while digital ischemic ulcers, pulmonary arterial hypertension (PAH), hypothyroidism, Sjogren’s symptoms, and primary biliary cirrhosis may occur as late complications. In some patients, Raynaud’s phenomenon and characteristic clinical and laboratory features of SSc occur in the absence of detectable skin thickening. This relatively benign disease subset has been termed SSc sine scleroderma.

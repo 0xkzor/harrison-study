@@ -1,0 +1,10 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 215: Arthropod-Borne and Rodent-Borne Virus Infections. Part 3 of 4. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch215_02_epidemiology.md -->
+
+## DIAGNOSIS
+
+[p. 1663]
+
+In patients with suspected viral infection, a history of mosquito bite(s) has little diagnostic significance, but a history of tick bite(s) is more useful. Patients infected with mammarenaviruses or orthohantaviruses sometimes report exposure to rodents. Although clinical signs and epidemiologic clues may enable presumptive etiologic diagnosis in epidemic settings, laboratory diagnosis is required in all cases. For most arthropod-borne and rodent-borne virus diseases, acute-phase serum samples (collected within 3 or 4 days of onset) have yielded isolates. Paired serum samples have been used to show rising antibody titers. Intensive efforts to develop rapid tests for viral hemorrhagic fevers (VHFs) have resulted in reliable antigen-detection enzyme-linked immunosorbent assays (ELISAs), IgM-capture ELISAs, and multiplex polymerase chain reaction (PCR) assays. These tests can provide a diagnosis based on a single serum sample within a few hours and are particularly useful for assessment of patients with severe disease. More sensitive reverse transcriptase PCR (RT-PCR) assays may yield diagnoses based on samples without detectable antigen and may also provide useful truly quantifiable genetic information about the etiologic agent.
+
+At diagnosis, patients with encephalitides generally are no longer viremic or antigenemic and usually do not have virions in cerebrospinal fluid (CSF). In this situation, either serologic detection of IgM or RT-PCR detection of viral nucleic acid may enable diagnosis. Increasingly, IgM-capture ELISAs are used for the simultaneous testing of serum and CSF. IgG ELISA or classic serology is useful in the evaluation of past exposure to viruses, many of which circulate in areas with minimal medical infrastructures and sometimes cause only mild or subclinical infections (and are not recognized).

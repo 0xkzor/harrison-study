@@ -1,0 +1,38 @@
+{
+ "chapter": "53",
+ "title": "Abdominal Swelling and Ascites",
+ "pdf_pages": [
+  369,
+  373
+ ],
+ "printed_pages": [
+  "326",
+  "330"
+ ],
+ "files": [
+  "ch53_01_abdominal-swelling.md",
+  "ch53_02_approach-to-the-patient.md",
+  "ch53_03_ascites.md",
+  "ch53_04_treatment.md"
+ ],
+ "words_pdf": 3856,
+ "words_book": 3856,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [],
+ "notes": [
+  "p. 327: display-type text kept as its own paragraph: 'Abdominal Swelling'",
+  "p. 327: text outside the normal layout kept as its own paragraph: 'HISTORY Determining the etiology of abdominal swelling begin'",
+  "p. 327: text outside the normal layout kept as its own paragraph: 'PHYSICAL EXAMINATION Physical examination should include an '",
+  "p. 329: display-type text kept as its own paragraph: 'Ascites'",
+  "p. 330: display-type text kept as its own paragraph: 'Section 7 Alterations in Renal and'",
+  "p. 330: display-type text kept as its own paragraph: 'Urinary Tract Function'"
+ ],
+ "joins": 70,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

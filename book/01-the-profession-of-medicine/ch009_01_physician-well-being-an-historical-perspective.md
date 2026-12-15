@@ -1,0 +1,19 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 9: Physician Well-Being. Part 1 of 4. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+
+# 9 Physician Well-Being
+
+[p. 52]
+
+Lisa M. Bellini, Vivek H. Murthy
+
+## PHYSICIAN WELL-BEING: AN HISTORICAL PERSPECTIVE
+
+The practice of medicine is often viewed as a calling and as a way of life. The term resident originated from Dr. William Osler in 1890, when he established the first full-time, live-in medical residency training program at Johns Hopkins Hospital in Baltimore, Maryland. There, residents lived in the administration building. With the duration of their training undefined, many stayed for years. Personal sacrifices came at the cost of professional expectations and norms of the time.
+
+The twentieth century ushered an era of standards and policies for medical education, and for the profession more broadly. In 1904, the American Medical Association (AMA) formed the Council for Medical Education (CME) to strengthen medical education training programs and policies. In 1910, the AMA supported an evaluation of the quality of these programs in the United States and Canada, which resulted in the Flexner Report, which called for the creation of a new model for medical education by recommending that medical schools enact higher admission and graduation standards and adhere strictly to the protocols of mainstream science in their teaching and research. There was no reference to physician well-being. The AMA’s CME supported the report, leading to the birth of the Federation of State Medical Boards in 1912, the American Board of Medical Specialties in 1933, the Licensing Commission of Medical Education (LCME) in 1972, and the Accreditation Council of Graduate Medical Education (ACGME) in 1981. Again, physician well-being was not prioritized in causes for reform. Through this time, residents worked long hours, with little sleep or days off for illness and time with their families. Most were expected to work 36 hours every other night, often exceeding 100 hours per week.
+
+Concerns mounted about the potential impact of fatigue on resident well-being and patient care; both were inevitably and inextricably linked. Yet, changes in policy were slow to follow. In 1975, New York City medical residents went on strike calling for fewer hours on duty. The tragic death of Libby Zion in 1984, following a misdiagnosis, was linked to medical resident fatigue and inadequate supervision. By 1989, New York became the first state to regulate resident duty hours. These regulations limited duty hours to an average of no more than 80 hours per week, with no more than 24 hours of continuous duty, and at least 24 hours free from clinical duties weekly. Subsequently, medical residents across the country petitioned the Occupational Safety and Health Administration in 2001 to nationally limit duty hours. The ACGME responded to concerns by 2003 with national standards limiting resident duty hours for all of its programs.
+
+In 2000, the Institute of Medicine (IOM) landmark report “To Err Is Human: Building a Safer Health System” shifted the discourse away from individual-level factors toward system-level changes needed to address alarming patient safety concerns. Efforts soon after accelerated to ensure patient safety and quality of care alongside physician well-being.
+
+Over the past 20 years, there has been an increasing focus on physician well-being with the introduction of wellness programs to promote self-care. Such programs have diffused into undergraduate medical education and biomedical training, but there are fewer standards governing physicians in independent practice. While individual-level stressors are important determinants of physician well-being, the most important drivers are the workplace systems in which students and residents learn and where physicians work.

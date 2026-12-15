@@ -1,0 +1,59 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 49: Diarrhea and Constipation. Part 8 of 9. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch049_07_constipation.md -->
+
+## APPROACH TO THE PATIENT
+
+[p. 312]
+
+<!-- float -->
+<!-- added: printed in display type outside the running text (p. 312) -->
+Constipation
+<!-- /float -->
+
+A careful history should explore the patient’s symptoms and confirm whether they are indeed constipated based on frequency (e.g., fewer than three bowel movements per week), consistency (lumpy/hard), excessive straining, prolonged defecation time, or need to support the perineum or digitate the anorectum to facilitate stool evacuation. These latter items identified in the history suggest the presence of a rectal evacuation disorder. In the vast majority of cases (probably >90%), there is no underlying cause (e.g., cancer, depression, or hypothyroidism), and constipation responds to ample hydration, exercise, and supplementation of dietary fiber (15–25 g/d). A good diet and medication history and attention to psychosocial issues are key. Physical examination and, particularly, rectal examination are mandatory and should exclude fecal impaction and most of the important diseases that present with constipation and possibly indicate features suggesting an evacuation disorder (e.g., high anal sphincter tone, failure of perineal descent, or paradoxical puborectalis contraction or puborectalis tenderness during straining to simulate stool evacuation).
+
+The presence of weight loss, rectal bleeding, or anemia with constipation mandates either flexible sigmoidoscopy plus barium enema or colonoscopy alone, to exclude structural diseases such as colorectal cancer (CRC) or strictures; however, screening should start earlier in patients with a known or suspected predisposing hereditary CRC syndrome and/or a family history of CRC. Colonoscopy alone is most cost-effective in this setting because it provides an opportunity to biopsy mucosal lesions, perform polypectomy, or dilate strictures. Barium enema has advantages over colonoscopy in the patient with isolated constipation because it is less costly and identifies colonic dilation and all significant mucosal lesions or strictures that are likely to present with constipation. Melanosis coli, or pigmentation of the colon mucosa, indicates the use of anthraquinone laxatives such as cascara or senna. An unexpected [p. 313] disorder such as megacolon or cathartic colon may also be detected by colonic radiographs. Measurement of serum calcium, potassium, and thyroid-stimulating hormone levels will identify rare patients with metabolic disorders.
+
+<!-- float -->
+[p. 313]
+
+![FIGURE 49-5](../../images/02-cardinal-manifestations-and-presentation-of-diseas/ch049_p0356_fig49-5.png)
+
+FIGURE 49-5 Algorithm for the management of constipation. abd, abdominal; Rx, treatment.
+
+Description (added): none written. Open the picture to see the figure.
+<!-- /float -->
+
+Patients with more troublesome constipation may not respond to fiber alone and may be helped by a bowel-training regimen, which involves taking an osmotic laxative (e.g., polyethylene glycol magnesium salts, lactulose, sorbitol) and evacuating with enema or suppository (e.g., glycerin or bisacodyl) as needed. After breakfast, a distraction-free 15–20 min on the toilet without straining is encouraged. The use of squat position may help. Excessive straining may lead to development of hemorrhoids and, if there is weakness of the pelvic floor or injury to the pudendal nerve, may result in obstructed defecation from descending perineum syndrome several years later. Those few who do not benefit from the simple measures delineated above or require long-term treatment or fail to respond to potent laxatives should undergo further investigation (Fig. 49-5). Novel agents that induce secretion (e.g., lubiprostone, a chloride channel activator, or linaclotide or plecanatide, both guanylate cyclase C agonists that activate chloride secretion, or tenapanor, an NHE3 inhibitor) are also available.
+
+### INVESTIGATION OF SEVERE CONSTIPATION
+
+A small minority (probably <5%) of patients have severe or “intractable” constipation; at least 25% (of patients seen in gastroenterology clinics) have evacuation disorders. These are the patients most likely to require evaluation by gastroenterologists or in referral centers. Further observation of the patient may occasionally reveal a previously unrecognized cause, such as an evacuation disorder, laxative abuse, malingering, or psychological disorder. In these patients, evaluations of the physiologic function of the colon and pelvic floor and of psychological status aid in the rational choice of treatment. Even among these highly selected patients with severe constipation, a cause can be identified in only about one-third of tertiary referral patients, with the others being diagnosed with normal transit constipation. Since evacuation disorders also retard colonic transit through the left colon or the entire colon, anorectal and pelvic floor testing should precede transit measurements if there is clinical suspicion of an evacuation disorder. If an evacuation disorder is identified on testing, colonic transit may be unnecessary.
+
+#### Measurement of Colonic Transit
+
+Radiopaque marker transit tests are easy, repeatable, generally safe, inexpensive, reliable, and highly applicable in evaluating constipated patients in clinical practice. Several validated methods are very simple. For example, radiopaque markers are ingested; an abdominal flat film taken 5 days later should indicate passage of 80% of the markers out of the colon without the use of laxatives or enemas. This test does not provide useful information about the transit profile of the stomach and small bowel. An alternative approach involves ingestion of 24 radiopaque markers on 3 successive days and an abdominal radiograph on the fourth day. The number of markers counted in the radiograph is an estimate of the colonic transit in hours. The collection of gas in the rectum between the level of the ischial spines and the lower border of the sacroiliac joints may suggest the presence of a rectal evacuation disorder as the cause of constipation.
+
+Radioscintigraphy has been used to noninvasively characterize normal, accelerated, or delayed colonic function over 24–72 h with low radiation exposure. These approaches simultaneously assess gastric, small bowel (which may be important in ~20% of patients with delayed colonic transit because they reflect a more generalized GI motility disorder), and colonic transit. The disadvantages are the greater cost and the need for specific materials prepared in a nuclear medicine laboratory. Newer approaches consisting of extracorporeal detector plate, ingestible electromagnetic capsules, and analysis software are becoming available and may obviate need for approaches involving radiation.
+
+#### Anorectal and Pelvic Floor Tests
+
+Pelvic floor dysfunction is suggested by the inability to completely evacuate the rectum, a feeling of persistent rectal fullness, rectal pain, the need to extract stool from the rectum digitally, application of pressure on the posterior wall of the vagina (suggestive of anterior rectocele), support of the perineum during straining, and excessive straining. These significant symptoms contrast with simple sense of incomplete rectal evacuation, which is common in IBS.
+
+Formal psychological evaluation may identify eating disorders including ARFID (avoidant/restrictive food intake disorder), “control issues,” depression, or posttraumatic stress disorders that may respond to cognitive or other intervention and may be important in restoring quality of life to patients who might present with chronic constipation.
+
+A simple clinical test in the office to document a nonrelaxing puborectalis muscle is to have the patient strain to expel the index finger during a digital rectal examination. Motion of the puborectalis posteriorly with descent during straining indicates proper coordination of the pelvic floor muscles. Motion anteriorly with paradoxical puborectalis contraction or limited perineal descent (<1.5 cm) during simulated evacuation indicates pelvic floor dysfunction.
+
+Measurement of perineal descent is relatively easy to gauge clinically by placing the patient in the left decubitus position and watching the perineum to detect inadequate descent (<1.5 cm, a sign of pelvic floor dysfunction) or perineal ballooning during straining relative to bony landmarks (>4 cm, suggesting excessive perineal descent).
+
+A useful overall test of evacuation is the balloon expulsion test. A balloon-tipped urinary catheter is placed and inflated with 50 mL of water. Normally, a patient can expel it while seated on a toilet or in the left lateral decubitus position. In the lateral position, the weight needed to facilitate expulsion of the balloon is determined; normally, expulsion occurs unaided within 1 min.
+
+Anorectal manometry, when used in the evaluation of patients with severe constipation, may find an excessively high resting (>80 mmHg) or squeeze anal sphincter tone, suggesting anismus (anal sphincter spasm). The rectoanal pressure difference along with a balloon expulsion time >60 s is consistently identified as the most useful indicators of evacuation disorders. This test also identifies rare syndromes, such as Hirschsprung’s disease, by absence of the rectoanal inhibitory reflex (RAIR). However, the RAIR may be absent in patients with enlarged rectum due to prolonged retention of stool.
+
+[p. 314] Defecography (a dynamic barium enema including lateral views obtained during barium expulsion or a magnetic resonance defecogram) measures changes in rectoanal angle, degree of pelvic floor relaxation and perineal descent, as well as anatomic defects of the rectum such as internal mucosal prolapse, intussusception, and enteroceles or rectoceles. Surgically remediable conditions are identified in only a few patients with severe, whole-thickness intussusception or extremely large rectocele that fills preferentially during attempts at defecation instead of expulsion through the anus. Magnetic resonance defecography provides more information about the structure of the pelvic floor, distal colorectum, and anal sphincters and some information about the function during defecatory effort; however, it is performed in supine rather than seated position.
+
+Neurologic testing (electromyography) is rarely performed in the evaluation of patients with constipation. The absence of neurologic signs in the lower extremities suggests that any documented denervation of the puborectalis results from pelvic (e.g., obstetric) injury or from stretching of the pudendal nerve by chronic, long-standing straining. Constipation is common among patients with spinal cord injuries, neurologic diseases such as Parkinson’s disease, multiple sclerosis, and diabetic neuropathy.
+
+Spinal-evoked responses during electrical rectal stimulation or stimulation of external anal sphincter contraction by applying magnetic stimulation over the lumbosacral cord identify patients with limited sacral neuropathies with sufficient residual nerve conduction to attempt biofeedback training.
+
+In summary, a balloon expulsion test is an important component of anorectal manometry as screening tests for anorectal dysfunction. An anatomic evaluation of the rectum or anal sphincters is rarely required when evaluating patients in whom obstructed defecation is suspected. Indications for anatomic evaluation are symptoms of rectal mucosal prolapse, pressure of the posterior wall of the vagina to facilitate defecation (suggestive of anterior rectocele), or prior pelvic surgery that may be complicated by enterocele.

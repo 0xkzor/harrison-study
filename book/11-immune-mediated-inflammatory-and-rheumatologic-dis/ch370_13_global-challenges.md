@@ -1,0 +1,10 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 370: Rheumatoid Arthritis. Part 13 of 14. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch370_12_approach-to-the-patient.md -->
+
+## GLOBAL CHALLENGES
+
+[p. 2853]
+
+Developing countries are finding an increase in the incidence of noncommunicable, chronic diseases such as diabetes, cardiovascular disease, and RA in the face of ongoing poverty, rampant infectious disease, and poor access to modern health care facilities. In these areas, patients tend to have a greater delay in diagnosis and limited access to specialists and, thus, greater disease activity and disability at presentation. In addition, infection risk remains a significant issue for the treatment of RA in developing countries because of the immunosuppression associated with the use of glucocorticoids and most DMARDs. For example, in some developing countries, patients undergoing treatment for RA have a substantial increase in the incidence of tuberculosis, which demands the implementation of far more comprehensive screening practices and liberal use of isoniazid prophylaxis than in developed countries. The increased prevalence of hepatitis B and C, as well as human immunodeficiency virus (HIV), in these developing countries also poses challenges. Reactivation of viral hepatitis has been observed in association with some of the DMARDs, such as rituximab. Also, reduced access to antiretroviral therapy may limit the control of HIV infection and therefore the choice of DMARD therapies.
+
+Despite these challenges, one should attempt to initiate early treatment of RA in the developing countries with the resources at hand. Hydroxychloroquine, sulfasalazine, and methotrexate are all reasonably accessible throughout the world where they can be used as both monotherapy and in combination with other drugs. The availability of biological agents is increasing in the developed countries as well as in other areas around the world, although their use is limited by high cost; national protocols restrict their use, and concerns remain about the risk for opportunistic infections.

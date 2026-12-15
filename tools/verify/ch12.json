@@ -1,0 +1,33 @@
+{
+ "chapter": "12",
+ "title": "Ethical Issues in Clinical Medicine",
+ "pdf_pages": [
+  113,
+  117
+ ],
+ "printed_pages": [
+  "70",
+  "74"
+ ],
+ "files": [
+  "ch12_01_approaches-to-ethical-problems.md",
+  "ch12_02_ethically-complex-professional-issues-for-physicians.md",
+  "ch12_03_conflicts-of-interest.md",
+  "ch12_04_ethical-issues-in-clinical-research.md",
+  "ch12_05_emerging-technologies.md",
+  "ch12_06_global-considerations.md"
+ ],
+ "words_pdf": 5374,
+ "words_book": 5374,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [],
+ "notes": [],
+ "joins": 73,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

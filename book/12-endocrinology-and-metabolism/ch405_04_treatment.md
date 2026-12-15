@@ -1,0 +1,17 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 405: Menstrual Disorders and Pelvic Pain. Part 4 of 8. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch405_03_treatment.md -->
+
+## TREATMENT
+
+[p. 3135]
+
+<!-- float -->
+<!-- added: printed in display type outside the running text (p. 3135) -->
+Polycystic Ovary Syndrome
+<!-- /float -->
+
+The first-line treatment of women with PCOS not attempting pregnancy is combined hormonal contraceptives to regulate menstrual cycles and decrease serum androgens by increasing sex hormone–binding globulin levels. Although serum androgens decrease by 2–3 months after initiating hormonal therapy, it may take longer to observe the beneficial effects on hirsutism and acne. Patients should be prescribed hormonal contraceptives containing the lowest effective dose of estrogen, either in a cyclic or continuous manner. If there is an inadequate response to hormonal contraceptives after 6 months for management of hyperandrogenic symptoms, antiandrogens, such as spironolactone and flutamide, can be considered (Chap. 406). Endometrial protection can also be achieved with the use of progestins (medroxyprogesterone acetate,10 mg, or Prometrium [progesterone], 200 mg daily for 10–14 days at least every 3 months, or a levonorgestrel intrauterine device [IUD]). All women with PCOS should be screened for obesity, hypertension, glycemic control, depression, and anxiety at the time of diagnosis and then at regular intervals. Overweight and obese women should also have a fasting lipid profile at the time of diagnosis. Lifestyle management should be recommended in all women with PCOS, and metformin should be considered for prevention of cardiometabolic risk factors in those with overweight and obesity (Chap. 420). Women with PCOS are at an increased risk of early miscarriage, gestational diabetes, gestational hypertension, preeclampsia, and preterm birth. Lifestyle management and prepregnancy counseling should be offered prior to attempting pregnancy (Chap. 408). Letrozole, an aromatase inhibitor, is the first-line treatment for ovulation induction followed by clomiphene citrate, a selective estrogen response modulator, with or without metformin. Injectable gonadotropins can be used judiciously by experienced practitioners to induce monofollicular growth as PCOS increases the risk of hyperstimulation. Metformin can be used as an adjunct with diet and exercise for obese women with PCOS or for treatment of diabetes or impaired glucose tolerance, as in non-PCOS patients. However, metformin alone is not recommended for endometrial protection or treatment of hyperandrogenic symptoms, infertility, pregnancy loss, or prevention of gestational diabetes.
+
+### PELVIC PAIN
+
+The mechanisms that cause pelvic pain are similar to those that cause abdominal pain (Chap. 16) and include inflammation of the parietal peritoneum, obstruction of hollow viscera, vascular disturbances, and pain originating in the abdominal wall. Pelvic pain may reflect pelvic disease per se but also may reflect extrapelvic disorders that refer pain to the pelvis. In up to 60% of cases, pelvic pain can be attributed to gastrointestinal problems, including appendicitis, cholecystitis, infections, intestinal obstruction, diverticulitis, and inflammatory bowel disease. Urinary tract and musculoskeletal disorders are also common causes of pelvic pain.

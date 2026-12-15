@@ -1,0 +1,10 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 76: Cancer Genetics. Part 8 of 12. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch076_07_chromosomal-instability-in-solid-tumors.md -->
+
+## TUMOR-SUPPRESSOR GENE INACTIVATION IN CANCER
+
+[p. 522]
+
+The normal role of tumor-suppressor genes is to restrain cell growth, and the function of these genes is inactivated in cancer. The three major types of somatic lesions observed in tumor-suppressor genes during tumor development are point mutations, small insertions and/or deletions known as indels, and large deletions. Point mutations or indels in the coding region of tumor-suppressor genes will frequently lead to truncated protein products or allele-specific loss of RNA expression by the process of nonsense-mediated decay. Unlike the highly recurrent point mutations that are found in critical positions of activated oncogenes, known as mutational hotspots, the point mutations that cause tumor-suppressor gene inactivation tend to be distributed throughout the open reading frame. Large deletions lead to the loss of a functional product and sometimes encompass the entire gene or even the entire chromosome arm, leading to loss of heterozygosity (LOH) in the tumor DNA compared to the corresponding normal tissue DNA (Fig. 76-4). Mapping regions of LOH was a useful approach in the positional cloning of many tumor-suppressor genes. The rate of LOH is increased in the presence of chromosomal instability, a relationship that would explain the selective forces leading to the high prevalence of aneuploidy in late-stage cancers.
+
+Gene silencing, an epigenetic change that leads to the loss of gene expression, occurs in conjunction with hypermethylation of the promoter and histone deacetylation, and is another mechanism of tumor-suppressor gene inactivation. An epigenetic modification refers to a covalent modification of chromatin, heritable by cell progeny that may involve DNA but does not involve a change in the DNA sequence.

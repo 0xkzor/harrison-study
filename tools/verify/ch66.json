@@ -1,0 +1,101 @@
+{
+ "chapter": "66",
+ "title": "Anemia and Polycythemia",
+ "pdf_pages": [
+  486,
+  495
+ ],
+ "printed_pages": [
+  "443",
+  "452"
+ ],
+ "files": [
+  "ch66_01_normal-red-cell-production.md",
+  "ch66_02_approach-to-the-diagnosis-of-anemia.md",
+  "ch66_03_treatment.md",
+  "ch66_04_polycythemia.md",
+  "ch66_05_approach-to-the-patient.md"
+ ],
+ "words_pdf": 6952,
+ "words_book": 6952,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "66-1",
+   "pdf_page": 488,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 4,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch66_table66-1.md",
+   "image": "images/ch66_p0488_table66-1.png",
+   "verified": true
+  },
+  {
+   "label": "66-2",
+   "pdf_page": 488,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 8,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch66_table66-2.md",
+   "image": "images/ch66_p0488_table66-2.png",
+   "verified": true
+  },
+  {
+   "label": "66-3",
+   "pdf_page": 490,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 9,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch66_table66-3.md",
+   "image": "images/ch66_p0490_table66-3.png",
+   "verified": true
+  },
+  {
+   "label": "66-4",
+   "pdf_page": 492,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 60,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch66_table66-4.md",
+   "image": "images/ch66_p0492_table66-4.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "TABLE 66-4 (p. 449) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 450: display-type text kept as its own paragraph: 'Anemia'",
+  "p. 452: display-type text kept as its own paragraph: 'Polycythemia'"
+ ],
+ "joins": 63,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

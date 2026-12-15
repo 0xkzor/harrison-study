@@ -1,0 +1,20 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 327: Polycystic Kidney Disease and Other Inherited Disorders of Tubule Growth and Development. Part 6 of 11. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch327_05_other-inherited-diseases-of-tubule-growth-and-development.md -->
+
+## NEPHRONOPHTHISIS
+
+[p. 2435]
+
+A large and growing number of genetically distinct but related sets of autosomal recessive disorders are referred to as nephronophthises, or nephronophthisis-related ciliopathies. These entities should not be confused with the adult-onset autosomal dominant MCKD discussed above, despite the often-confusing nomenclature seen in older medical literature. Each of the individual forms of nephronophthisis is quite rare, but together this category constitutes the most common inherited childhood form of kidney failure requiring kidney replacement therapy. Most individuals with nephronophthisis develop end-stage kidney disease.
+
+Like ADPKD and ARPKD, the various genetically heterogeneous entities that fall under the category of nephronophthisis (NPHP) are disorders of ciliary function. Mutations in >90 genes have been identified that lead to NPHP under an autosomal recessive pattern of inheritance. Some of these gene defects cause limited kidney disease, while many cause ciliopathies characterized by multiple organ involvement. The various forms of NPHP share common features, including tubulointerstitial fibrosis, corticomedullary cysts, and progressive CKD, leading to renal failure. Proteinuria is absent or mild, and the urine sediment is not active.
+
+NPHP is often divided into infantile, juvenile, and adolescent forms. The juvenile form is the most frequent, and usually caused by mutations in the NPHP2 gene. The infantile form, usually caused by NPHP2 mutations, is associated with end-stage kidney failure in early childhood. Patients with the adolescent form of NPHP typically develop end-stage kidney failure in early adulthood. Hypertension, if present, tends to be a late finding in the course of the NPHPs. The products of the NPHP genes are referred to as nephrocystins. NPHP1 through NPHP20 have been reported; some are referred to by other names as well.
+
+NPHP can present as an isolated finding or be part of several multiorgan syndromes. Neurologic abnormalities are present in a significant number of patients. Bone and liver abnormalities are seen in some NPHP patients. Senior-Loken syndrome is defined by the presence of NPHP with retinitis pigmentosa. Joubert syndrome is defined by multiple neurologic findings, including hypoplasia of the cerebellar vermis. Some forms of this genetically heterogeneous syndrome include NPHP as a component.
+
+The multisystem disease Bardet-Biedl syndrome (BBS) is a subset of the ciliopathies. BBS is defined clinically by a spectrum of features, including truncal obesity, cognitive impairment, retinal dystrophy, polydactyly, developmental urogenital abnormalities, and kidney cysts. The kidney phenotype is NPHP-like, with small cysts deriving from the tubules, tubulointerstitial and often secondary glomerular disease, and urine concentrating defects. To date, 26 BBS genes have been identified. BBS follows autosomal recessive inheritance.
+
+The multiple genes and gene products (nephrocystins) that are responsible for NPHP are expressed in cilia, basal bodies, and the centrosomes of kidney tubule cells. It has been hypothesized that all of the NPHP gene defects lead to a clinical phenotype by interfering with the regulation of PCP.
+
+There are no specific clinical tests that define NPHP. Genetic diagnosis has become fairly straightforward due to new DNA sequencing technologies and should be pursued as part of the diagnostic workup. There are no specific therapies for NPHP. Rather, therapy is aimed at treating signs of these diseases as well as those systemic abnormalities [p. 2436] seen with all CKDs. Chronic dialysis or kidney transplantation is eventually required for most NPHP-affected individuals.

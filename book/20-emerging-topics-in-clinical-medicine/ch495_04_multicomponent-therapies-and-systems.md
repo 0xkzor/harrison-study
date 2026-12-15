@@ -1,0 +1,28 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 495: Complementary and Integrative Therapies and Practices. Part 4 of 7. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch495_03_categories-of-complementary-and-integrative-health-therapies.md -->
+
+## MULTICOMPONENT THERAPIES AND SYSTEMS
+
+[p. 3928]
+
+Multicomponent approaches to health comprise two or more interventions such as lifestyle changes, physical rehabilitation, psychotherapy complementary health practices, and conventional medicine in various combinations, with an emphasis on whole person health. Complementary health therapies and practices are often multicomponent in nature, both in traditional health systems (e.g., traditional Chinese medicine, naturopathy) and in modern integrative practice. The U.S. Veterans Health Administration uses a multicomponent model of pain care that emphasizes nonpharmacologic methods, both conventional (e.g., physical therapy, CBT) and complementary (e.g., yoga, acupuncture), and may also include nutrition consultations. Several medical systems, such as chiropractic, osteopathy, naturopathy, and homeopathy, that arose in the late nineteenth century continue to be practiced today. Osteopathic medicine is mostly integrated into conventional medicine, with the addition of specific osteopathic musculoskeletal manipulation techniques. While homeopathy and naturopathy have remained largely separate from mainstream medicine, chiropractic care is increasingly available in some conventional care settings. A number of multicomponent systems, often called “whole health” systems, such as traditional Chinese medicine, Ayurveda, and homeopathy, use a diagnostic and therapeutic framework that is different from that of conventional medicine, which has posed additional challenges to their rigorous investigation.
+
+#### Naturopathy
+
+Naturopathy, or naturopathic medicine, is a multicomponent therapeutic system based on philosophical principles that guide practice. Naturopaths prescribe conventional and unconventional diagnostic tests and medications, with an emphasis on relatively low doses of drugs, herbal medicines, healthy diet, and exercise.
+
+#### Chiropractic
+
+The practice of chiropractic care, founded by David Palmer in 1895, is the most widespread practitioner-based complementary health practice in the United States. Although the scope of practice varies widely, chiropractic practice emphasizes manual therapies for treatment of musculoskeletal complaints.
+
+#### Osteopathic Medicine
+
+Founded in 1892 by the physician Andrew Taylor Still, osteopathic medicine was originally based on the belief that manipulation of soft tissue and bone can correct a wide range of diseases of the musculoskeletal and other organ systems. Over the ensuing century, the osteopathic profession has welcomed increasing integration with conventional medicine. Today, the postgraduate training, practice, credentialing, and licensure of osteopathic physicians are virtually indistinguishable from those of allopathic physicians. Osteopathic medical schools, however, include training in manual therapies, particularly spinal manipulation, as well as diagnostic methods based on palpation of musculoskeletal tissues that are not part of conventional medical education.
+
+#### Homeopathy
+
+The theoretical framework of homeopathy is based on two unconventional principles: “like cures like,” the notion that a disease can be cured by a substance that produces similar symptoms in healthy people; and the “law of minimum dose,” the notion that the lower the dose of the medication, the greater its effectiveness. Although the current lack of biologic underpinning for these principles has seriously limited the rationale for their use, the diagnostic framework of homeopathy could be the source of new insights that could be explored. As previously discussed, the regulatory framework for homeopathic remedies differs from that for dietary supplements, in that homeopathic products are regulated as drugs under the Federal Food, Drug, and Cosmetic Act and are subject to the same requirements related to approval, adulteration, and misbranding as other drug products. There are currently no homeopathic products approved by the FDA. Homeopathic remedies are widely available and commonly recommended by naturopathic physicians, chiropractors, and other licensed and unlicensed practitioners.
+
+#### Challenges of Clinical Research on Multicomponent Therapies and Systems
+
+Classic randomized controlled trial (RCT) designs may not be well suited for research on multicomponent complementary interventions and systems such as naturopathy and Ayurvedic medicine. The dynamic relationships among an array of factors that affect health and well-being is inherent to the philosophy of these systems of care and poses methodologic challenges to the effective application of conventional RCT design. Pragmatic comparative effectiveness designs with “usual care” comparators are widely used to study these types of interventions, and trials may need to take into account the individualization of interventions and the underlying theories of these multicomponent systems. Thus, a key component of research on multicomponent therapeutic systems is the development of validated and reproducible “manualized” treatment protocols allowing for some flexibility and individual patient care. Pragmatic studies that compare multicomponent treatments with usual care cannot determine which treatment components are responsible for benefits, but other kinds of translational studies can address this issue.

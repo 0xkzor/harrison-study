@@ -1,0 +1,45 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 276: Mitral Valve Prolapse. Part 1 of 3. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+
+# 276 Mitral Valve Prolapse
+
+[p. 2057]
+
+Patrick T. O’Gara, Joseph Loscalzo
+
+The role of the physical examination in the evaluation of patients with valvular heart disease is also considered in Chaps. 44 and 246; of electrocardiography (ECG) in Chap. 247; of echocardiography and other noninvasive imaging techniques in Chap. 241; and of cardiac catheterization and angiography in Chap. 249.
+
+## MITRAL VALVE PROLAPSE
+
+Mitral valve prolapse (MVP), also variously termed the systolic click-murmur syndrome, Barlow’s syndrome (Fig. 276-1), floppy-valve syndrome, and billowing mitral leaflet syndrome, is a relatively common but highly variable clinical syndrome resulting from diverse pathologic mechanisms affecting the mitral valve apparatus. Among these are excessive or redundant mitral leaflet tissue, which is commonly associated with myxomatous degeneration and greatly increased concentrations of certain glycosaminoglycans. MVP is the most common abnormality leading to primary mitral regurgitation (MR) and mitral valve repair surgery (see Chap. 275).
+
+In most patients with MVP, the cause is unknown, but in some, it appears to be genetically determined. A reduction in the production of type III collagen has been implicated, and electron microscopy has revealed fragmentation of collagen fibrils. A meta-analysis of six [p. 2058] genome-wide association studies and 4884 MVP cases identified 14 genetic loci associated with MVP. Candidate genes included LMCD1, SPTBN1, LTBP2, TGFB2, NMB, and ALPK3. A polygenic risk score improved the performance of a clinical risk prediction model for the development of MVP, although overall performance was modest. Other work has identified genetic associations with LMNA, FLNC, and FLNA, which are often expressed as cardiomyopathies.
+
+<!-- float -->
+[p. 2057]
+
+![FIGURE 276-1](../../images/06-disorders-of-the-cardiovascular-system/ch276_p2100_fig276-1.png)
+
+FIGURE 276-1 Mitral valve prolapse. Myxomatous thickening and prolapse of the mitral valve can occur in isolation in 2–3% of the general population or may be associated with heritable connective tissue disorders, such as Marfan syndrome. Myxomatous degeneration of the valve predisposes to severe regurgitation and chordal rupture and is a frequent indication for mitral valve repair or replacement. Prolapse can affect one or both leaflets, to varying degrees. A. Three-dimensional transesophageal echocardiogram showing a myxomatous mitral valve from the left atrial en face aspect. There is billowing and prolapse of the entire middle scallop of the posterior leaflet (asterisk). (Figure courtesy of Douglas C. Shook, MD, Department of Anesthesiology, Perioperative and Pain Medicine, Brigham and Women’s Hospital.) B. The posterior leaflet of the mitral valve demonstrates marked prolapse and hooding in all segments and severe redundancy in this postmortem photograph taken from the vantage point of the left atrium. C. Opening the left heart reveals prominent mitral leaflet hooding (arrows). The chordae are focally thickened but are not fused as would be the case in rheumatic valve disease. (Used with permission from JC Wu, RF Padera: Clinicopathologic correlates, in Atlas of Echocardiography, 2nd ed, SD Solomon [ed], E Braunwald [series ed]. Philadelphia, Current Medicine Group LLC, 2008. p 363.)
+
+Description (added): none written. Open the picture to see the figure.
+<!-- /float -->
+
+[p. 2058]
+
+MVP is a frequent finding in patients with heritable disorders of connective tissue, including Marfan syndrome (Chap. 425), osteogenesis imperfecta, and Ehlers-Danlos syndrome. MVP may be associated with thoracic skeletal deformities similar to but not as severe as those in Marfan syndrome, such as a high-arched palate and alterations of the chest and thoracic spine, including kyphosis and the so-called straight back syndrome. Other associated features can include a history of inguinal hernias, joint dislocations, meniscal tears, and easy bruisability.
+
+In most patients with MVP, myxomatous degeneration is confined to the mitral valve, although the tricuspid and aortic valves may also be affected. Prolapse can affect one or both leaflets. The posterior mitral leaflet is usually more affected than the anterior, and the mitral valve annulus is often dilated. In many patients, elongated, redundant, or ruptured chordae tendineae cause or contribute to the regurgitation.
+
+MVP also may occur rarely as a sequel to acute rheumatic fever, in ischemic heart disease, and in various cardiomyopathies (see above), as well as in 20% of patients with ostium secundum atrial septal defect.
+
+MVP may lead to excessive stress on the papillary muscles, leading to localized ischemia, infarction, and replacement fibrosis. The latter, which may be a nidus for ventricular arrhythmias, may be visible on cardiac magnetic resonance imaging as late gadolinium enhancement and occurs in the absence of coronary artery disease. Rupture of chordae tendineae and progressive annular dilation and calcification contribute to valvular regurgitation, which then places more stress on the diseased mitral valve apparatus, thereby creating a vicious cycle.
+
+### CLINICAL FEATURES
+
+MVP is more common in women than men and occurs most frequently between the ages of 15 and 30 years; the clinical course is most often benign. MVP may also be observed in older (>50 years) patients, often men, in whom MR is often more severe because of chordal rupture and requires surgical treatment. There is an increased familial incidence for some patients, suggesting an autosomal dominant form of inheritance with incomplete penetrance. MVP varies in its clinical expression, ranging from only a systolic click and murmur with mild prolapse of the posterior leaflet to severe MR due to chordal rupture and leaflet flail. The degree of myxomatous change of the leaflets can also vary widely. In many patients, the condition progresses over years or decades; in others, it worsens rapidly as a result of chordal rupture or endocarditis.
+
+Most patients are asymptomatic and remain so for their entire lives. However, in North America, MVP is now the most common cause of isolated severe MR requiring surgical treatment. Arrhythmias, most commonly ventricular premature contractions and paroxysmal supraventricular and ventricular tachycardia, as well as atrial fibrillation (AF), have been reported and may cause palpitations, light-headedness, and syncope. Sudden death is a very rare complication and occurs most often in patients with severe MR and depressed left ventricle (LV) systolic function, although it can occur in individuals with normal LV size and function. A small subset of MVP patients with high-grade ventricular ectopy has been identified with phenotypic features including electrocardiographic inferior-apical T-wave abnormalities, high-density premature ventricular complexes at rest, mitral annular disjunction (defined as abnormal atrial displacement of the mitral valve leaflet hinge point), and papillary muscle fibrosis on cardiac magnetic resonance imaging (see above). In addition, there may be an excess risk of sudden death among patients with a flail leaflet. Most of these patients have severe MR. Many patients with MVP have chest pain that can be difficult to evaluate; it is often substernal, prolonged, and not related to exertion, but may rarely resemble angina pectoris. Transient cerebral ischemic attacks secondary to emboli from the mitral valve due to endothelial disruption have been reported. Infective endocarditis may occur in patients with MR and/or leaflet thickening.
+
+#### Auscultation
+
+A frequent finding is the mid- or late (nonejection) systolic click, which occurs 0.14 s or more after S<sub>1</sub> and is thought to be generated by the sudden tensing of slack, elongated chordae tendineae or by the prolapsing mitral leaflet when it reaches its maximal excursion. Systolic clicks may be multiple and may be followed by a high-pitched, mid-late systolic crescendo–decrescendo murmur, which occasionally is “whooping” or “honking” and is heard best at the apex. Radiation of the murmur will depend on the involved leaflet. With posterior leaflet prolapse, the jet of MR is directed anteriorly and the murmur will radiate to the base of the heart. With anterior leaflet involvement, the jet of MR is directed posteriorly and the murmur will radiate to the axilla and back. The click and murmur occur earlier with standing, during the strain phase of the Valsalva maneuver and with any intervention that decreases LV volume (preload), exaggerating the propensity of the leaflet to prolapse. Conversely, squatting and isometric exercises, which increase LV volume, diminish MVP; the click-murmur complex is delayed, moves away from S<sub>1</sub>, and may even disappear. Some patients have a mid-systolic click without a murmur; others have a murmur without a click. Still others have both sounds at different times.

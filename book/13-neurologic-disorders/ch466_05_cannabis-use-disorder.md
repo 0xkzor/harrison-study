@@ -1,0 +1,16 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 466: Cannabis and Cannabis Use Disorder. Part 5 of 7. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch466_04_harmful-effects.md -->
+
+## CANNABIS USE DISORDER
+
+[p. 3687]
+
+Repeated cannabis use, especially during adolescence, can result in cannabis use disorder (CUD), which the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, defines as “a problematic pattern of cannabis use leading to clinically significant impairment or distress.” The diagnostic criteria for a use disorder include drug craving, tolerance to effects, a withdrawal syndrome, and failure to fulfill role obligations due to recurrent use and drug seeking. The risk of CUD increases with earlier age of initiation, frequency of use, and exposure to cannabis with high THC content. Several studies have found a broad reduction in cannabinoid receptors in the brains of people who use cannabis when compared to control participants who do not use cannabis, but receptor density recovers rapidly, returning to values similar to those of control participants within 28 days of abstinence. In people who use  cannabis regularly, abstinence results in a withdrawal syndrome that peaks within 1–3 days of drug discontinuation and manifests as anxiety, restlessness, insomnia, depression, and reduced appetite. Many of these symptoms resolve within approximately 2 weeks of discontinuation. Insomnia often persists longer and may contribute to relapse, although the degree to which this represents withdrawal rather than cannabis use to self-medicate disordered sleep is unclear.
+
+### PREVENTION
+
+Preventing cannabis use during adolescence reduces the risk for CUD and the risk of other substance use disorders. There are several evidence-based prevention strategies focused on children and adolescents that have shown benefits in decreasing cannabis use during adolescence or in delaying its age of initiation. Such prevention interventions can target the individual (e.g., Keepin’ It Real, Life Skills, InShape), the family (e.g., Brief Strategic Family Therapy, Coping Power Program [CPP], Familia Adelante), or the community (e.g., The Abecedarian Project, Midwestern Prevention Project, Caring School Community). School-based prevention programs are the most widely implemented. Evidence from randomized controlled trials, prospective cohort trials, and longitudinal studies all demonstrate that comprehensive interventions that include antidrug information with refusal skills, self-management skills, and social skills training provide the most effective approaches for long-term reduction of cannabis (and alcohol) use in adolescents.
+
+### TREATMENT
+
+The treatment of CUD involves tapering cannabis use and providing psychosocial support to alleviate withdrawal symptoms. There are currently no U.S. Food and Drug Administration (FDA)-approved medications for CUD. There is evidence of effectiveness of several behavioral interventions as CUD treatments. Contingency management is an effective therapeutic and combined motivational enhancement, and [p. 3688] cognitive behavioral techniques have also shown clinically significant improvements in abstinence and reduced cannabis use.

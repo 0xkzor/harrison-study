@@ -1,0 +1,8 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 484: The Human Microbiome in Health and Disease. Part 2 of 7. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch484_01_historical-perspective.md -->
+
+## A PRIMER ON TAXONOMY
+
+[p. 3831]
+
+Given that microbiome-based studies have identified and compared microbes at different levels of taxonomic resolution (Fig. 484-1), some understanding of taxonomy is essential for better comprehension of the implications of these studies. Of the ~100 bacterial phyla that exist in nature, only five (Actinobacteria, Bacteroidetes, Firmicutes, Fusobacteria, and Proteobacteria) are dominant members of the human microbiome. Each of these phyla can be further categorized into multiple classes, orders, families, genera, and species. Early studies on the microbiota focused on changes in the relative abundance at the phylum level between different groups (e.g., obese vs normal-weight patients); however, these comparisons are at such a broad taxonomic level that they often provide little or no biologic insight. As illustrated in Fig. 484-1, drawing comparisons between organisms in two different bacterial phyla is analogous to comparing humans to sea stars: the evolutionary distance between the two is tremendous. Examining microbial profiles at the phylum, family, or even genus level—as is often done at present—ignores the great heterogeneity within different strains of the same bacterial species. The analytical pipelines are beginning to enable strain-level comparisons, and these improvements will likely facilitate our ongoing investigation of host–commensal interactions.

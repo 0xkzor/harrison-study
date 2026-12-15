@@ -1,0 +1,111 @@
+{
+ "chapter": "90",
+ "title": "Renal Cell Carcinoma",
+ "pdf_pages": [
+  730,
+  733
+ ],
+ "printed_pages": [
+  "687",
+  "690"
+ ],
+ "files": [
+  "ch90_01_90-renal-cell-carcinoma.md",
+  "ch90_02_treatment.md"
+ ],
+ "words_pdf": 3041,
+ "words_book": 3043,
+ "words_only_in_pdf": {
+  "9p–VHL,": 1,
+  "9p–MET,": 1
+ },
+ "words_only_in_book": {
+  "9p–": 2,
+  "VHL,": 1,
+  "MET,": 1
+ },
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "90-1",
+   "pdf_page": 730,
+   "status": "ruled",
+   "cols": 6,
+   "rows": 7,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch90_table90-1.md",
+   "image": "images/ch90_p0730_table90-1.png",
+   "verified": true
+  },
+  {
+   "label": "90-2",
+   "pdf_page": 731,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 6,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch90_table90-2.md",
+   "image": "images/ch90_p0731_table90-2.png",
+   "verified": true
+  },
+  {
+   "label": "90-3",
+   "pdf_page": 733,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 13,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch90_table90-3.md",
+   "image": "images/ch90_p0733_table90-3.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 689: display-type text kept as its own paragraph: 'Renal Cell Carcinoma'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'LOCALIZED TUMOR The standard management for stage I or II tu'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'METASTATIC DISEASE Surgery has a limited role for patients w'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'Extent of DiseaseAnatomic Stage/Prognostic Groups'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'I'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'N0'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'M0'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'T1'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'II'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'N0'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'M0'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'T2'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'III'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'N1 N0 or N1'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'M0 M0'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'T1 or T2, T3'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'limited to kidney'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'IVAny N Any N'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'M0 M1'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'T4 Any T'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'limited to kidney'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'not beyond Gerota’s fascia'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'not beyond Gerota’s fascia'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'below diaphragm above diaphragm'",
+  "p. 689: text outside the normal layout kept as its own paragraph: 'including contiguous extensions & into ipsilateral adrenal g'"
+ ],
+ "joins": 36,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": true
+}

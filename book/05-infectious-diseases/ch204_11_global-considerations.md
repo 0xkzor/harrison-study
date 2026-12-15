@@ -1,0 +1,14 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 204: Common Viral Respiratory Infections, Other Than COVID-19. Part 11 of 12. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch204_10_prevention.md -->
+
+## GLOBAL CONSIDERATIONS
+
+[p. 1539]
+
+### HENDRA AND NIPAH VIRUSES
+
+These emerging paramyxoviruses, which are grouped in their own new genus (Henipavirus), may not be respiratory pathogens in a conventional sense, but they probably infect humans by the respiratory route. Nipah virus is a newly recognized zoonotic virus, named after the location in Malaysia where it was first identified in 1999, and has caused significant outbreaks in Bangladesh and India. It has caused disease in humans who have had contact with infectious animals. Hendra virus (formerly called equine morbillivirus) is another closely related zoonotic paramyxovirus and was first isolated in Australia in 1994. The viruses have caused only a few localized outbreaks, but their wide host range and ability to cause high mortality raise concerns for the future. The natural host of these viruses is thought to be a certain species of fruit bat present in Australia and the Pacific. Pigs may be an intermediate host for transmission to humans in Nipah infection and horses in Hendra infection. Although the mode of transmission from animals to humans is not defined, inoculation of infected materials onto the respiratory tract probably plays a role. The clinical presentation usually appears to be an influenza-like syndrome that progresses to encephalitis, includes respiratory illness, and causes death in about half of identified cases.
+
+### BUNYAVIRIDAE: HANTAVIRUS
+
+Intermittent outbreaks of hantavirus infection occur in South America and cause a severe lung infection: HPS. In addition, >800 cases of HPS have been reported in the United States, caused by the Sin Nombre hantavirus. The disease was first recognized during an outbreak in 1993. About one-third of recognized cases end in death. The Four Corners outbreak (at the intersection of the northwestern corner of New Mexico, the northeastern corner of Arizona, the southeastern corner of Utah, and the southwestern corner of Colorado) is well known; however, cases now have been reported in at least 32 states. Outbreaks of HPS also have occurred in South America, especially in Chile, caused by the related Andes hantavirus. Patients with HPS usually present with an influenza-like illness, including fever. Findings on physical examination are nonspecific, often consisting only of fever and elevated respiratory and heart rates. In addition to respiratory symptoms, abdominal pain is common. Diagnosis is often delayed until illness becomes severe, at which point intubation and mechanical ventilation may be required for respiratory support.

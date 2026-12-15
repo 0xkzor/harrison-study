@@ -1,0 +1,14 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 187: Syphilis. Part 2 of 8. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch187_01_definition.md -->
+
+## ETIOLOGY
+
+[p. 1428]
+
+The Spirochaetales include five genera that are pathogenic for humans and for a variety of other animals: Leptospira species (leptospirosis, Chap. 189); Borrelia and Borreliella species (relapsing fever and Lyme disease, respectively; Chaps. 190 and 191); Brachyspira species (gastrointestinal infections); and Treponema species (syphilis and the endemic treponematoses; see also Chap. 188). The Treponema pallidum subspecies include T. pallidum subsp. pallidum (venereal syphilis), T. pallidum subsp. pertenue (yaws), and T. pallidum subsp. endemicum (bejel). T. carateum (pinta), for which no extant strains are available for molecular studies, is still classified as a separate species. Historically, the pathogenic Treponema were distinguished by the clinical syndromes they produce, but phylogenetic analyses of whole genome sequences from several strains (excluding T. carateum) yield the three named subspecies groupings. Whether these groupings represent geographical variation or actual biological differences is unclear. The crossing of subspecies boundaries by some “molecular signatures” and the recent recognition of treponemes of the endemicum genotype in sexually acquired genital ulcers (chancres) and secondary rashes (Chap. 188) support the concept of a genetic and clinical “continuum” among strains and subspecies of the pathogenic treponemes.
+
+T. pallidum subspecies are thin spiral organisms, with a cell body surrounded by a trilaminar cytoplasmic membrane, a delicate [p. 1429] peptidoglycan layer, and a lipid-rich outer membrane. Endoflagella wind around the cell body in the periplasmic space and are responsible for motility.
+
+Historically, T. pallidum subspecies could not be cultured in vitro, but long-term propagation of multiple strains of T. pallidum subsp. pallidum and one strain of subsp. endemicum in complex medium with eukaryotic cells is now possible. To date, the pertenue subspecies has not been cultured. All T. pallidum subspecies have severely limited metabolic capabilities and are highly dependent on host-derived amino acids, carbohydrates, and lipids. Genetic analyses have revealed the existence of a 12-member gene family (tpr) encoding outer-membrane antigens. One member, TprK, has discrete variable regions that undergo antigenic variation during infection, providing a mechanism for immune evasion and persistence.
+
+The only known natural host for T. pallidum subsp. pallidum (referred to hereafter as T. pallidum) is the human. T. pallidum can infect many mammals, but only humans, higher apes, and a few laboratory animals develop syphilitic lesions. Rabbits are used to propagate T. pallidum and serve as the animal model that best reflects human disease and immunopathology.

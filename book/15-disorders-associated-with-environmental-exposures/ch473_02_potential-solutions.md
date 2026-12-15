@@ -1,0 +1,10 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 473: Health Effects of Climate Change. Part 2 of 3. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch473_01_effects-of-climate-change-on-health.md -->
+
+## POTENTIAL SOLUTIONS
+
+[p. 3744]
+
+Reductions in GHG emissions will require health professionals to voice their evidence-based understandings of climate-sensitive pathologies to lobby for political action. Other important systemic interventions in health care include achieving universal health coverage (including financial risk protection); equitable access to quality essential health care services as well as safe, effective, and affordable medicines and vaccines; making health care and health systems net-zero carbon; adding a climate-change lens to existing lines of research; improving data quality and enhancing, standardizing, and integrating data collection in LMICs; and anticipating and correcting disaster-related health care system failures, such as impacts to supply chains or loss of electric power resulting from extreme weather events.
+
+Interventions related to environmental policy include advocating for a tighter particulate-matter air-quality standard, supporting institutional divestment from fossil fuels, and advocating for the rapid drawdown of emissions and negative emissions strategies. Ecosocial interventions, supported by national or global institutions, include the distribution of clean cookstoves globally, switching to plant-based diets, decreased air travel, reducing air conditioner use, and increased access to more public transportation. Finally, advocating for wealth-redistribution schemes (e.g., reparations, progressive taxation, debt cancellation, improved safety nets, underemployment insurance) to empower disadvantaged populations to cope with climate hazards will have positive ancillary effects on the social determinants of health, the administration of health services, and the outcomes of clinical interventions.

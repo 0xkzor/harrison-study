@@ -1,0 +1,114 @@
+{
+ "chapter": "64",
+ "title": "Photosensitivity and Other Reactions to Sunlight",
+ "pdf_pages": [
+  472,
+  480
+ ],
+ "printed_pages": [
+  "429",
+  "437"
+ ],
+ "files": [
+  "ch64_01_solar-radiation.md",
+  "ch64_02_photoprotection.md",
+  "ch64_03_phototherapy-and-photochemotherapy.md"
+ ],
+ "words_pdf": 8194,
+ "words_book": 8194,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "64-1",
+   "pdf_page": 473,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 7,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch64_table64-1.md",
+   "image": "images/ch64_p0473_table64-1.png",
+   "verified": true
+  },
+  {
+   "label": "64-2",
+   "pdf_page": 476,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 8,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch64_table64-2.md",
+   "image": "images/ch64_p0476_table64-2.png",
+   "verified": true
+  },
+  {
+   "label": "64-3",
+   "pdf_page": 477,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 15,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch64_table64-3.md",
+   "image": "images/ch64_p0477_table64-3.png",
+   "verified": true
+  },
+  {
+   "label": "64-4",
+   "pdf_page": 477,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 14,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch64_table64-4.md",
+   "image": "images/ch64_p0477_table64-4.png",
+   "verified": true
+  },
+  {
+   "label": "64-5",
+   "pdf_page": 479,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 18,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch64_table64-5.md",
+   "image": "images/ch64_p0479_table64-5.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 436: text outside the normal layout kept as its own paragraph: 'Abbreviation: FDA, U.S. Food and Drug Administration.'",
+  "p. 437: display-type text kept as its own paragraph: 'Section 9 Hematologic Alterations'"
+ ],
+ "joins": 140,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

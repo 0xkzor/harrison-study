@@ -1,0 +1,16 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 372: Systemic Sclerosis (Scleroderma) and Related Disorders. Part 7 of 15. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch372_06_pathology.md -->
+
+## CLINICAL FEATURES
+
+[p. 2866]
+
+### OVERVIEW
+
+SSc is truly a systemic disease that can affect virtually any organ (Fig 372-1 and Table 372-5). Although a dichotomous stratification of patients into diffuse and limited cutaneous subsets (Table 372-2) is useful and used widely in clinical practice, SSc is in fact far more complex, and multiple distinct clusters or endophenotypes of SSc with characteristic manifestations and trajectories and outcomes can be recognized within each subset. Unique endophenotypes are associated with autoantibodies with distinct and mutually exclusive specificities (Table 372-4). Moreover, patients with “overlap” have typical features of SSc coexisting with clinical and laboratory evidence of another autoimmune disease, most commonly polymyositis, Sjögren’s syndrome, polyarthritis, autoimmune liver disease, or SLE.
+
+### INITIAL CLINICAL PRESENTATION
+
+Characteristic initial presentation is quite different in patients with the diffuse (dcSSc) versus limited (lcSSc) cutaneous forms of the disease. In dcSSc, the interval between Raynaud’s phenomenon and subsequent onset of other disease manifestations is typically brief (weeks to months). Soft tissue swelling, puffy fingers, and pruritus are signs of the early inflammatory “edematous” phase. The fingers, distal limbs, and face are usually affected first. Diffuse hyperpigmentation of the skin, carpal tunnel syndrome, arthralgias, muscle weakness, fatigue, and decreased joint mobility are common. During the ensuing weeks to months, the inflammatory edematous phase evolves into the “fibrotic” phase, with skin induration associated with hair loss, reduced production of skin oils, and decline in sweating capacity. Progressive flexion contractures of the fingers ensue. The wrists, elbows, knees, and ankles become stiff due to fibrosis of the supporting joint structures. While proximally advancing skin involvement is the most visible manifestation of early dcSSc, important and clinically silent internal organ involvement can occur during this stage. The initial 4 years from disease onset is the period of most rapidly evolving and potentially irreversible lung and renal damage. If organ failure does not occur during this phase of dcSSc, the systemic process may plateau and stabilize. Increasingly recognized is an early stage of the disease, termed very early diagnosis of SSc (VEDOSS). These patients have puffy fingers, Raynaud’s phenomenon, and SSc-specific autoantibodies and generally show progression to frank disease.
+
+Compared to dcSSc, the course of lcSSc tends to be more indolent. The interval between onset of Raynaud’s phenomenon and disease manifestations such as gastroesophageal reflux disease (GERD), cutaneous telangiectasia, ischemic digital ulcers, or soft tissue calcifications can be as long as years. Scleroderma renal crisis, significant ILD, and tendon friction rubs occur rarely in lcSSc, whereas PAH and overlap with keratoconjunctivitis sicca, polyarthritis, cutaneous vasculitis, and biliary cirrhosis can develop, even many years after disease onset.

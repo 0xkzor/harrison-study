@@ -1,0 +1,8 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 320: Cell Biology and Physiology of the Kidney. Part 7 of 9. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch320_06_loop-of-henle.md -->
+
+## DISTAL CONVOLUTED TUBULE
+
+[p. 2370]
+
+The distal convoluted tubule reabsorbs ~5% of filtered NaCl. This segment is composed of a tight epithelium with little water permeability. The major NaCl-transporting pathway uses an apical membrane, electroneutral thiazide-sensitive Na<sup>+</sup>/Cl<sup>−</sup> cotransporter in tandem with basolateral Na<sup>+</sup>/K<sup>+</sup>-ATPase and Cl<sup>−</sup> channels (Fig. 320-3D). Apical Ca<sup>2+</sup>-selective channels (TRPV5) and basolateral Na<sup>+</sup>/Ca<sup>2+</sup> exchange mediate calcium reabsorption in the distal convoluted tubule. Ca<sup>2+</sup> reabsorption is inversely related to Na<sup>+</sup> reabsorption and is stimulated by PTH. Blocking apical Na<sup>+</sup>/Cl<sup>−</sup> cotransport will reduce intracellular Na<sup>+</sup>, favoring increased basolateral Na<sup>+</sup>/Ca<sup>2+</sup> exchange and passive apical Ca<sup>2+</sup> entry. Loss-of-function mutations of SLC12A3 encoding the apical Na<sup>+</sup>/Cl<sup>−</sup> cotransporter cause Gitelman syndrome, a salt-wasting disorder associated with hypokalemic alkalosis and hypocalciuria. Mutations in TRPM6 encoding Mg<sup>2+</sup> permeable ion channels also cause familial hypomagnesemia with hypocalcemia. A molecular complex of TRPM6 and TRPM7 proteins is critical for Mg<sup>2+</sup> reabsorption in the distal convoluted tubule. Basolateral Mg<sup>2+</sup> exit from these cells is postulated to involve Na<sup>+</sup>/Mg<sup>2+</sup> exchange.

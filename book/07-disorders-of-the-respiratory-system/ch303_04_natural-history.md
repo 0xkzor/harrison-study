@@ -1,0 +1,20 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 303: Chronic Obstructive Pulmonary Disease. Part 4 of 6. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch303_03_risk-factors.md -->
+
+## NATURAL HISTORY
+
+[p. 2253]
+
+The effects of cigarette smoking on pulmonary function appear to depend on the intensity of smoking exposure, the timing of smoking exposure during lung growth and development, and the baseline lung function of the individual; other environmental factors may have similar effects. Most individuals follow a steady trajectory of increasing pulmonary function with growth during childhood and adolescence, followed by a plateau in early adulthood, and then gradual decline with aging starting in the fourth decade of life. Individuals appear to track in their quantile of pulmonary function based on environmental and genetic factors that put them on different tracks. The risk of eventual mortality from COPD is closely associated with reduced levels of FEV<sub>1</sub> and the presence of emphysema. A graphic depiction of the natural history of COPD is shown as a function of the influences on tracking curves of FEV<sub>1</sub> in Fig. 303-4. Death or disability from COPD can result from a normal rate of decline after a reduced growth phase (curve C), an early initiation of pulmonary function decline after normal growth (curve B), or an accelerated decline after normal growth (curve D). Although accelerated rates of lung function decline have classically been associated with COPD, analyses of several population-based cohorts demonstrated that many subjects with fixed airflow obstruction had reduced growth but normal rates of lung function decline. [p. 2254] The rate of decline in pulmonary function can be modified by changing environmental exposures (i.e., quitting smoking), with smoking cessation at an earlier age providing a more beneficial effect than smoking cessation after marked reductions in pulmonary function have already developed. The absolute annual loss in FEV<sub>1</sub> tends to be highest in mild COPD and lowest in very severe COPD. Multiple genetic factors influence the level of pulmonary function achieved during growth.
+
+<!-- float -->
+[p. 2254]
+
+![FIGURE 303-4](../../images/07-disorders-of-the-respiratory-system/ch303_p2297_fig303-4.png)
+
+FIGURE 303-4 Hypothetical tracking curves of forced expiratory volume in 1 s (FEV<sub>1</sub>) for individuals throughout their life spans. The normal pattern of growth and decline with age is shown by curve A. Significantly reduced FEV<sub>1</sub> (<65% of predicted value at age 20) can develop from a normal rate of decline after a reduced pulmonary function growth phase (curve C), early initiation of pulmonary function decline after normal growth (curve B), or accelerated decline after normal growth (curve D). (From B Rijcken: Doctoral dissertation, p 133, University of Groningen, 1991.)
+
+Description (added): none written. Open the picture to see the figure.
+<!-- /float -->
+
+In chronic smokers, a group at risk for COPD (sometimes called pre-COPD) based on substantial chest CT changes (emphysema and airway wall thickening) has been identified in subjects with normal physiology (normal FEV<sub>1</sub> and FEV<sub>1</sub>/FVC). COPD in these subjects commonly progresses in two primary patterns. Subjects with an emphysema-predominant pattern show emphysema early and classically progress through COPD severity grades. Subjects with an airway disease–predominant pattern typically show initial evidence of airway inflammation and progress with little emphysema early as FEV<sub>1</sub> falls while retaining a normal FEV<sub>1</sub>/FVC ratio. This is termed preserved ratio–impaired spirometry (PRISm) physiology. The natural history of patients classified as having PRISm revealed an increased risk of mortality and respiratory and cardiovascular events. Although advanced age is an important risk factor for COPD, early COPD is an important area of research given advances in understanding cellular and molecular features and the importance of slowing lung function decline.

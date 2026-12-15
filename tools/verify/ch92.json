@@ -1,0 +1,102 @@
+{
+ "chapter": "92",
+ "title": "Benign and Malignant Diseases of the Prostate",
+ "pdf_pages": [
+  738,
+  747
+ ],
+ "printed_pages": [
+  "695",
+  "704"
+ ],
+ "files": [
+  "ch92_01_anatomy-and-pathology.md",
+  "ch92_02_prostate-cancer.md",
+  "ch92_03_treatment.md",
+  "ch92_04_benign-disease.md"
+ ],
+ "words_pdf": 10630,
+ "words_book": 10631,
+ "words_only_in_pdf": {
+  "Cancera": 1
+ },
+ "words_only_in_book": {
+  "a": 1,
+  "Cancer": 1
+ },
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "92-1",
+   "pdf_page": 741,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 20,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {
+    "Cancera": 1
+   },
+   "block_check_extra": {
+    "Cancer": 1,
+    "a": 1
+   },
+   "file": "tables/ch92_table92-1.md",
+   "image": "images/ch92_p0741_table92-1.png",
+   "verified": false
+  },
+  {
+   "label": "92-2",
+   "pdf_page": 746,
+   "status": "ruled",
+   "cols": 7,
+   "rows": 10,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch92_table92-2.md",
+   "image": "images/ch92_p0746_table92-2.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 696: text outside the normal layout kept as its own paragraph: 'Clinical metastases:'",
+  "p. 696: text outside the normal layout kept as its own paragraph: 'Clinical metastases:'",
+  "p. 696: text outside the normal layout kept as its own paragraph: 'Clinical metastases:'",
+  "p. 696: text outside the normal layout kept as its own paragraph: 'castrate first line'",
+  "p. 696: text outside the normal layout kept as its own paragraph: 'castrate second line'",
+  "p. 696: text outside the normal layout kept as its own paragraph: 'castrate third line'",
+  "p. 696: text outside the normal layout kept as its own paragraph: 'Detectable metastases'",
+  "TABLE 92-1 (p. 698) not verified: ruled, missing 0 [], extra 0 [], block check missing ['Cancera'] extra ['Cancer', 'a']",
+  "p. 699: display-type text kept as its own paragraph: 'Prostate Cancer'",
+  "p. 699: text outside the normal layout kept as its own paragraph: 'CLINICALLY LOCALIZED PROSTATE CANCER Patients with clinicall'",
+  "p. 699: text outside the normal layout kept as its own paragraph: 'Radical Prostatectomy  The goal of radical prostatectomy is '",
+  "p. 699: text outside the normal layout kept as its own paragraph: 'Radiation Therapy  Radiation therapy is given by external be'",
+  "p. 700: text outside the normal layout kept as its own paragraph: 'Brachytherapy  Brachytherapy is the direct implantation of r'",
+  "p. 700: text outside the normal layout kept as its own paragraph: 'Active Surveillance  With the advent of PSA testing, many pa'",
+  "p. 701: text outside the normal layout kept as its own paragraph: 'RISING PSA AFTER DEFINITIVE LOCAL THERAPY Patients in this s'",
+  "p. 701: text outside the normal layout kept as its own paragraph: 'METASTATIC DISEASE: NONCASTRATE The state of noncastrate met'",
+  "p. 701: text outside the normal layout kept as its own paragraph: 'Testosterone-Lowering Agents  Medical therapies that lower t'",
+  "p. 701: text outside the normal layout kept as its own paragraph: 'Antiandrogens  Nonsteroidal first-generation antiandrogens s'",
+  "p. 702: text outside the normal layout kept as its own paragraph: 'CRH'",
+  "p. 702: text outside the normal layout kept as its own paragraph: 'Prednisone'",
+  "p. 702: text outside the normal layout kept as its own paragraph: 'Adrenal glands'",
+  "p. 702: text outside the normal layout kept as its own paragraph: 'AR'",
+  "p. 702: text outside the normal layout kept as its own paragraph: 'Intermittent Androgen Deprivation Therapy  One way to reduce'",
+  "p. 702: text outside the normal layout kept as its own paragraph: 'Chemotherapy  Studies with ADT plus docetaxel indicate that '",
+  "p. 702: text outside the normal layout kept as its own paragraph: 'Outcomes of Androgen Deprivation  The anti–prostate cancer e'",
+  "p. 702: text outside the normal layout kept as its own paragraph: 'METASTATIC DISEASE: CASTRATE Castration-resistant prostate c'",
+  "p. 703: text outside the normal layout kept as its own paragraph: 'Pain Management  Pain secondary to osseous metastases is one'"
+ ],
+ "joins": 141,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": false
+}

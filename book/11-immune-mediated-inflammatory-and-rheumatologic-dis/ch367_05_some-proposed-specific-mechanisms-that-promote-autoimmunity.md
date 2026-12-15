@@ -1,0 +1,28 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 367: Autoimmunity and Autoimmune Diseases. Part 5 of 6. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch367_04_the-adaptive-immune-system-and-autoimmunity.md -->
+
+## SOME PROPOSED SPECIFIC MECHANISMS THAT PROMOTE AUTOIMMUNITY
+
+[p. 2826]
+
+### INFECTIONS AND AUTOIMMUNITY
+
+Infections have been extensively described as triggers of AD and as inducers of clinical flares in people with established autoimmunity. Various mechanisms have been proposed, including molecular mimicry, release of hidden self-Ags, epitope spreading, adjuvant effects, epigenetic modifications, and dysregulation of innate immune responses triggered, for example, by direct viral damage.
+
+#### Molecular Mimicry, Bystander Mechanisms, and Epitope Spreading
+
+Molecular mimicry may play a potential role in a variety of ADs; here, self-epitopes that share structural similarities to microbial Ags are presented by APCs. A well-established example of molecular mimicry is rheumatic fever, where Abs to the M-protein of group A Streptococcus cross-react with myosin, laminin, and other proteins present in the heart, as well as with neuronal Ags. When these Abs deposit in the heart, they can initiate an inflammatory response, leading to carditis and valvular damage, whereas their deposit in the brain can promote Sydenham’s chorea, a specific manifestation of rheumatic fever.
+
+Ab deposition can also lead to enhanced cell death with new autoAg release and a perpetuation of a vicious inflammatory cycle. In this case, during epitope spreading, autoimmune responses develop to self-epitopes that are different from the initiating microbe-specific epitope during an infection. Several viral infections have been hypothesized to trigger autoimmunity through molecular mimicry and/or epitope spreading, including Epstein-Barr virus (EBV; linked to SLE, MS, RA, celiac disease, and Sjögren syndrome), coxsackievirus (linked to myocarditis, Hashimoto’s thyroiditis, and T1DM), and influenza A virus (linked to T1DM and IgA vasculitis [Henoch-Schönlein]). Besides molecular mimicry, EBV has been linked to MS through reprogramming of B cells that have been latently infected. Molecular mimicry has also been associated with the etiology of RA, including a potential role for Porphyromonas gingivalis through the generation of enzymes that promote Ag citrullination in the gingiva.
+
+Gastrointestinal dysbiosis may also play a role in the development of the early stages of RA. Microbial superAgs, including staphylococcal protein A and staphylococcal enterotoxins, can stimulate a broad number of T and B cells by interacting with immune receptors, independent of Ag specificity. If autoreactive lymphocytes express these receptors, autoimmune responses may be triggered through these bacterial molecules.
+
+Another mechanism by which infections have been implicated in autoimmunity is by enhancing the immunogenicity of autoAgs through innate immune signals triggered by the microbe or its products. This bystander mechanism is many times mediated by cytokine release and activation of autoreactive lymphocytes. Infections can also promote an adjuvant effect, when the microbial Ag activates innate immunity to self-organs, as supported by animal models of RA and MS. It is important to note that, often, the link between infections and AD development is circumstantial and causality has not been proven. Support of causality has come from animal models, such as the case of autoimmune myocarditis triggered by coxsackievirus B3 or cytomegalovirus. More recently, SARS-CoV-2 infection has been linked to myocarditis development, autoAb synthesis, and, in some cases, new-onset autoimmunity including APS, multisystem inflammatory syndrome in children (MIS-C), Kawasaki disease, and Guillain-Barré syndrome.
+
+#### The “Hygiene Hypothesis”
+
+This hypothesis is linked to the role of parasites in preventing autoimmune and allergic responses in developing countries, where the prevalence of parasitic infections is high. This mechanism has been implicated in potential higher risk for certain ADs in developed countries with less prevalence of various infections with parasites, viruses, and bacteria known to dampen immune responses or shift to anti-inflammatory milieus by stimulation of immune regulatory pathways. This may apply to both pathogenic microbes and gut commensal bacteria. This hypothesis may help explain geographical variations in the distribution of some ADs. While the hygiene hypothesis is supported by epidemiologic data, the mechanisms triggering this immunosuppressive effect remain to be better characterized.
+
+#### Sequestered AutoAg Exposure from Immune-Privileged Sites
+
+This phenomenon has been proposed to protect vital tissues and organs (eye, brain, and testis) from injury by inflammatory responses directed at foreign microbial antigens. This special immunologic status is associated with long survival rates of allografts and xenografts, when compared to nonprivileged sites. The eye is considered an immune-privileged site as an evolutionary mechanism to prevent vision loss from inflammatory injury. A variety of mechanisms in the eye confer immune privilege (immunosuppressive cytokines, low MHC expression, lack of lymphatic drainage). Immune privilege in the testis confers protection from systemic immune attack to preserve male fertility. Several mechanisms have been proposed to play a role, including physical structure, local anti-inflammatory milieu (including sex hormones), and systemic immune tolerance.

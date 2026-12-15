@@ -1,0 +1,23 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 491: Medical Disorders During Pregnancy. Part 1 of 16. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+
+# 491 Medical Disorders During Pregnancy
+
+[p. 3898]
+
+Sarah Rae Easter, Robert L. Barbieri
+
+Each year, ~3.7 million births occur in the United States, and >130 million births occur worldwide. A significant proportion of births are complicated by medical disorders. Advances in medical care and fertility treatment have increased the number of people with serious medical problems seeking pregnancy. Medical problems that interfere with the physiologic adaptations of pregnancy increase the risk for poor pregnancy outcome. Conversely, in some instances, pregnancy events may have implications for an individual’s long-term health.
+
+## HYPERTENSION
+
+(See also Chap. 288) Cardiac output increases by 40% in pregnancy, with most of the increase due to an increase in stroke volume. Heart rate increases by ~10 beats/min during the third trimester. In the second trimester, systemic vascular resistance decreases, and this decline is associated with a fall in blood pressure. A blood pressure of systolic ≥140 and/or diastolic ≥90 mmHg on two measurements 4 h apart after 20 weeks’ gestation is abnormal and is associated with an increase in perinatal morbidity and mortality. Hypertension during pregnancy is classified as preeclampsia, gestational hypertension, or chronic hypertension. These classifications are distinguished based on timing in pregnancy and the presence of associated features (see below). The prevalence of hypertensive disorders in pregnancy (HDP) is rising. The Centers for Disease Control and Prevention (CDC) estimated that in 2019, 16% of deliveries in the United States were complicated by a HDP.
+
+### PREECLAMPSIA
+
+Approximately 5–7% of all pregnant women develop preeclampsia, the new onset of hypertension (blood pressure ≥140/90 mmHg) and proteinuria (either a 24-h urinary protein >300 mg/24 h or a [p. 3899] protein-creatinine ratio ≥0.3) after 20 weeks of gestation. Preeclampsia can be diagnosed without proteinuria in the presence of symptoms or laboratory abnormalities raising concern for end-organ damage. Specific clinical features qualify as evidence of severe disease, including severe hypertension (blood pressure ≥160/110 mmHg), new-onset symptoms (headache not responsive to medications, visual changes, or unremitting severe epigastric pain), pulmonary edema, or laboratory abnormalities signifying thrombocytopenia (platelets <100 × 10<sup>9</sup>/L), renal insufficiency (creatinine >1.1 mg/dL), or liver impairment (elevation of transaminases to twice the normal concentration). Eclampsia is diagnosed when a pregnant person with preeclampsia develops generalized seizures. The HELLP syndrome (hemolysis, elevated liver enzymes, low platelets) is a special subtype of preeclampsia with severe features and is a major cause of morbidity and mortality. Coagulopathy, cerebrovascular accidents (CVAs), hepatic capsule rupture, and placental abruption are additional end-organ complications of preeclampsia.
+
+The precise pathophysiology of preeclampsia remains unknown, but chronic uteroplacental ischemia, an exaggerated maternal inflammatory response, and/or imbalance of angiogenic factors likely contribute to the clinical syndrome. In preeclampsia, there is excess production of an antiangiogenesis factor, soluble fms-like tyrosine kinase 1 (sFlt-1), and decreased production of an angiogenic factor, placental growth factor (PlGF). A ratio of circulating sFlt-1/PlGF ≥40 is associated with an increased risk of developing preeclampsia with severe features in the 2 weeks following the measurement. Abnormalities of cerebral circulatory autoregulation explain some of the neurologic manifestations of the disease and can increase the risk of stroke at even modestly elevated blood pressures. In the absence of treatment, 1 in 100 cases of preeclampsia may progress to eclampsia—new-onset generalized tonic-clonic seizures in a patient with preeclampsia. Low-dose aspirin initiated between 12 and 14 weeks of gestation reduces the risk in women at high risk of developing preeclampsia.
+
+### GESTATIONAL HYPERTENSION
+
+The development of elevated blood pressure after 20 weeks of pregnancy in the absence of preexisting chronic hypertension or proteinuria is referred to as gestational hypertension. Gestational hypertension with severe features of the disease is best classified as preeclampsia. Both gestational hypertension and preeclampsia are associated with an increased risk of developing chronic hypertension, cardiovascular disease, chronic kidney disease, or diabetes mellitus later in life.

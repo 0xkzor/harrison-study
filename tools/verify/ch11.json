@@ -1,0 +1,80 @@
+{
+ "chapter": "11",
+ "title": "Racial and Ethnic Disparities in Health Care",
+ "pdf_pages": [
+  104,
+  113
+ ],
+ "printed_pages": [
+  "61",
+  "70"
+ ],
+ "files": [
+  "ch11_01_11-racial-and-ethnic-disparities-in-health-care.md"
+ ],
+ "words_pdf": 8141,
+ "words_book": 8145,
+ "words_only_in_pdf": {
+  "DISPARITIES": 1,
+  "RACIAL/ETHNIC": 2,
+  "MINORITIES": 1
+ },
+ "words_only_in_book": {
+  "RACIAL/": 2,
+  "ETHNIC": 2,
+  "MINORI": 1,
+  "TIES": 1,
+  "DIS": 1,
+  "PARITIES": 1
+ },
+ "running_text_order_diffs": [
+  [
+   "replace",
+   [
+    "RACIAL/ETHNIC"
+   ],
+   [
+    "RACIAL/",
+    "ETHNIC"
+   ]
+  ],
+  [
+   "replace",
+   [
+    "MINORITIES"
+   ],
+   [
+    "MINORI",
+    "TIES"
+   ]
+  ],
+  [
+   "replace",
+   [
+    "RACIAL/ETHNIC"
+   ],
+   [
+    "RACIAL/",
+    "ETHNIC"
+   ]
+  ],
+  [
+   "replace",
+   [
+    "DISPARITIES"
+   ],
+   [
+    "DIS",
+    "PARITIES"
+   ]
+  ]
+ ],
+ "n_order_diffs": 4,
+ "tables": [],
+ "notes": [],
+ "joins": 121,
+ "pages_with_little_text": [],
+ "text_check": "FAIL",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": true
+}

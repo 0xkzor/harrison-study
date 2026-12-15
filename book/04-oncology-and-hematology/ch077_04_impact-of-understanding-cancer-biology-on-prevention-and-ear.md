@@ -1,0 +1,8 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 77: Cancer Cell Biology. Part 4 of 5. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch077_03_plasticity-and-resistance.md -->
+
+## IMPACT OF UNDERSTANDING CANCER BIOLOGY ON PREVENTION AND EARLY DETECTION
+
+[p. 551]
+
+The biggest impacts on decreasing cancer mortality come from prevention followed by early detection. In addition to the critical role that new knowledge about cancer biology has in developing improved treatment approaches, it is also critical in enhancing preventative and early detection approaches. Examples in prevention include using knowledge about the roles of certain viruses in the development of some cancers to create vaccines for viruses (e.g., hepatitis B virus and human papillomavirus) to decrease the risk of developing cancer from these infections and using knowledge about how certain carcinogens cause cancer to work on controlling or eliminating carcinogenic agents (e.g., cigarette smoking and asbestos). The development of sensitive methods for detecting circulating tumor DNA holds promise for earlier detection of cancer, although this has not yet been firmly established. Imaging agents for specific tissues (such as the use of proteins highly expressed on specific cancer tissues including prostate-specific membrane antigen PET imaging to detect prostate cancer or HER2 to detect a subset of breast, gastric, and other cancers) or potentially against mutant proteins found in cancers (e.g., KRAS or p53 mutations) hold promise for earlier and more specific detection of cancer. As more is learned about cancer biology, this knowledge will also continue to be applied in preventative and early detection strategies.

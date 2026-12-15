@@ -1,0 +1,38 @@
+{
+ "chapter": "41",
+ "title": "Hemoptysis",
+ "pdf_pages": [
+  317,
+  319
+ ],
+ "printed_pages": [
+  "274",
+  "276"
+ ],
+ "files": [
+  "ch41_01_anatomy-and-physiology-of-hemoptysis.md",
+  "ch41_02_etiology.md",
+  "ch41_03_evaluation-and-management.md"
+ ],
+ "words_pdf": 2136,
+ "words_book": 2136,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [],
+ "notes": [
+  "p. 275: text outside the normal layout kept as its own paragraph: 'Rule out other sources: -Oropharynx -Gastrointestinal tract'",
+  "p. 275: text outside the normal layout kept as its own paragraph: 'Nonmassive'",
+  "p. 275: text outside the normal layout kept as its own paragraph: 'Patient with hemoptysis'",
+  "p. 275: text outside the normal layout kept as its own paragraph: 'History and physical'",
+  "p. 275: text outside the normal layout kept as its own paragraph: 'examination'",
+  "p. 275: text outside the normal layout kept as its own paragraph: 'Quantify amount of bleeding'",
+  "p. 275: text outside the normal layout kept as its own paragraph: 'Massive'"
+ ],
+ "joins": 39,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

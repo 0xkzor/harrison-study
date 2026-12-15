@@ -1,0 +1,10 @@
+import sys; sys.path.insert(0,"C:/Users/ppriy/AppData/Local/Temp"); from b2 import *
+A="ALL"; K=dict(para=True,auto=False)
+go("15-1",lc=1,starts={"Myocardial":A,"Acute aortic":A,"Esophageal reflux":A,"Costochondritis":A},**K)
+go("118-6",lc=1,starts={"Pyogenic":A,"HIV-1":A},**K)
+go("118-1",0,lc=1,starts={"RBCC":A},**K)
+go("118-1",1,lc=1,top=True,starts={"Granulocyte":A},**K)
+go("350-1",lc=1,starts={"42":A},**K)
+go("370-2",0,lc=1,starts={"Infliximab":A},**K)
+go("377-2",lc=1,starts={"Oral":A},**K)
+go("392-6",starts={"Pituitary":A},**K)

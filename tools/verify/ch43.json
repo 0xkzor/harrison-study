@@ -1,0 +1,81 @@
+{
+ "chapter": "43",
+ "title": "Edema",
+ "pdf_pages": [
+  322,
+  325
+ ],
+ "printed_pages": [
+  "279",
+  "282"
+ ],
+ "files": [
+  "ch43_01_plasma-and-interstitial-fluid-exchange.md",
+  "ch43_02_approach-to-the-patient.md"
+ ],
+ "words_pdf": 2878,
+ "words_book": 2879,
+ "words_only_in_pdf": {
+  "RENIN-ANGIOTENSIN-ALDOSTERONE": 1
+ },
+ "words_only_in_book": {
+  "RENIN-ANGIOTENSIN-": 1,
+  "ALDOSTERONE": 1
+ },
+ "running_text_order_diffs": [
+  [
+   "replace",
+   [
+    "RENIN-ANGIOTENSIN-ALDOSTERONE"
+   ],
+   [
+    "RENIN-ANGIOTENSIN-",
+    "ALDOSTERONE"
+   ]
+  ]
+ ],
+ "n_order_diffs": 1,
+ "tables": [
+  {
+   "label": "43-1",
+   "pdf_page": 324,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 5,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch43_table43-1.md",
+   "image": "images/ch43_p0324_table43-1.png",
+   "verified": true
+  },
+  {
+   "label": "43-2",
+   "pdf_page": 325,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 22,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch43_table43-2.md",
+   "image": "images/ch43_p0325_table43-2.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "TABLE 43-2 (p. 282) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 282: display-type text kept as its own paragraph: 'Edema'"
+ ],
+ "joins": 49,
+ "pages_with_little_text": [],
+ "text_check": "FAIL",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": false
+}

@@ -1,0 +1,25 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 396: Hyperthyroidism and Other Causes of Thyrotoxicosis. Part 4 of 6. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch396_03_thyroiditis.md -->
+
+## TREATMENT
+
+[p. 3038]
+
+<!-- float -->
+<!-- added: printed in display type outside the running text (p. 3038) -->
+Subacute Thyroiditis
+<!-- /float -->
+
+Relatively large doses of aspirin (e.g., 600 mg every 4–6 h) or nonsteroidal anti-inflammatory drugs (NSAIDs) are sufficient to control symptoms in many cases. Generally, gastroprotective medications, such as proton pump inhibitors, are also prescribed. If this treatment is inadequate, or if the patient has marked local or systemic symptoms, glucocorticoids should be given. The usual starting dose is 15–40 mg of prednisone, depending on severity. The dose is gradually tapered over 6–8 weeks, in response to improvement in symptoms and the ESR. If a relapse occurs during glucocorticoid withdrawal, the dosage should be increased and then withdrawn more gradually. Thyroid function should be monitored every 2–4 weeks using TSH and free T<sub>4</sub> levels. Symptoms of thyrotoxicosis improve spontaneously but may be ameliorated by β-adrenergic blockers; antithyroid drugs play no role in treatment of the thyrotoxic phase. LT4 replacement may be needed if the hypothyroid phase is prolonged, but doses should be low enough (50–100 μg daily) to allow TSH-mediated recovery.
+
+### SILENT THYROIDITIS
+
+Painless thyroiditis, or “silent” thyroiditis, occurs in patients with underlying autoimmune thyroid disease and has a clinical course similar to that of subacute thyroiditis. The condition occurs in up to 5% of women 3–6 months after pregnancy and is then termed postpartum thyroiditis. Typically, patients have a brief phase of thyrotoxicosis lasting 2–4 weeks, followed by hypothyroidism for 4–12 weeks, and then resolution; often, however, only one phase is apparent. The condition is associated with the presence of TPO antibodies antepartum, and it is [p. 3039] three times more common in women with type 1 diabetes mellitus. As in subacute thyroiditis, the uptake of <sup>99m</sup>Tc pertechnetate or radioactive iodine is initially suppressed. In addition to the painless goiter, silent thyroiditis can be distinguished from subacute thyroiditis by a normal ESR and the presence of TPO antibodies. Glucocorticoid treatment is not indicated for silent thyroiditis. Severe thyrotoxic symptoms can be managed with a brief course of propranolol, 20–40 mg three or four times daily. Thyroxine replacement may be needed for the hypothyroid phase but should be withdrawn after 6–9 months, as recovery is the rule. Annual follow-up thereafter is recommended because a proportion of these individuals develop permanent hypothyroidism. The condition may recur in subsequent pregnancies.
+
+### DRUG-INDUCED THYROIDITIS
+
+Patients receiving cytokines, such as IFN-α, tyrosine kinase inhibitors, such as sorafenib, and immune checkpoint inhibitors may develop painless thyroiditis. IFN-α, which is used to treat chronic hepatitis B or C and hematologic and skin malignancies, causes thyroid dysfunction in up to 5% of treated patients. It has been associated with painless thyroiditis, hypothyroidism, and Graves’ disease and is most common in women with TPO antibodies prior to treatment. Thyroiditis occurs in 5–20% of cancer patients treated with the immune checkpoint inhibitors pembrolizumab or nivolumab. In all cases, treatment is the same as silent thyroiditis. Routine monitoring of thyroid function tests is recommended by the American Society of Clinical Oncology. For discussion of amiodarone, see “Amiodarone Effects on Thyroid Function,” below.
+
+### CHRONIC THYROIDITIS
+
+Focal thyroiditis is present in 20–40% of euthyroid autopsy cases and is associated with serologic evidence of autoimmunity, particularly the presence of TPO antibodies. The most common clinically apparent cause of chronic thyroiditis is Hashimoto’s thyroiditis, an autoimmune disorder that often presents as a firm or hard goiter of variable size (Chap. 395). Riedel’s thyroiditis is a rare disorder that typically occurs in middle-aged women. It presents with an insidious, painless goiter with local symptoms due to compression of the esophagus, trachea, neck veins, or recurrent laryngeal nerves. Dense fibrosis disrupts normal gland architecture and can extend outside the thyroid capsule. Despite these extensive histologic changes, thyroid dysfunction is uncommon. The goiter is hard, nontender, often asymmetric, and fixed, leading to suspicion of a malignancy. Diagnosis requires open biopsy as FNA biopsy is usually inadequate. Treatment is with glucocorticoids, other immunomodulatory treatments, tamoxifen, or surgical relief of compressive symptoms. There is an association between Riedel’s thyroiditis and IgG4-related disease causing idiopathic fibrosis at other sites (retroperitoneum, mediastinum, biliary tree, lung, and orbit) (Chap. 380).

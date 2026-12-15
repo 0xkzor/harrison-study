@@ -1,0 +1,113 @@
+{
+ "chapter": "81",
+ "title": "Cancer of the Skin",
+ "pdf_pages": [
+  641,
+  653
+ ],
+ "printed_pages": [
+  "598",
+  "610"
+ ],
+ "files": [
+  "ch81_01_melanoma.md",
+  "ch81_02_treatment.md",
+  "ch81_03_treatment.md",
+  "ch81_04_nonmelanoma-skin-cancers.md",
+  "ch81_05_treatment.md"
+ ],
+ "words_pdf": 11216,
+ "words_book": 11216,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "81-1",
+   "pdf_page": 643,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 30,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch81_table81-1.md",
+   "image": "images/ch81_p0643_table81-1.png",
+   "verified": true
+  },
+  {
+   "label": "81-2",
+   "pdf_page": 644,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 8,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch81_table81-2.md",
+   "image": "images/ch81_p0644_table81-2.png",
+   "verified": true
+  },
+  {
+   "label": "81-3",
+   "pdf_page": 646,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 15,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch81_table81-3.md",
+   "image": "images/ch81_p0646_table81-3.png",
+   "verified": true
+  },
+  {
+   "label": "81-4",
+   "pdf_page": 647,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 22,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch81_table81-4.md",
+   "image": "images/ch81_p0647_table81-4.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "p. 603: display-type text kept as its own paragraph: 'Melanoma'",
+  "p. 603: text outside the normal layout kept as its own paragraph: 'MANAGEMENT OF CLINICALLY LOCALIZED MELANOMA (STAGE I, II) Fo'",
+  "p. 603: text outside the normal layout kept as its own paragraph: 'MANAGEMENT OF REGIONALLY METASTATIC MELANOMA (STAGE III) Sta'",
+  "p. 604: display-type text kept as its own paragraph: 'Metastatic Disease'",
+  "TABLE 81-4 (p. 604) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 604: text outside the normal layout kept as its own paragraph: 'Local modalities, such as surgery and stereotactic radiosurg'",
+  "p. 604: text outside the normal layout kept as its own paragraph: 'Immune Checkpoint Blockade  Immunotherapies are based on an '",
+  "p. 605: text outside the normal layout kept as its own paragraph: 'TARGETED THERAPY The RAS-RAF-MEK-ERK pathway delivers prolif'",
+  "p. 605: text outside the normal layout kept as its own paragraph: 'INITIAL APPROACH TO PATIENT WITH METASTATIC DISEASE Upon dia'",
+  "p. 606: text outside the normal layout kept as its own paragraph: 'For BRAF wild-type tumors, immunotherapy is recommended. The'",
+  "p. 607: display-type text kept as its own paragraph: 'Basal Cell, Squamous Cell, and Merkel Cell'",
+  "p. 607: display-type text kept as its own paragraph: 'Carcinoma'",
+  "p. 607: text outside the normal layout kept as its own paragraph: 'BASAL CELL CARCINOMA Treatment for BCC includes electrodesic'",
+  "p. 608: text outside the normal layout kept as its own paragraph: 'SQUAMOUS CELL CARCINOMA The principles for surgical manageme'",
+  "p. 609: text outside the normal layout kept as its own paragraph: 'MERKEL CELL CARCINOMA The epidemiology, clinical features, a'"
+ ],
+ "joins": 142,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

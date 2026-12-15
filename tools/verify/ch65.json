@@ -1,0 +1,28 @@
+{
+ "chapter": "65",
+ "title": "Interpreting Peripheral Blood Smears",
+ "pdf_pages": [
+  480,
+  486
+ ],
+ "printed_pages": [
+  "437",
+  "443"
+ ],
+ "files": [
+  "ch65_01_65-interpreting-peripheral-blood-smears.md"
+ ],
+ "words_pdf": 3533,
+ "words_book": 3533,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [],
+ "notes": [],
+ "joins": 23,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

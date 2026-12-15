@@ -1,0 +1,95 @@
+{
+ "chapter": "28",
+ "title": "Gait Disorders, Imbalance, and Falls",
+ "pdf_pages": [
+  220,
+  224
+ ],
+ "printed_pages": [
+  "177",
+  "181"
+ ],
+ "files": [
+  "ch28_01_prevalence-morbidity-and-mortality.md",
+  "ch28_02_anatomy-and-physiology.md",
+  "ch28_03_disorders-of-gait.md",
+  "ch28_04_approach-to-the-patient.md",
+  "ch28_05_disorders-of-balance.md",
+  "ch28_06_treatment.md"
+ ],
+ "words_pdf": 5339,
+ "words_book": 5342,
+ "words_only_in_pdf": {
+  "+/–Unsteady,": 1,
+  "+/–Normal": 1,
+  "+/–Hesitant,": 1
+ },
+ "words_only_in_book": {
+  "Normal": 1,
+  "+/–": 3,
+  "Unsteady,": 1,
+  "Hesitant,": 1
+ },
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "28-1",
+   "pdf_page": 220,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 13,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch28_table28-1.md",
+   "image": "images/ch28_p0220_table28-1.png",
+   "verified": true
+  },
+  {
+   "label": "28-2",
+   "pdf_page": 222,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 10,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch28_table28-2.md",
+   "image": "images/ch28_p0222_table28-2.png",
+   "verified": true
+  },
+  {
+   "label": "28-3",
+   "pdf_page": 223,
+   "status": "no-vrules",
+   "cols": 1,
+   "rows": 2,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch28_table28-3.md",
+   "image": "images/ch28_p0223_table28-3.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "p. 179: display-type text kept as its own paragraph: 'Slowly Progressive Disorder of Gait'",
+  "TABLE 28-3 (p. 180) not verified: no-vrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 181: display-type text kept as its own paragraph: 'Interventions to Reduce the Risk of Falls and Injury'"
+ ],
+ "joins": 75,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": false
+}

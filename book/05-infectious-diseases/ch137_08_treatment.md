@@ -1,0 +1,25 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 137: Intraabdominal Infections and Abscesses. Part 8 of 10. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch137_07_treatment.md -->
+
+## TREATMENT
+
+[p. 1075]
+
+<!-- float -->
+<!-- added: printed in display type outside the running text (p. 1075) -->
+Splenic Abscesses
+<!-- /float -->
+
+Because of the high mortality figures reported for splenic abscesses, splenectomy with adjunctive antibiotics has traditionally been considered standard treatment and remains the best approach for complex, multilocular abscesses or multiple abscesses. However, percutaneous drainage has worked well for single, small (<3-cm) abscesses in some studies and may also be useful for patients with high surgical risk. Patients undergoing splenectomy should be vaccinated against encapsulated organisms (Streptococcus pneumoniae, Haemophilus influenzae, Neisseria meningitidis). The most important factor in successful treatment of splenic abscesses is early diagnosis.
+
+#### Perinephric and Renal Abscesses
+
+Perinephric and renal abscesses are not common. The former accounted for only ~0.02% of hospital admissions and the latter for ~0.2% in Altemeier’s series of 540 intraabdominal abscesses. Before antibiotics became available, most renal and perinephric abscesses were hematogenous in origin, usually complicating prolonged bacteremia, with S. aureus most commonly recovered. Now, in contrast, >75% of perinephric and renal abscesses arise from a urinary tract infection. Infection ascends from the bladder to the kidney, with pyelonephritis preceding abscess development. Bacteria may directly invade the renal parenchyma from medulla to cortex. Local vascular channels within the kidney may facilitate the transport of organisms. Areas of abscess developing within the parenchyma may rupture into the perinephric space. The kidneys and adrenal glands are surrounded by a layer of perirenal fat that, in turn, is surrounded by Gerota’s fascia, which extends superiorly to the diaphragm and inferiorly to the pelvic fat. Abscesses extending into the perinephric space may track through Gerota’s fascia into the psoas or transversalis muscles, into the anterior peritoneal cavity, superiorly to the subdiaphragmatic space, or inferiorly to the pelvis. Of the risk factors that have been associated with the development of perinephric abscesses, the most important is concomitant nephrolithiasis obstructing urinary flow. Of patients with perinephric abscess, 20–60% have renal stones. Other structural abnormalities of the urinary tract, prior urologic surgery, trauma, and diabetes mellitus also have been identified as risk factors.
+
+The organisms most frequently encountered in perinephric and renal abscesses are E. coli, Proteus species, and Klebsiella species. E. coli, the aerobic species most commonly found in the colonic flora, seems to have unique virulence properties in the urinary tract, including factors promoting adherence to uroepithelial cells. The urease of Proteus species splits urea, thereby creating a more alkaline and more hospitable environment for bacterial proliferation. Proteus species are frequently found in association with large struvite stones caused by the precipitation of magnesium ammonium sulfate in an alkaline environment. These stones serve as a nidus for recurrent urinary tract infection. Although a single bacterial species is usually recovered from a perinephric or renal abscess, multiple species may be found. If a urine culture is not contaminated with periurethral flora and is found to contain more than one organism, a perinephric or renal abscess should be considered in the differential diagnosis. Urine cultures may also be polymicrobial in cases of bladder diverticulum.
+
+Candida species can cause renal abscesses. Fungi of this genus may spread to the kidney hematogenously or by ascension from the bladder. The hallmark of the latter route of infection is ureteral obstruction with large fungal balls.
+
+The presentation of perinephric and renal abscesses is quite nonspecific. Flank pain and abdominal pain are common. At least 50% of patients are febrile. Pain may be referred to the groin or leg, particularly with extension of infection. The diagnosis of perinephric abscess, like that of splenic abscess, is frequently delayed, and the mortality rate in some series is appreciable, although lower than in the past. Perinephric or renal abscess should be most seriously considered when a patient presents with symptoms and signs of pyelonephritis and remains febrile after 4 or 5 days of treatment. Moreover, when a urine culture yields a polymicrobial flora, when a patient is known to have renal stones, or when fever and pyuria coexist with a sterile urine culture, these diagnoses should be entertained.
+
+Renal ultrasonography and abdominal CT are the most useful diagnostic modalities. If a renal or perinephric abscess is diagnosed, nephrolithiasis should be excluded, especially when a high urinary pH suggests the presence of a urea-splitting organism.

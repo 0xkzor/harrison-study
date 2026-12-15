@@ -1,0 +1,39 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 472: Ectoparasite Infestations and Arthropod Injuries. Part 1 of 8. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+
+# 472 Ectoparasite Infestations and Arthropod Injuries
+
+[p. 3728]
+
+Silas A. Davidson, Scott A. Norton
+
+Ectoparasites include arthropods and creatures from other phyla that infest the skin or hair of animals; the host animals provide them with sustenance and shelter. The ectoparasites may remain on the superficial surfaces of the skin or hair, attached by mouthparts or with specialized claws. Other ectoparasites may penetrate the skin’s surface and reside in the epidermis, dermis, or subcutaneous tissues. Ectoparasites may inflict direct mechanical injury, consume blood or nutrients, induce hypersensitivity reactions, inoculate toxins, transmit pathogens, create openings in the skin for secondary bacterial infection, and incite fear or disgust. Human beings are obligate hosts for few ectoparasites but can serve as facultative, dead-end, or paratenic (accidental) hosts for many others. Of the organisms discussed in this chapter, only scabies mites (the hominis variety) and human-infesting lice are obligate parasites of humans.
+
+Arthropods that are capable of ectoparasitism or that can otherwise cause injury include insects (such as lice, fleas, bed bugs, wasps, ants, bees, and diverse kinds of flies), arachnids (spiders, scorpions, mites, and ticks), and myriapods (millipedes and centipedes). Several arthropods can cause uncomfortable reactions when they, their setae (hair-like growths), or their exudates come into contact with skin, mucous membranes, or ocular tissues.
+
+Certain nematodes (helminths), such as the hookworms (Chap. 239), are ectoparasitic in that they must enter the skin in some manner, then traverse the skin to reach deeper tissues, or migrate within the skin. Infrequently encountered ectoparasites in other animal phyla include pentastomes (armillifers or tongue worms) and leeches.
+
+Arthropods may cause injury when they attempt to take a blood meal or as they defend themselves by biting, stinging, or exuding venoms. Papular urticaria and other lesions caused by arthropod bites and stings are so diverse and variable (depending on the host’s health status and prior exposure to the arthropod’s saliva, venom, or other exudates) that it is difficult to identify the precise causative organism with visual examination alone without a bona fide specimen and taxonomic expertise. Specimens of the presumably offending arthropod should, whenever possible, be sampled directly (taken from the patient, ideally by medical personnel) or indirectly by using traps or other monitoring devices in the patient’s home or workplace. Samples sent to laboratories for identification should be properly fixed, preserved, and packaged. The patient’s history of travel and precautionary behaviors; occupational, recreational, and environmental exposures; and proximity to animals often helps the clinician and parasitologist resolve the cause.
+
+[p. 3729]
+
+### SCABIES
+
+The human itch mite, Sarcoptes scabiei var. hominis, is an obligate human ectoparasite and a common cause of itchy dermatosis, affecting ~250 million persons worldwide. Both the mites and the skin condition are called scabies. Gravid female mites (~0.3 mm in length) burrow superficially within the stratum corneum, depositing several eggs per day. Gravid adult females emerge to the skin’s surface about 8 days later, then (re)invade the skin of the same person or another host. Newly fertilized female mites are transferred between people mainly by direct skin-to-skin contact. Transmission is facilitated by crowding, poor hygiene, and close physical contact with other people. Generally, scabies mites die within a day or so if not on a suitable host. Transmission by sharing contaminated bedding or clothing occurs less frequently than commonly thought. Outbreaks are known to occur in preschools, hospitals, nursing homes, prisons, other institutional residences, and other congregate settings.
+
+The rash and pruritus associated with scabies arise from a sensitization reaction to mites and their secretions/excretions. A person’s initial infestation typically remains asymptomatic for up to 6 weeks before intense pruritus starts. Reinfestation, however, promptly induces a hypersensitivity reaction. Burrows become surrounded by inflammatory infiltrates composed of eosinophils, lymphocytes, and histiocytes. Infested individuals often feel generalized pruritus, not just in the most heavily involved areas.
+
+Pruritus typically intensifies at night and after hot showers. Burrows appear as dark wavy lines in the upper epidermis and are 3–15 mm long (Fig. 472-1). Classic burrows are often difficult to find because most patients have perhaps only 10–15 burrows. However, most burrows are obscured by excoriations or secondary bacterial infections. Scabietic lesions are most common on the volar wrists and along the digital web spaces. In males, the genitalia (penile glans and shaft and the scrotum) are nearly always involved. Small papules and vesicles, often accompanied by eczematous plaques, pustules, or nodules, appear symmetrically at those sites. The axillae and other intertriginous areas; around the navel and belt line; and the buttocks and upper thighs are also common sites. Except in infants, the face, scalp, neck, palms, and soles are usually spared.
+
+Hyperinfestation with thousands of mites, a condition known as crusted scabies (formerly Norwegian scabies), may result from glucocorticoid use, immunodeficiency (including that due to HIV/AIDS), and neurologic or psychiatric disorders that dampen the itch or impair the scratch response. Crusted scabies often resembles psoriasis: both are characterized by widespread thick yellowish-white keratotic crusts, scaly plaques, and dystrophic nails. Characteristic burrows are not seen in crusted scabies, and patients are often not itchy, even though their infestations are highly contagious and have been responsible for outbreaks of common scabies in hospitals.
+
+<!-- float -->
+[p. 3729]
+
+![FIGURE 472-1](../../images/14-poisoning-drug-overdose-and-envenomation/ch472_p3772_fig472-1.png)
+
+FIGURE 472-1 Scabies burrows. Scabies mites create short, delicate, linear burrows within the superficial epidermis. Although burrows are pathognomonic for scabies, most have been altered by scratching or secondary bacterial infection.
+
+Description (added): none written. Open the picture to see the figure.
+<!-- /float -->
+
+Scabies should be in the differential diagnosis for patients with pruritus and symmetric superficial, excoriated, papulovesicular skin lesions in characteristic locations, particularly if they have had direct and prolonged contact with an infested person. The diagnosis can be confirmed by microscopic examination of material scraped from burrows. Burrows should be sought and unroofed with a sterile needle or scalpel blade, and the scrapings should be examined microscopically for mites, eggs, and fecal pellets. Examination of skin scrapings; biopsy specimens; material obtained by clear cellophane tape or cyanoacrylate adhesive lifted from lesions; dermatoscopic imaging of papulovesicular lesions; and microscopic inspection of clear cellophane tape lifted from lesions also may be diagnostic. In the absence of identifiable mites or eggs, a clinical diagnosis is based on a triad of pruritus, findings on physical examination, and an epidemiologic link. Unrelated skin diseases are frequently misdiagnosed as scabies, particularly in presumed “outbreak” situations. Sarcoptes mites of other mammals may cause transient irritation, but they do not reside or reproduce in human hosts. In some Australian Aboriginal communities, household dogs may serve as reservoirs for human scabies mites.

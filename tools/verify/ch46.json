@@ -1,0 +1,33 @@
+{
+ "chapter": "46",
+ "title": "Exercise Intolerance",
+ "pdf_pages": [
+  334,
+  336
+ ],
+ "printed_pages": [
+  "291",
+  "293"
+ ],
+ "files": [
+  "ch46_01_pathobiology.md",
+  "ch46_02_signs-and-symptoms.md",
+  "ch46_03_specific-disorders.md"
+ ],
+ "words_pdf": 916,
+ "words_book": 916,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [],
+ "notes": [
+  "p. 293: display-type text kept as its own paragraph: 'Section 6 Alterations in Gastrointestinal'",
+  "p. 293: display-type text kept as its own paragraph: 'Function'"
+ ],
+ "joins": 14,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

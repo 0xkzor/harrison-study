@@ -1,0 +1,90 @@
+{
+ "chapter": "15",
+ "title": "Chest Discomfort",
+ "pdf_pages": [
+  145,
+  152
+ ],
+ "printed_pages": [
+  "102",
+  "109"
+ ],
+ "files": [
+  "ch15_01_epidemiology-and-natural-history.md",
+  "ch15_02_causes-of-chest-discomfort.md",
+  "ch15_03_approach-to-the-patient.md"
+ ],
+ "words_pdf": 6879,
+ "words_book": 6879,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "15-1",
+   "pdf_page": 146,
+   "status": "ruled",
+   "cols": 6,
+   "rows": 9,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch15_table15-1.md",
+   "image": "images/ch15_p0146_table15-1.png",
+   "verified": true
+  },
+  {
+   "label": "15-2",
+   "pdf_page": 148,
+   "status": "no-hrules",
+   "cols": 4,
+   "rows": 19,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch15_table15-2.md",
+   "image": "images/ch15_p0148_table15-2.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "p. 104: display-type text kept as its own paragraph: 'Chest Discomfort'",
+  "TABLE 15-2 (p. 105) not verified: no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 105: text outside the normal layout kept as its own paragraph: 'HISTORY The evaluation of nontraumatic chest discomfort reli'",
+  "p. 105: text outside the normal layout kept as its own paragraph: 'Quality of Pain  The quality of chest discomfort alone is ne'",
+  "p. 105: text outside the normal layout kept as its own paragraph: 'Location of Discomfort  A substernal location with radiation'",
+  "p. 106: text outside the normal layout kept as its own paragraph: 'location should prompt consideration of esophageal pain; how'",
+  "p. 106: text outside the normal layout kept as its own paragraph: 'Exacerbation by eating suggests a gastrointestinal etiology '",
+  "p. 106: text outside the normal layout kept as its own paragraph: 'Past Medical History  The past medical history is useful in '",
+  "p. 106: text outside the normal layout kept as its own paragraph: 'PHYSICAL EXAMINATION In addition to providing an initial ass'",
+  "p. 106: text outside the normal layout kept as its own paragraph: 'General  The patient’s general appearance is helpful in esta'",
+  "p. 106: text outside the normal layout kept as its own paragraph: 'Vital Signs  Significant tachycardia and hypotension are ind'",
+  "p. 106: text outside the normal layout kept as its own paragraph: 'Pulmonary  Examination of the lungs may localize a primary p'",
+  "p. 106: text outside the normal layout kept as its own paragraph: 'Cardiac  The jugular venous pulse is often normal in patient'",
+  "p. 106: text outside the normal layout kept as its own paragraph: 'Abdominal  Localizing tenderness on the abdominal exam is us'",
+  "p. 107: text outside the normal layout kept as its own paragraph: 'Extremities  Vascular pulse deficits may reflect underlying '",
+  "p. 107: text outside the normal layout kept as its own paragraph: 'Musculoskeletal  Pain arising from the costochondral and cho'",
+  "p. 107: text outside the normal layout kept as its own paragraph: 'ELECTROCARDIOGRAPHY Electrocardiography is crucial in the ev'",
+  "p. 107: text outside the normal layout kept as its own paragraph: 'CHEST RADIOGRAPHY (See Chap. A12) Plain radiography of the c'",
+  "p. 107: text outside the normal layout kept as its own paragraph: 'CARDIAC BIOMARKERS Laboratory testing in patients with acute'",
+  "p. 108: text outside the normal layout kept as its own paragraph: 'INTEGRATIVE DECISION-AIDS Multiple clinical algorithms have '",
+  "p. 108: text outside the normal layout kept as its own paragraph: 'CT Angiography (See Chap. 248)  CT angiography has emerged a'",
+  "p. 108: text outside the normal layout kept as its own paragraph: 'Stress Nuclear Perfusion Imaging or Stress Echocardiography '",
+  "p. 109: text outside the normal layout kept as its own paragraph: 'EXERCISE ELECTROCARDIOGRAPHY Exercise electrocardiography ha'",
+  "p. 109: text outside the normal layout kept as its own paragraph: 'OTHER NONINVASIVE STUDIES Other noninvasive imaging studies '",
+  "p. 109: text outside the normal layout kept as its own paragraph: 'Echocardiography  Echocardiography (nonstress) is not routin'",
+  "p. 109: text outside the normal layout kept as its own paragraph: 'MRI (See Chap. 248)  Cardiac magnetic resonance (CMR) imagin'"
+ ],
+ "joins": 106,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

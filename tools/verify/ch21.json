@@ -1,0 +1,171 @@
+{
+ "chapter": "21",
+ "title": "Fever and Rash",
+ "pdf_pages": [
+  180,
+  192
+ ],
+ "printed_pages": [
+  "137",
+  "149"
+ ],
+ "files": [
+  "ch21_01_approach-to-the-patient.md"
+ ],
+ "words_pdf": 7784,
+ "words_book": 7808,
+ "words_only_in_pdf": {
+  "————160": 1,
+  "————63": 1,
+  "————160,": 1,
+  "—————h": 3
+ },
+ "words_only_in_book": {
+  "—": 24,
+  "160": 1,
+  "63": 1,
+  "160,": 1,
+  "—h": 3
+ },
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "21-1",
+   "pdf_page": 181,
+   "status": "ruled",
+   "cols": 6,
+   "rows": 15,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch21_table21-1.md",
+   "image": "images/ch21_p0181_table21-1.png",
+   "verified": true
+  },
+  {
+   "label": "21-1",
+   "pdf_page": 182,
+   "status": "ruled",
+   "cols": 6,
+   "rows": 13,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch21_table21-1_2.md",
+   "image": "images/ch21_p0182_table21-1.png",
+   "verified": true
+  },
+  {
+   "label": "21-1",
+   "pdf_page": 183,
+   "status": "ruled",
+   "cols": 6,
+   "rows": 12,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch21_table21-1_3.md",
+   "image": "images/ch21_p0183_table21-1.png",
+   "verified": true
+  },
+  {
+   "label": "21-1",
+   "pdf_page": 184,
+   "status": "ruled",
+   "cols": 6,
+   "rows": 11,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch21_table21-1_4.md",
+   "image": "images/ch21_p0184_table21-1.png",
+   "verified": true
+  },
+  {
+   "label": "21-1",
+   "pdf_page": 185,
+   "status": "ruled",
+   "cols": 6,
+   "rows": 9,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch21_table21-1_5.md",
+   "image": "images/ch21_p0185_table21-1.png",
+   "verified": true
+  },
+  {
+   "label": "21-1",
+   "pdf_page": 186,
+   "status": "ruled",
+   "cols": 6,
+   "rows": 11,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch21_table21-1_6.md",
+   "image": "images/ch21_p0186_table21-1.png",
+   "verified": true
+  },
+  {
+   "label": "21-1",
+   "pdf_page": 187,
+   "status": "ruled",
+   "cols": 6,
+   "rows": 14,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch21_table21-1_7.md",
+   "image": "images/ch21_p0187_table21-1.png",
+   "verified": true
+  },
+  {
+   "label": "21-1",
+   "pdf_page": 188,
+   "status": "ruled",
+   "cols": 6,
+   "rows": 7,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch21_table21-1_8.md",
+   "image": "images/ch21_p0188_table21-1.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 137: display-type text kept as its own paragraph: 'Fever and Rash'",
+  "p. 137: text outside the normal layout kept as its own paragraph: 'PHYSICAL EXAMINATION A thorough physical examination entails'"
+ ],
+ "joins": 43,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": true
+}

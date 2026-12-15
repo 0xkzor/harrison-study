@@ -1,0 +1,62 @@
+{
+ "chapter": "2",
+ "title": "Promoting Good Health",
+ "pdf_pages": [
+  51,
+  56
+ ],
+ "printed_pages": [
+  "8",
+  "13"
+ ],
+ "files": [
+  "ch2_01_2-promoting-good-health.md",
+  "ch2_02_approach-to-the-patient.md"
+ ],
+ "words_pdf": 6802,
+ "words_book": 6802,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "2-1",
+   "pdf_page": 53,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 2,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch2_table2-1.md",
+   "image": "images/ch2_p0053_table2-1.png",
+   "verified": true
+  },
+  {
+   "label": "2-2",
+   "pdf_page": 55,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 5,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch2_table2-2.md",
+   "image": "images/ch2_p0055_table2-2.png",
+   "verified": true
+  }
+ ],
+ "notes": [],
+ "joins": 78,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

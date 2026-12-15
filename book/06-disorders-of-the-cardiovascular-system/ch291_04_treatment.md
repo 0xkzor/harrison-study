@@ -1,0 +1,15 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 291: Diseases of the Aorta. Part 4 of 7. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch291_03_treatment.md -->
+
+## TREATMENT
+
+[p. 2168]
+
+<!-- float -->
+<!-- added: printed in display type outside the running text (p. 2168) -->
+Abdominal Aortic Aneurysms
+<!-- /float -->
+
+Many of the treatment recommendations for abdominal aortic aneurysms are derived from the AHA/ACC Aortic Disease Practice Guidelines. Statins are indicated to reduce the risk of cardiovascular events related to atherosclerosis. Medical therapies, such as β-adrenergic blockers and renin-angiotensin inhibitors, have not proven effective in reducing the rate of aneurysm growth. Nonetheless, antihypertensive therapy to lower the blood pressure to <130/<80 mmHg is recommended to reduce the risk of adverse cardiovascular events. Similarly, antiplatelet agents, such as aspirin, are recommended in patients with abdominal aortic aneurysms to reduce the risk of adverse cardiovascular outcomes, but their effects on abdominal aortic aneurysm–specific outcomes are not established. Operative repair of the aneurysm with insertion of a prosthetic graft or endovascular placement of an aortic stent graft (Fig. 291-3B) is indicated for abdominal aortic aneurysms of any size that are expanding rapidly or are associated with symptoms. For asymptomatic aneurysms, abdominal aortic aneurysm repair is indicated if the diameter is ≥5.5 cm in men and ≥5.0 cm in women. In randomized trials of patients with abdominal aortic aneurysms <5.5 cm, there was no difference in the long-term (>8-year) mortality rate between those followed with ultrasound surveillance and those undergoing elective endovascular or surgical repair. The risk of rupture, however, was higher in woman than in men at smaller diameters. Thus, serial noninvasive follow-up of smaller aneurysms [p. 2169] (<5.5 cm in men and <5.0 cm in women) is an alternative to immediate repair. The decision to perform an open surgical operation or endovascular repair is based in part on the vascular anatomy and comorbid conditions. Endovascular repair of abdominal aortic aneurysms has a lower short-term morbidity rate but a comparable long-term mortality rate with open surgical reconstruction. Long-term surveillance with CT or MR aortography is indicated after endovascular repair to detect leaks and possible aneurysm expansion.
+
+In surgical candidates, careful preoperative cardiac and general medical evaluations (followed by appropriate therapy for complicating conditions) are essential. Preexisting coronary artery disease, congestive heart failure, pulmonary disease, diabetes mellitus, and advanced age add to the risk of surgery. With careful preoperative cardiac evaluation and postoperative care, the operative mortality rate approximates 1–2%. After acute rupture, the mortality rate of emergent operation is 45–50%. Endovascular repair with stent placement is an alternative approach to treat ruptured aneurysms and may be associated with a lower mortality rate.

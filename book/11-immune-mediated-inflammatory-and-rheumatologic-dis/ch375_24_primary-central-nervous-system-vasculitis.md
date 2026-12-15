@@ -1,0 +1,10 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 375: The Vasculitis Syndromes. Part 24 of 29. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch375_23_treatment.md -->
+
+## PRIMARY CENTRAL NERVOUS SYSTEM VASCULITIS
+
+[p. 2906]
+
+Primary CNS vasculitis is an uncommon clinicopathologic entity characterized by vasculitis restricted to the vessels of the CNS without other apparent systemic vasculitis. The inflammatory process is usually composed of mononuclear cell infiltrates with or without granuloma formation.
+
+Patients may present with headaches, altered mental function, and focal neurologic defects. Systemic symptoms are generally absent. Devastating neurologic abnormalities may occur depending on the extent of vessel involvement. The diagnosis can be suggested by abnormal magnetic resonance imaging of the brain, an abnormal lumbar puncture, and/or demonstration of characteristic vessel abnormalities on arteriography (Fig. 375-4), but it is confirmed by biopsy of the brain parenchyma and leptomeninges. In the absence of a brain biopsy, care should be taken not to misinterpret as true primary vasculitis arteriographic abnormalities that might actually be related to another cause. An important entity in the differential diagnosis is reversible cerebral vasoconstrictive syndrome, which typically presents with “thunderclap” headache and is associated with reversible arteriographic abnormalities that mimic primary CNS vasculitis. Other diagnostic considerations include infection, atherosclerosis, emboli, connective tissue disease, sarcoidosis, malignancy, and drug-associated causes. The prognosis of granulomatous primary CNS vasculitis is poor; however, some reports indicate that glucocorticoid therapy, alone or together with cyclophosphamide administered as described above, has induced clinical remissions. Following disease remission, cyclophosphamide should be switched to azathioprine or mycophenolate mofetil as these have good penetration into the CNS.

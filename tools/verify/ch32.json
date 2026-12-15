@@ -1,0 +1,50 @@
+{
+ "chapter": "32",
+ "title": "Aphasia, Memory Loss, and Other Cognitive Disorders",
+ "pdf_pages": [
+  243,
+  252
+ ],
+ "printed_pages": [
+  "200",
+  "209"
+ ],
+ "files": [
+  "ch32_01_the-left-perisylvian-network-for-language-and-aphasias-in-st.md",
+  "ch32_02_the-parietofrontal-network-for-spatial-orientation.md",
+  "ch32_03_the-occipitotemporal-network-for-face-and-object-recognition.md",
+  "ch32_04_limbic-network-for-explicit-memory-and-amnesia.md",
+  "ch32_05_the-prefrontal-network-for-executive-function-and-behavior.md",
+  "ch32_06_caring-for-patients-with-deficits-of-higher-cerebral-functio.md"
+ ],
+ "words_pdf": 9738,
+ "words_book": 9738,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "32-1",
+   "pdf_page": 244,
+   "status": "ruled",
+   "cols": 5,
+   "rows": 11,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch32_table32-1.md",
+   "image": "images/ch32_p0244_table32-1.png",
+   "verified": true
+  }
+ ],
+ "notes": [],
+ "joins": 143,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

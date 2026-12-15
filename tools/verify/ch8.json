@@ -1,0 +1,127 @@
+{
+ "chapter": "8",
+ "title": "The Value of the Physical Examination in Modern Medicine",
+ "pdf_pages": [
+  89,
+  94
+ ],
+ "printed_pages": [
+  "46",
+  "51"
+ ],
+ "files": [
+  "ch8_01_8-the-value-of-the-physical-examination-in-modern-medicine.md"
+ ],
+ "words_pdf": 6499,
+ "words_book": 6500,
+ "words_only_in_pdf": {
+  "Making": 1
+ },
+ "words_only_in_book": {
+  "Mak": 1,
+  "ing": 1
+ },
+ "running_text_order_diffs": [
+  [
+   "replace",
+   [
+    "Making"
+   ],
+   [
+    "Mak",
+    "ing"
+   ]
+  ]
+ ],
+ "n_order_diffs": 1,
+ "tables": [
+  {
+   "label": "8-1",
+   "pdf_page": 90,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 6,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch8_table8-1.md",
+   "image": "images/ch8_p0090_table8-1.png",
+   "verified": true
+  },
+  {
+   "label": "8-3",
+   "pdf_page": 91,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 25,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch8_table8-3.md",
+   "image": "images/ch8_p0091_table8-3.png",
+   "verified": true
+  },
+  {
+   "label": "8-2",
+   "pdf_page": 91,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 12,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch8_table8-2.md",
+   "image": "images/ch8_p0091_table8-2.png",
+   "verified": true
+  },
+  {
+   "label": "8-4",
+   "pdf_page": 92,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 7,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch8_table8-4.md",
+   "image": "images/ch8_p0092_table8-4.png",
+   "verified": true
+  },
+  {
+   "label": "8-5",
+   "pdf_page": 93,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 7,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch8_table8-5.md",
+   "image": "images/ch8_p0093_table8-5.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 48: text outside the normal layout kept as its own paragraph: 'Abbreviation: NS, not significant (i.e., the likelihood rati'"
+ ],
+ "joins": 51,
+ "pages_with_little_text": [],
+ "text_check": "FAIL",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": true
+}

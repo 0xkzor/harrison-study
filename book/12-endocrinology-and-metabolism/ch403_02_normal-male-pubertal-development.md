@@ -1,0 +1,22 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 403: Disorders of the Testes and Male Reproductive System. Part 2 of 18. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch403_01_development-and-structure-of-the-testis.md -->
+
+## NORMAL MALE PUBERTAL DEVELOPMENT
+
+[p. 3102]
+
+Puberty commonly refers to the maturation of the reproductive axis, initiation of gametogenesis, rhythmic sex hormone secretion, and the development of secondary sex characteristics. In addition to reproductive hormones, it requires a coordinated response of multiple hormonal systems including metabolic signals (e.g., leptin), as well as the adrenal and growth hormone (GH, IGF-1) axes (Fig. 403-1). The development of secondary sex characteristics is initiated by adrenarche, which usually occurs between 6 and 8 years of age when the adrenal gland begins to produce greater amounts of androgens from the zona reticularis, the principal site of dehydroepiandrosterone (DHEA) production. The sex maturation process is accelerated by the activation of the hypothalamic-pituitary axis and the production of gonadotropin-releasing hormone (GnRH). The GnRH pulse generator in the infundibular [p. 3103] nucleus is active during fetal life and early infancy but is restrained until the early stages of puberty by a neuroendocrine brake imposed by the inhibitory actions of glutamate and γ-aminobutyric acid (GABA) in the mediobasal hypothalamus and neuropeptide Y. Kisspeptin 1 (kiss1), neurokinin B, dynorophin (KNDy) neurons in the arcuate nucleus and possibly other kiss1 neurons in the anteroventral periventricular nucleus (AVPV), and neurons producing neuropeptide Y (NPY), agouti-related protein (AgRP), pro-opiomelanocortin (POMC), and cocaine and amphetamine-regulated transcript (CART) play an important role in the control of puberty. The Kisspeptin pathway plays a critical role in puberty. Individuals with mutations of G protein-coupled kisspeptin receptor fail to enter puberty. Infusion of the Kiss1 is sufficient to induce premature puberty in nonhuman primates. Kisspeptin signaling plays an important role in mediating the feedback action of sex steroids on gonadotropin secretion and in regulating the tempo of sexual maturation at puberty. The metabolic control of puberty is mediated via the action of leptin secreted by adipocytes, and by neurons expressing NPY and AgRP, and by POMC and CART expressing neurons that transmit the energy sensing signals communicated by leptin to the Kiss1 neurons. MKRN3, an imprinted gene encoding makorin ring finger protein 3, serves as an upstream inhibitor of GnRH secretion and plays an important role in directing the onset of puberty. Leptin plays a permissive role in the resurgence of GnRH secretion at the onset of puberty, as leptin-deficient individuals also fail to enter puberty (Chap. 413). The adipocyte hormone leptin, the gut hormone ghrelin, neuropeptide Y, AgRP, CART, and kiss 1 integrate the signals originating in energy stores and metabolic tissues and control the onset of puberty through regulation of GnRH secretion. Energy deficit and excess and metabolic stress are associated with disturbed reproductive maturation and timing of puberty.
+
+<!-- float -->
+[p. 3102]
+
+![FIGURE 403-1](../../images/12-endocrinology-and-metabolism/ch403_p3145_fig403-1.png)
+
+FIGURE 403-1 Pubertal events in males. Sexual maturity ratings for genitalia and pubic hair and divided into five stages.
+
+Description (added): none written. Open the picture to see the figure.
+<!-- /float -->
+
+[p. 3103]
+
+The early stages of puberty are characterized by nocturnal surges of LH and FSH. Growth of the testes is usually the first clinical sign of puberty, reflecting an increase in seminiferous tubule volume. Increasing levels of testosterone deepen the voice and stimulate muscle growth. Conversion of testosterone to DHT leads to growth of the external genitalia and pubic hair. DHT also stimulates prostate and facial hair growth and initiates recession of the temporal hairline. The growth spurt occurs at a testicular volume of ~10–12 mL. GH increases early in puberty and is stimulated in part by the rise in gonadal steroids. GH increases the level of insulin-like growth factor 1 (IGF-1), which enhances linear bone growth. The prolonged pubertal exposure to gonadal steroids (mainly estradiol) ultimately induces epiphyseal closure and limits further bone growth.

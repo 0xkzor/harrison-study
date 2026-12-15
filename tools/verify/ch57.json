@@ -1,0 +1,70 @@
+{
+ "chapter": "57",
+ "title": "Hypercalcemia and Hypocalcemia",
+ "pdf_pages": [
+  405,
+  409
+ ],
+ "printed_pages": [
+  "362",
+  "366"
+ ],
+ "files": [
+  "ch57_01_hypercalcemia.md",
+  "ch57_02_treatment.md",
+  "ch57_03_hypocalcemia.md",
+  "ch57_04_treatment.md"
+ ],
+ "words_pdf": 4797,
+ "words_book": 4797,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "57-1",
+   "pdf_page": 405,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 42,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch57_table57-1.md",
+   "image": "images/ch57_p0405_table57-1.png",
+   "verified": false
+  },
+  {
+   "label": "57-2",
+   "pdf_page": 406,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 50,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch57_table57-2.md",
+   "image": "images/ch57_p0406_table57-2.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "TABLE 57-1 (p. 362) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 362: text outside the normal layout kept as its own paragraph: 'Abbreviations: CaSR, calcium sensor receptor; FHH, familial '",
+  "TABLE 57-2 (p. 363) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 364: display-type text kept as its own paragraph: 'Hypercalcemia'",
+  "p. 366: display-type text kept as its own paragraph: 'Hypocalcemia'"
+ ],
+ "joins": 76,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

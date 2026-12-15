@@ -1,0 +1,21 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 495: Complementary and Integrative Therapies and Practices. Part 1 of 7. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+
+# 495 Complementary and Integrative Therapies and Practices
+
+[p. 3924]
+
+Helene M. Langevin
+
+The search for health and improved well-being includes many treatments, practices, and systems of care that may have originated outside conventional medicine but are gradually being folded into mainstream health care. The current health care system is fragmented, often emphasizing the pharmacologic treatment of disease alone, while often neglecting the promotion, support, and, importantly, restoration of health. Though the disease-focused model is dominant in our research and health care ecosystem, there has been a longstanding awareness that many chronic diseases, including pain conditions, can be prevented or better managed by incorporating nonpharmacologic interventions such as nutrition, exercise, and stress management into care, with an emphasis on understanding the person as a whole. Many complementary practices follow this model, and there is preliminary evidence indicating that these approaches lead to improved self-care, a better personal sense of well-being, and a greater commitment to a healthy lifestyle. Integrative health emphasizes not only the integration of complementary and conventional care but also an integrative approach to treatment of the whole person. This includes expanding our understanding of how physiologic systems interact with one another and of the connections between physical, psychological, and social aspects of health. Integrative health also includes striving for a better understanding of “salutogenesis” or pathogenesis in reverse, meaning the process by which health is restored when recovering from an injury, acute illness, or the exacerbation of a chronic disease, or when a “predisease” condition such as prediabetes or prehypertension is reversed through changes in behavior rather than pharmacologic treatment.
+
+## DEFINITIONS AND SCOPE
+
+Complementary health therapies and practices include a broad range of practices, interventions, and natural products that are not typically part of conventional medical care (Table 495-1). The term complementary refers to the use of these practices together with conventional therapies and is increasingly preferred to the term alternative, which denotes usage as a substitute for standard care.
+
+The term integrative health care refers to conventional and complementary therapies and practices used together in a coordinated way. Integrative health also emphasizes care of the whole person that aims to improve health in multiple interconnected domains: social, psychological, and physical, including multiple organs and systems.
+
+The term whole person health involves looking at the whole person—not just separate organs or body systems—and considering multiple factors that promote either health or disease. It means helping and empowering individuals, families, communities, and populations to improve their health in multiple interconnected biological, behavioral, social, and environmental areas. Instead of treating a specific disease, whole person health focuses on restoring health, promoting resilience, and preventing diseases across a lifespan.
+
+The use of integrative approaches to health and well-being has grown within care settings across the United States. Researchers are currently exploring the potential benefits of integrative health in a variety of situations, including pain management for military personnel and veterans, relief of symptoms in cancer patients and survivors, and programs to promote healthy behaviors.
+
+Although complementary therapies and practices vary widely, it is useful to classify them by their primary therapeutic input, which may be dietary (e.g., diet, herbs), psychological (e.g., meditation), physical (e.g., massage, acupuncture), or the combination of psychological and physical (e.g., yoga, tai chi). Although some complementary health practices are recommended or provided by a physician or a complementary health care provider such as a chiropractor, acupuncturist, or naturopathic practitioner, many of these practices are undertaken as “self-care.” Although some are reimbursed, most are paid for out of pocket.

@@ -1,0 +1,40 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 311: Approach to the Patient with Critical Illness. Part 3 of 8. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch311_02_shock-see-also-chap-314.md -->
+
+## RESPIRATORY FAILURE
+
+[p. 2294]
+
+Respiratory failure is one of the most common reasons for ICU admission. In some ICUs, ≥75% of patients require mechanical ventilation during their stay. Respiratory failure can be categorized mechanistically on the basis of pathophysiologic derangements in respiratory function.
+
+### TYPE I: ACUTE HYPOXEMIC RESPIRATORY FAILURE
+
+This type of respiratory failure occurs with alveolar flooding and subsequent ventilation-perfusion mismatch and intrapulmonary shunt physiology. Alveolar flooding may be a consequence of pulmonary edema, lung injury, pneumonia, or alveolar hemorrhage. Pulmonary edema can be further categorized as occurring due to elevated pulmonary microvascular pressures, as seen in heart failure and intravascular volume overload or ARDS (“low-pressure pulmonary edema,” Chap. 312). This syndrome is defined by acute onset (≤1 week) of bilateral opacities on chest imaging that are not fully explained by cardiac failure or fluid overload and often includes ventilation-perfusion mismatch and shunt physiology requiring positive end-expiratory pressure (PEEP). A new global definition for ARDS has been proposed that does not rely upon chest radiography, arterial blood gases, or use of ventilatory support with PEEP. Type I respiratory failure occurs in clinical settings such as sepsis, gastric aspiration, pneumonia, COVID-19 (Chap. 205), near-drowning, multiple blood transfusions, and pancreatitis. The mortality rate among patients with ARDS was traditionally very high (50–70%), although changes in patient care have led to mortality rates closer to 30% (see below). The COVID-19 pandemic resulted in a substantially increased incidence of viral-mediated ARDS.
+
+It is well established that mechanical ventilation of patients with ARDS may propagate lung injury. As seen in Fig. 311-5, the pressure-volume relationship of the lung in ARDS is not linear. Alveoli may collapse at very low lung volumes. Animal studies have suggested that repeated stretching and overdistention of injured alveoli during mechanical ventilation can further injure the lung. Concern over this alveolar overdistention, termed ventilator-induced “volutrauma,” led to a multicenter, randomized, prospective trial comparing traditional ventilator strategies for ARDS (large tidal volume: 12 mL/kg of ideal body weight) with a low tidal volume (6  mL/kg of ideal body weight). This study showed a dramatic reduction in mortality rate in the low-tidal-volume group from that in the high-tidal-volume group (31 vs 39.8%). Other studies have suggested that large tidal volumes may lead to ARDS in patients who initially do [p. 2295] not have this problem. Prone positioning has been shown to improve survival in those with severe ARDS and has been more broadly applied in many centers in COVID-19 ARDS. Select patients may benefit from neuromuscular blockade in ARDS. In addition, a “fluid-conservative” management strategy (maintaining a low central venous pressure [CVP] or pulmonary capillary wedge pressure [PCWP]) is associated with fewer days of mechanical ventilation than a “fluid-liberal” strategy (maintaining a relatively high CVP or PCWP) in ARDS in those patients who have been resuscitated from shock. There is growing interest in avoiding intubation in patients with ARDS by the use of a variety of devices, such as masks, high-flow oxygen delivery systems, and helmets for respiratory support that were more broadly applied during the COVID pandemic and likely more so in resource-limited settings when feasible; however, this must be balanced by concern that higher tidal volumes during spontaneous breathing with these devices could result in progression of preexisting lung injury.
+
+<!-- float -->
+[p. 2295]
+
+![FIGURE 311-5](../../images/08-critical-care-medicine/ch311_p2338_fig311-5.png)
+
+FIGURE 311-5 Pressure-volume relationship in the lungs of a patient with acute respiratory distress syndrome (ARDS). At the lower inflection point, collapsed alveoli begin to open and lung compliance changes. At the upper deflection point, alveoli become overdistended. The shape and size of alveoli are illustrated at the top of the figure.
+
+Description (added): none written. Open the picture to see the figure.
+<!-- /float -->
+
+### TYPE II RESPIRATORY FAILURE: HYPERCAPNEIC RESPIRATORY FAILURE
+
+This type of respiratory failure is a consequence of alveolar hypoventilation and results from the inability to eliminate carbon dioxide effectively. Mechanisms are categorized by impaired central nervous system (CNS) drive to breathe (colloquially termed, “won’t breathe”), impaired strength with failure of neuromuscular function in the respiratory system, and increased load(s) on the respiratory system (with the latter two colloquially termed, “can’t breathe”). Reasons for diminished CNS drive to breathe include drug overdose, brainstem injury, sleep-disordered breathing, and severe hypothyroidism. Reduced strength can be due to impaired neuromuscular transmission (e.g., myasthenia gravis, Guillain-Barré syndrome, amyotrophic lateral sclerosis) or respiratory muscle weakness (e.g., myopathy, electrolyte derangements, fatigue).
+
+The overall load on the respiratory system can be subclassified into resistive loads (e.g., bronchospasm), loads due to reduced lung compliance (e.g., alveolar edema, atelectasis, intrinsic positive end-expiratory pressure [auto-PEEP]—see below), loads due to reduced chest wall compliance (e.g., pneumothorax, pleural effusion, abdominal distention), and loads due to increased minute ventilation requirements (e.g., pulmonary embolus with increased dead-space fraction, sepsis).
+
+The mainstays of therapy for hypercapnic respiratory failure are directed at reversing the underlying cause(s) of ventilatory failure. Noninvasive positive-pressure ventilation with a tight-fitting facial or nasal mask, with avoidance of endotracheal intubation, may stabilize these patients in certain circumstances. This approach has been shown to be beneficial in treating patients with exacerbations of chronic obstructive pulmonary disease; it has been tested less extensively in other kinds of respiratory failure but may be attempted nonetheless with close monitoring in the absence of contraindications (e.g., hemodynamic instability, inability to protect the airway, respiratory arrest, significant airway secretions, significant aspiration risk).
+
+### TYPE III RESPIRATORY FAILURE: LUNG ATELECTASIS
+
+This form of respiratory failure results from lung atelectasis. Because atelectasis occurs so commonly in the perioperative period, this form is also called perioperative respiratory failure. After general anesthesia, decreases in functional residual capacity lead to collapse of dependent lung units. Such atelectasis can be treated by frequent changes in position, chest physiotherapy, upright positioning, and control of incisional and/or abdominal pain. Noninvasive positive-pressure ventilation may also be used to reverse regional atelectasis.
+
+### TYPE IV RESPIRATORY FAILURE: METABOLIC DEMANDS
+
+This form most often results from hypoperfusion of respiratory muscles in patients in shock. Normally, respiratory muscles consume <5% of total cardiac output and oxygen delivery. Patients in shock often experience respiratory distress due to pulmonary edema (e.g., in cardiogenic shock), lactic acidosis, and anemia. In this setting, up to 40% of cardiac output may be distributed to the respiratory muscles. Intubation and mechanical ventilation can allow redistribution of the cardiac output away from the respiratory muscles and back to vital organs while the shock is treated. In addition, other causes of significant metabolic acidosis might require ventilatory support while reversal of the underlying cause of the acidosis is addressed.

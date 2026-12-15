@@ -1,0 +1,19 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 153: Streptococcal Infections. Part 12 of 21. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch153_11_treatment.md -->
+
+## TREATMENT
+
+[p. 1212]
+
+<!-- float -->
+<!-- added: printed in display type outside the running text (p. 1212) -->
+Streptococcal Toxic Shock Syndrome
+<!-- /float -->
+
+High-dose penicillin is the agent of choice for streptococcal TSS. For empiric treatment of sepsis before the etiology is known, a broad-spectrum antibiotic regimen should include an agent with excellent activity against GAS such as an extended-spectrum penicillin, cephalosporin, or a carbapenem. In light of the possible role of pyrogenic exotoxins or other streptococcal toxins in streptococcal TSS, adjunctive treatment with clindamycin has been advocated by some authorities (Table 153-3), who argue that, through its direct action on protein synthesis, clindamycin is more effective in rapidly terminating toxin production than is penicillin—a cell-wall agent. As discussed previously (see “Treatment of Deep Soft Tissue Streptococcal Infections,” above), support for this view comes from studies of an experimental model of streptococcal myositis, in which mice given clindamycin had a higher rate of survival than those given penicillin. Comparable data on the treatment of human infections are not available, although retrospective analysis has suggested a better outcome when patients with invasive soft tissue infection and streptococcal TSS are treated with clindamycin rather than with cell wall–active antibiotics alone. As clindamycin resistance occurs in 30% or more of invasive GAS isolates in the United States and many other countries, susceptibility to clindamycin should not be assumed in the absence of in vitro testing of the infecting strain. Linezolid is an appropriate alternative in the setting of clindamycin resistance or unknown susceptibility. IV immunoglobulin also has been used as adjunctive therapy for streptococcal TSS (Table 153-3). Pooled immunoglobulin preparations contain antibodies capable of neutralizing the effects of streptococcal toxins and may have opsonic activity against GAS. Intravenous immunoglobulin (IVIG) also has immunomodulatory properties, which may mitigate the pathophysiologic effects of inflammatory cytokines. Anecdotal reports and case series have suggested favorable clinical responses to IVIG, but no adequately powered, prospective, controlled trials have been reported. A meta-analysis of five studies of streptococcal TSS patients treated with clindamycin found that IVIG use was associated with a reduction in mortality rate from 33.7% to 15.7%.
+
+### PREVENTION
+
+No vaccine against GAS is commercially available. A formulation that consists of recombinant peptides containing epitopes of 26 M-protein types has undergone phase 1 and 2 testing in volunteers. Early results indicate that the vaccine is well tolerated and elicits type-specific antibody responses. Vaccines based on a conserved region of M protein or on a mixture of other conserved GAS protein antigens are in earlier stages of development.
+
+Household contacts of individuals with invasive GAS infection (e.g., bacteremia, necrotizing fasciitis, or streptococcal TSS) are at greater risk of invasive infection than the general population. Asymptomatic pharyngeal colonization with GAS has been detected in up to 25% of persons with >4 h/d of same-room exposure to an index case. However, the CDC does not recommend antibiotic prophylaxis routinely for contacts of patients with invasive disease because such an approach (if effective) would require treatment of hundreds of contacts to prevent a single case. Prophylaxis may be considered for contacts of unusually severe cases or for individuals at increased risk for invasive infection.

@@ -1,0 +1,100 @@
+{
+ "chapter": "36",
+ "title": "Disorders of Hearing",
+ "pdf_pages": [
+  287,
+  295
+ ],
+ "printed_pages": [
+  "244",
+  "252"
+ ],
+ "files": [
+  "ch36_01_physiology-of-hearing.md",
+  "ch36_02_approach-to-the-patient.md",
+  "ch36_03_treatment.md"
+ ],
+ "words_pdf": 8516,
+ "words_book": 8516,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "36-1",
+   "pdf_page": 289,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 39,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch36_table36-1.md",
+   "image": "images/ch36_p0289_table36-1.png",
+   "verified": false
+  },
+  {
+   "label": "36-2",
+   "pdf_page": 291,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 10,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch36_table36-2.md",
+   "image": "images/ch36_p0291_table36-2.png",
+   "verified": false
+  },
+  {
+   "label": "36-3",
+   "pdf_page": 294,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 14,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch36_table36-3.md",
+   "image": "images/ch36_p0294_table36-3.png",
+   "verified": true
+  },
+  {
+   "label": "36-4",
+   "pdf_page": 295,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 10,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch36_table36-4.md",
+   "image": "images/ch36_p0295_table36-4.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "TABLE 36-1 (p. 246) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 248: display-type text kept as its own paragraph: 'Disorders of the Sense of Hearing'",
+  "TABLE 36-2 (p. 248) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 250: display-type text kept as its own paragraph: 'Disorders of the Sense of Hearing'"
+ ],
+ "joins": 124,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

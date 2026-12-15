@@ -1,0 +1,71 @@
+{
+ "chapter": "93",
+ "title": "Testicular Cancer",
+ "pdf_pages": [
+  747,
+  752
+ ],
+ "printed_pages": [
+  "704",
+  "709"
+ ],
+ "files": [
+  "ch93_01_incidence-and-global-considerations.md"
+ ],
+ "words_pdf": 4258,
+ "words_book": 4258,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "93-1",
+   "pdf_page": 751,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 4,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch93_table93-1.md",
+   "image": "images/ch93_p0751_table93-1.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 707: text outside the normal layout kept as its own paragraph: 'Stage 1'",
+  "p. 707: text outside the normal layout kept as its own paragraph: 'Testis'",
+  "p. 707: text outside the normal layout kept as its own paragraph: 'Active surveillance; or Nerve-sparing RPLND; or Adjuvant BEP'",
+  "p. 707: text outside the normal layout kept as its own paragraph: 'Active surveillance; or Adjuvant BEP × 1 cycle; or Nerve-spa'",
+  "p. 707: text outside the normal layout kept as its own paragraph: 'BEP × 3 cycles; or EP × 4 cycles'",
+  "p. 707: text outside the normal layout kept as its own paragraph: 'Stage 2'",
+  "p. 707: text outside the normal layout kept as its own paragraph: 'Nerve-sparing RPLND; or BEP × 3 cycles or EP × 4 cycles'",
+  "p. 707: text outside the normal layout kept as its own paragraph: 'BEP × 3 cycles or EP × 4 cycles +/–postchemotherapy RPLND'",
+  "p. 708: text outside the normal layout kept as its own paragraph: 'Stage 3'",
+  "p. 708: text outside the normal layout kept as its own paragraph: 'Lungs'",
+  "p. 708: text outside the normal layout kept as its own paragraph: 'Liver'",
+  "p. 708: text outside the normal layout kept as its own paragraph: 'Lymph nodes'",
+  "p. 708: text outside the normal layout kept as its own paragraph: 'Testis'",
+  "p. 708: text outside the normal layout kept as its own paragraph: 'SeminomaNSGCT Stage IIIA (good-risk)'",
+  "p. 708: text outside the normal layout kept as its own paragraph: 'BEP × 3 cycles; or EP × 4 cycles'",
+  "p. 708: text outside the normal layout kept as its own paragraph: 'Stage IIIB (intermediate-risk)'",
+  "p. 708: text outside the normal layout kept as its own paragraph: 'BEP × 4 cycles; or VIP × 4 cycles'",
+  "p. 708: text outside the normal layout kept as its own paragraph: 'Stage IIIC (poor-risk)'",
+  "p. 708: text outside the normal layout kept as its own paragraph: 'Abbreviations: BEP, bleomycin, etoposide, cisplatin; EP, eto'",
+  "p. 708: text outside the normal layout kept as its own paragraph: 'C'",
+  "p. 708: text outside the normal layout kept as its own paragraph: 'Brain'",
+  "p. 708: text outside the normal layout kept as its own paragraph: 'Bone'",
+  "p. 708: text outside the normal layout kept as its own paragraph: 'BEP × 3 cycles; or EP × 4 cycles; +/– Postchemotherapy surge'",
+  "p. 708: text outside the normal layout kept as its own paragraph: 'BEP × 4 cycles; or VIP × 4 cycles +/– Postchemotherapy surge'",
+  "p. 708: text outside the normal layout kept as its own paragraph: 'N/ABEP × 4 cycles; or VIP × 4 cycles +/– Postchemotherapy su'"
+ ],
+ "joins": 64,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

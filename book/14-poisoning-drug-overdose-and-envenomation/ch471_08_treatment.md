@@ -1,0 +1,21 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 471: Disorders Caused by Venomous Snakebites and Marine Animal Exposures. Part 8 of 10. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch471_07_treatment.md -->
+
+## TREATMENT
+
+[p. 3727]
+
+<!-- float -->
+<!-- added: printed in display type outside the running text (p. 3727) -->
+Ciguatera Poisoning
+<!-- /float -->
+
+Therapy is supportive and based on symptoms. Volume losses from vomiting and diarrhea should be treated with crystalloids and electrolyte repletion. Hypotension may rarely be unresponsive to fluids and require vasopressors. Symptomatic bradyarrhythmias generally respond well to atropine (0.5 mg IV, up to 2 mg). Problematic orthostasis can be treated with direct alpha-adrenergic agonists (e.g., phenylephrine). IV infusion of mannitol may be beneficial in moderate or severe cases in fluid-replete patients; however, the efficacy of this therapy has not been definitively proven. An initial IV dose of mannitol at 1 g/kg may be given over 45–60 min. If symptoms are alleviated, a second dose may be given within 3–4 h and a third dose the next day. Care must be taken to avoid dehydration. The mechanism of the drug’s benefit against ciguatera poisoning is unclear but may be due to decreased sodium conductance across neuronal cell membranes. Hyperosmotic water-drawing action is another proposed mechanism but no changes in neuronal cell edema have been observed in vitro. Amitriptyline (25 mg orally twice a day) reportedly alleviates pruritus and dysesthesias and may decrease rates of subsequent development of chronic nerve symptoms. Gabapentin and pregabalin have shown some efficacy in the treatment of long-term nerve pain in case reports, but evidence from controlled trials is lacking.
+
+During recovery from ciguatera poisoning, the victim should exclude the following from the diet for 6 months: fish (fresh or preserved), fish sauces, shellfish, shellfish sauces, alcoholic beverages, nuts, and nut oils. Consumption of fish in ciguatera-endemic regions should be avoided.
+
+### PARALYTIC SHELLFISH POISONING
+
+Paralytic shellfish poisoning is induced by ingestion of filter-feeding organisms, including clams, oysters, scallops, mussels, chitons, limpets, starfish, and sand crabs. The most common toxin is saxitoxin, produced by dinoflagellates in the genera Alexandrium, Gonyaulax and Pyrodinium. These unicellular phytoplankton form the foundation of the food chain for many filter-feeding organisms and the toxin accumulates in their tissues. In the United States, paralytic shellfish poisoning is acquired primarily from seafood harvested in the Northeast, the Pacific Northwest, and Alaska. During algal blooms (“red tides”) in the summer months, these planktonic species can release massive amounts of toxic metabolites into the water and cause mortality in bird and marine populations. The paralytic shellfish toxins are water soluble as well as heat and acid stable; ordinary cooking or freezing does not destroy them. Contaminated seafood looks, smells, and tastes normal. Saxitoxin appears to block sodium conductance, inhibiting neuromuscular transmission at the axonal and muscle membrane levels. A toxin concentration of >75 μg/100 g of foodstuff is considered hazardous to humans. During an algal bloom, the concentration of saxitoxin in shellfish can exceed 9000 μg/100 g. A mouse bioassay that identifies saxitoxin in suspected shellfish is currently in use. Saxitoxin can be detected in body fluids by high-performance liquid chromatography, but this method is generally not available in the clinical setting.
+
+Intraoral and perioral paresthesia can occur within minutes to a few hours after ingestion of contaminated shellfish and can progress rapidly to involve the neck and distal extremities. Other neurologic symptoms can include headache, vertigo, ataxia, diffuse muscle weakness, hyperreflexia, and cranial neuropathies such as dysarthria, dysphagia, dysphonia, and transient vision loss. Gastrointestinal symptoms can include nausea, vomiting, diarrhea, and abdominal pain. Flaccid paralysis and respiratory insufficiency may follow 2–12 h after ingestion. In the absence of hypoxia, the victim often remains alert but paralyzed. Mortality rates in paralytic shellfish poisoning approach 12%.

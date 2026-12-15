@@ -1,0 +1,34 @@
+{
+ "chapter": "72",
+ "title": "Pharmacogenomics",
+ "pdf_pages": [
+  534,
+  540
+ ],
+ "printed_pages": [
+  "491",
+  "497"
+ ],
+ "files": [
+  "ch72_01_72-pharmacogenomics.md",
+  "ch72_02_summary.md"
+ ],
+ "words_pdf": 4686,
+ "words_book": 4686,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [],
+ "notes": [
+  "p. 496: text outside the normal layout kept as its own paragraph: 'This page intentionally left blank'",
+  "p. 497: display-type text kept as its own paragraph: 'Section 1 Neoplastic Disorders'"
+ ],
+ "joins": 60,
+ "pages_with_little_text": [
+  539
+ ],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

@@ -1,0 +1,84 @@
+{
+ "chapter": "16",
+ "title": "Abdominal Pain",
+ "pdf_pages": [
+  152,
+  156
+ ],
+ "printed_pages": [
+  "109",
+  "113"
+ ],
+ "files": [
+  "ch16_01_16-abdominal-pain.md",
+  "ch16_02_approach-to-the-patient.md"
+ ],
+ "words_pdf": 4167,
+ "words_book": 4167,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "16-1",
+   "pdf_page": 152,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 10,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch16_table16-1.md",
+   "image": "images/ch16_p0152_table16-1.png",
+   "verified": false
+  },
+  {
+   "label": "16-2",
+   "pdf_page": 153,
+   "status": "no-hrules",
+   "cols": 2,
+   "rows": 56,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch16_table16-2.md",
+   "image": "images/ch16_p0153_table16-2.png",
+   "verified": false
+  },
+  {
+   "label": "16-3",
+   "pdf_page": 155,
+   "status": "no-hrules",
+   "cols": 3,
+   "rows": 32,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch16_table16-3.md",
+   "image": "images/ch16_p0155_table16-3.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "TABLE 16-1 (p. 109) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "TABLE 16-2 (p. 110) not verified: no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 112: display-type text kept as its own paragraph: 'Abdominal Pain'",
+  "TABLE 16-3 (p. 112) not verified: no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 112: text outside the normal layout kept as its own paragraph: 'Abbreviation: GERD, gastroesophageal reflux disease.'"
+ ],
+ "joins": 57,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

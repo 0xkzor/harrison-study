@@ -1,0 +1,46 @@
+{
+ "chapter": "62",
+ "title": "Immunologically Mediated Skin Diseases",
+ "pdf_pages": [
+  452,
+  459
+ ],
+ "printed_pages": [
+  "409",
+  "416"
+ ],
+ "files": [
+  "ch62_01_autoimmune-cutaneous-diseases.md",
+  "ch62_02_autoimmune-systemic-diseases-with-prominent-cutaneous-featur.md"
+ ],
+ "words_pdf": 6497,
+ "words_book": 6497,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "62-1",
+   "pdf_page": 453,
+   "status": "ruled",
+   "cols": 5,
+   "rows": 10,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch62_table62-1.md",
+   "image": "images/ch62_p0453_table62-1.png",
+   "verified": true
+  }
+ ],
+ "notes": [],
+ "joins": 94,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

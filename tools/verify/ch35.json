@@ -1,0 +1,47 @@
+{
+ "chapter": "35",
+ "title": "Disorders of Smell and Taste",
+ "pdf_pages": [
+  280,
+  287
+ ],
+ "printed_pages": [
+  "237",
+  "244"
+ ],
+ "files": [
+  "ch35_01_35-disorders-of-smell-and-taste.md"
+ ],
+ "words_pdf": 5891,
+ "words_book": 5891,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "35-1",
+   "pdf_page": 284,
+   "status": "no-hrules",
+   "cols": 3,
+   "rows": 78,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch35_table35-1.md",
+   "image": "images/ch35_p0284_table35-1.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "TABLE 35-1 (p. 241) not verified: no-hrules, missing 0 [], extra 0 [], block check missing [] extra []"
+ ],
+ "joins": 81,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

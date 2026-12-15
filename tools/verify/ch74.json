@@ -1,0 +1,68 @@
+{
+ "chapter": "74",
+ "title": "Symptom Control in Patients with Cancer",
+ "pdf_pages": [
+  549,
+  553
+ ],
+ "printed_pages": [
+  "506",
+  "510"
+ ],
+ "files": [
+  "ch74_01_the-first-step-importance-of-proper-symptom-assessment-and-r.md",
+  "ch74_02_individual-symptoms.md"
+ ],
+ "words_pdf": 4783,
+ "words_book": 4783,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "74-1",
+   "pdf_page": 550,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 10,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch74_table74-1.md",
+   "image": "images/ch74_p0550_table74-1.png",
+   "verified": true
+  },
+  {
+   "label": "74-2",
+   "pdf_page": 551,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 6,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch74_table74-2.md",
+   "image": "images/ch74_p0551_table74-2.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 507: text outside the normal layout kept as its own paragraph: 'Worst Pain'",
+  "p. 507: text outside the normal layout kept as its own paragraph: 'Worst Shortness of Breath'",
+  "p. 507: text outside the normal layout kept as its own paragraph: 'Worst Feeling of Well-being'",
+  "p. 507: text outside the normal layout kept as its own paragraph: 'Worst Financial Distress'",
+  "p. 507: text outside the normal layout kept as its own paragraph: 'Worst Spiritual Pain'"
+ ],
+ "joins": 67,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

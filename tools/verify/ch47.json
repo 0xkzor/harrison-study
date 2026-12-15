@@ -1,0 +1,50 @@
+{
+ "chapter": "47",
+ "title": "Dysphagia",
+ "pdf_pages": [
+  336,
+  339
+ ],
+ "printed_pages": [
+  "293",
+  "296"
+ ],
+ "files": [
+  "ch47_01_47-dysphagia.md",
+  "ch47_02_approach-to-the-patient.md"
+ ],
+ "words_pdf": 3362,
+ "words_book": 3363,
+ "words_only_in_pdf": {
+  "Hirano*,": 1
+ },
+ "words_only_in_book": {
+  "Hirano*": 1,
+  ",": 1
+ },
+ "running_text_order_diffs": [
+  [
+   "replace",
+   [
+    "Hirano*,"
+   ],
+   [
+    "Hirano*",
+    ","
+   ]
+  ]
+ ],
+ "n_order_diffs": 1,
+ "tables": [],
+ "notes": [
+  "p. 295: display-type text kept as its own paragraph: 'Dysphagia'",
+  "p. 295: text outside the normal layout kept as its own paragraph: 'HISTORY The patient history is extremely valuable in making '",
+  "p. 296: text outside the normal layout kept as its own paragraph: 'DIAGNOSTIC PROCEDURES Although most instances of dysphagia a'",
+  "p. 296: text outside the normal layout kept as its own paragraph: 'TREATMENT Treatment of dysphagia depends on both the locus a'"
+ ],
+ "joins": 71,
+ "pages_with_little_text": [],
+ "text_check": "FAIL",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": true
+}

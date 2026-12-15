@@ -1,0 +1,72 @@
+{
+ "chapter": "19",
+ "title": "Neck Pain",
+ "pdf_pages": [
+  172,
+  176
+ ],
+ "printed_pages": [
+  "129",
+  "133"
+ ],
+ "files": [
+  "ch19_01_approach-to-the-patient.md",
+  "ch19_02_causes-of-neck-pain.md",
+  "ch19_03_treatment.md",
+  "ch19_04_pain-arising-in-the-shoulder-region.md",
+  "ch19_05_shoulder.md"
+ ],
+ "words_pdf": 4698,
+ "words_book": 4698,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "19-1",
+   "pdf_page": 172,
+   "status": "ruled",
+   "cols": 5,
+   "rows": 7,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch19_table19-1.md",
+   "image": "images/ch19_p0172_table19-1.png",
+   "verified": true
+  },
+  {
+   "label": "19-2",
+   "pdf_page": 173,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 12,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch19_table19-2.md",
+   "image": "images/ch19_p0173_table19-2.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 129: display-type text kept as its own paragraph: 'Neck Pain'",
+  "p. 132: display-type text kept as its own paragraph: 'Neck Pain'",
+  "p. 132: text outside the normal layout kept as its own paragraph: 'NECK PAIN WITHOUT RADICULOPATHY OR OTHER NEUROLOGIC FINDINGS'",
+  "p. 132: text outside the normal layout kept as its own paragraph: 'NECK PAIN WITH RADICULOPATHY OR OTHER NEUROLOGIC FINDINGS Th'",
+  "p. 133: display-type text kept as its own paragraph: 'Section 2 Alterations in Body'",
+  "p. 133: display-type text kept as its own paragraph: 'Temperature'"
+ ],
+ "joins": 62,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

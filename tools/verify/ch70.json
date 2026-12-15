@@ -1,0 +1,91 @@
+{
+ "chapter": "70",
+ "title": "Enlargement of Lymph Nodes and Spleen",
+ "pdf_pages": [
+  519,
+  525
+ ],
+ "printed_pages": [
+  "476",
+  "482"
+ ],
+ "files": [
+  "ch70_01_lymphadenopathy.md",
+  "ch70_02_approach-to-the-patient.md",
+  "ch70_03_splenomegaly.md",
+  "ch70_04_approach-to-the-patient.md",
+  "ch70_05_splenectomy.md"
+ ],
+ "words_pdf": 6291,
+ "words_book": 6291,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "70-1",
+   "pdf_page": 520,
+   "status": "no-vrules+no-hrules",
+   "cols": 2,
+   "rows": 54,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch70_table70-1.md",
+   "image": "images/ch70_p0520_table70-1.png",
+   "verified": false
+  },
+  {
+   "label": "70-2",
+   "pdf_page": 524,
+   "status": "no-hrules",
+   "cols": 2,
+   "rows": 42,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch70_table70-2.md",
+   "image": "images/ch70_p0524_table70-2.png",
+   "verified": false
+  },
+  {
+   "label": "70-3",
+   "pdf_page": 524,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 6,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch70_table70-3.md",
+   "image": "images/ch70_p0524_table70-3.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 476: display-type text kept as its own paragraph: 'Lymphadenopathy'",
+  "p. 476: text outside the normal layout kept as its own paragraph: 'CLINICAL ASSESSMENT The physician will be aided in the pursu'",
+  "TABLE 70-1 (p. 477) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 478: text outside the normal layout kept as its own paragraph: 'LABORATORY INVESTIGATION The laboratory investigation of pat'",
+  "p. 479: display-type text kept as its own paragraph: 'Splenomegaly'",
+  "p. 479: text outside the normal layout kept as its own paragraph: 'CLINICAL ASSESSMENT The most common symptoms produced by dis'",
+  "p. 480: text outside the normal layout kept as its own paragraph: 'DIFFERENTIAL DIAGNOSIS Many of the diseases associated with '",
+  "p. 480: text outside the normal layout kept as its own paragraph: 'LABORATORY ASSESSMENT The major laboratory abnormalities acc'",
+  "TABLE 70-2 (p. 481) not verified: no-hrules, missing 0 [], extra 0 [], block check missing [] extra []"
+ ],
+ "joins": 99,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

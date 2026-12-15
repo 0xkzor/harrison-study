@@ -1,0 +1,74 @@
+{
+ "chapter": "84",
+ "title": "Breast Cancer",
+ "pdf_pages": [
+  675,
+  684
+ ],
+ "printed_pages": [
+  "632",
+  "641"
+ ],
+ "files": [
+  "ch84_01_epidemiology-and-risk-factors.md",
+  "ch84_02_prevention.md",
+  "ch84_03_screening.md",
+  "ch84_04_diagnosis-and-staging.md",
+  "ch84_05_current-understanding-of-breast-cancer-biology-and-clinical-.md",
+  "ch84_06_treatment.md"
+ ],
+ "words_pdf": 8973,
+ "words_book": 8973,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "84-1",
+   "pdf_page": 678,
+   "status": "ruled",
+   "cols": 7,
+   "rows": 5,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch84_table84-1.md",
+   "image": "images/ch84_p0678_table84-1.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 636: display-type text kept as its own paragraph: 'Breast Cancer'",
+  "p. 636: text outside the normal layout kept as its own paragraph: 'MANAGEMENT OF IN SITU BREAST CANCER'",
+  "p. 636: text outside the normal layout kept as its own paragraph: 'Ductal Carcinoma In Situ (DCIS)  Routine use of screening ma'",
+  "p. 636: text outside the normal layout kept as its own paragraph: 'Lobular Carcinoma In Situ (LCIS)  LCIS is often an incidenta'",
+  "p. 636: text outside the normal layout kept as its own paragraph: 'TREATMENT OF EARLY-STAGE BREAST CANCER Multidisciplinary car'",
+  "p. 636: text outside the normal layout kept as its own paragraph: 'Surgery  Six randomized trials have demonstrated equivalent '",
+  "p. 636: text outside the normal layout kept as its own paragraph: 'Radiation  As with surgery, the use of postoperative radioth'",
+  "p. 637: text outside the normal layout kept as its own paragraph: 'Systemic Therapy  It has been recognized that breast cancer '",
+  "p. 637: text outside the normal layout kept as its own paragraph: 'SELECTION OF NEOADJUVANT VERSUS ADJUVANT SYSTEMIC THERAPY Th'",
+  "p. 637: text outside the normal layout kept as its own paragraph: 'Types of Systemic Therapy for Early Breast Cancer  Endocrine'",
+  "p. 637: text outside the normal layout kept as its own paragraph: 'GENERAL GUIDELINES FOR (NEO)ADJUVANT SYSTEMIC THERAPY FOR EA'",
+  "p. 637: text outside the normal layout kept as its own paragraph: 'Approach to ER- and/or PR-Positive Breast Cancer  Endocrine '",
+  "p. 638: text outside the normal layout kept as its own paragraph: 'Approach to HER2-Positive Breast Cancer  Healthy individuals'",
+  "p. 638: text outside the normal layout kept as its own paragraph: 'Triple-Negative Breast Cancer (TNBC)  Healthy patients with '",
+  "p. 638: text outside the normal layout kept as its own paragraph: 'Follow-Up of Survivors of Early-Stage Breast Cancer  Asympto'",
+  "p. 638: text outside the normal layout kept as its own paragraph: 'Special Considerations in Management of Individuals with Ear'",
+  "p. 639: text outside the normal layout kept as its own paragraph: 'Though data are not extensive, pregnancy after early stage b'",
+  "p. 639: text outside the normal layout kept as its own paragraph: 'METASTATIC BREAST CANCER'",
+  "p. 639: text outside the normal layout kept as its own paragraph: 'Presentation and Evaluation  About 20–25% of patients who ar'",
+  "p. 639: text outside the normal layout kept as its own paragraph: 'Goals of Care and General Management  Metastatic breast canc'",
+  "p. 639: text outside the normal layout kept as its own paragraph: 'Management of ER-Positive Metastatic Breast Cancer  Whenever'",
+  "p. 640: text outside the normal layout kept as its own paragraph: 'Management of Endocrine-Unresponsive ER-Positive, HER2-Negat'",
+  "p. 641: text outside the normal layout kept as its own paragraph: 'Management of HER2-Positive Breast Cancer  The landscape of '"
+ ],
+ "joins": 145,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

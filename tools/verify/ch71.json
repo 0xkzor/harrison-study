@@ -1,0 +1,74 @@
+{
+ "chapter": "71",
+ "title": "Principles of Clinical Pharmacology",
+ "pdf_pages": [
+  526,
+  534
+ ],
+ "printed_pages": [
+  "483",
+  "491"
+ ],
+ "files": [
+  "ch71_01_71-principles-of-clinical-pharmacology.md",
+  "ch71_02_principles-of-pharmacokinetics.md",
+  "ch71_03_effects-of-disease-on-drug-concentration-and-response.md",
+  "ch71_04_interactions-between-drugs.md",
+  "ch71_05_adverse-drug-reactions.md",
+  "ch71_06_the-drug-development-process.md",
+  "ch71_07_summary.md"
+ ],
+ "words_pdf": 8170,
+ "words_book": 8170,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "71-1",
+   "pdf_page": 528,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 13,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch71_table71-1.md",
+   "image": "images/ch71_p0528_table71-1.png",
+   "verified": true
+  },
+  {
+   "label": "71-2",
+   "pdf_page": 532,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 15,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch71_table71-2.md",
+   "image": "images/ch71_p0532_table71-2.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 483: display-type text kept as its own paragraph: 'Pharmacology PART 3'",
+  "p. 487: text outside the normal layout kept as its own paragraph: '5'",
+  "p. 487: text outside the normal layout kept as its own paragraph: '4'",
+  "p. 487: text outside the normal layout kept as its own paragraph: '3'",
+  "p. 487: text outside the normal layout kept as its own paragraph: 'Normal P-glycoprotein function'",
+  "p. 487: text outside the normal layout kept as its own paragraph: 'Plasma'"
+ ],
+ "joins": 114,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

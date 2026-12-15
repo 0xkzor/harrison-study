@@ -1,0 +1,84 @@
+{
+ "chapter": "63",
+ "title": "Cutaneous Drug Reactions",
+ "pdf_pages": [
+  459,
+  472
+ ],
+ "printed_pages": [
+  "416",
+  "429"
+ ],
+ "files": [
+  "ch63_01_use-of-prescription-drugs-in-the-united-states.md",
+  "ch63_02_incidence-of-cutaneous-reactions.md",
+  "ch63_03_pathogenesis-of-drug-reactions.md",
+  "ch63_04_clinical-presentation-of-cutaneous-drug-reactions.md",
+  "ch63_05_management-of-the-patient-with-suspected-drug-eruption.md"
+ ],
+ "words_pdf": 9979,
+ "words_book": 9979,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "63-1",
+   "pdf_page": 460,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 9,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch63_table63-1.md",
+   "image": "images/ch63_p0460_table63-1.png",
+   "verified": true
+  },
+  {
+   "label": "63-2",
+   "pdf_page": 469,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 21,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch63_table63-2.md",
+   "image": "images/ch63_p0469_table63-2.png",
+   "verified": false
+  },
+  {
+   "label": "63-3",
+   "pdf_page": 470,
+   "status": "ruled",
+   "cols": 5,
+   "rows": 8,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch63_table63-3.md",
+   "image": "images/ch63_p0470_table63-3.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "TABLE 63-2 (p. 426) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 426: text outside the normal layout kept as its own paragraph: 'From The New England Journal of Medicine, JC Roujeau, RS Ste'"
+ ],
+ "joins": 175,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

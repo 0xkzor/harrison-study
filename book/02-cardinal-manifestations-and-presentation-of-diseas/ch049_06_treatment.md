@@ -1,0 +1,13 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 49: Diarrhea and Constipation. Part 6 of 9. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch049_05_approach-to-the-patient.md -->
+
+## TREATMENT
+
+[p. 311]
+
+<!-- float -->
+<!-- added: printed in display type outside the running text (p. 311) -->
+Chronic Diarrhea
+<!-- /float -->
+
+Treatment of chronic diarrhea depends on the specific etiology and may be curative, suppressive, or empirical. If the cause can be eradicated, treatment is curative as with resection of a colorectal cancer, antibiotic administration for Whipple’s disease or tropical sprue, or discontinuation of a drug. For many chronic conditions, diarrhea can be controlled by suppression of the underlying mechanism. Examples include restriction of dietary lactose for lactase deficiency or gluten for celiac sprue, use of anti-inflammatory agents for idiopathic IBDs, bile acid sequestrants for bile acid malabsorption, PPIs [p. 312] for the gastric acid hypersecretion of gastrinomas, somatostatin analogues such as octreotide for malignant carcinoid syndrome, prostaglandin inhibitors such as indomethacin for medullary carcinoma of the thyroid, and pancreatic enzyme replacement for pancreatic insufficiency. When the specific cause or mechanism of chronic diarrhea evades diagnosis, empirical therapy may be beneficial. Mild opiates, such as diphenoxylate or loperamide, are often helpful in mild or moderate watery diarrhea. For those with more severe diarrhea, codeine or tincture of opium may be beneficial. Such antimotility agents should be avoided with severe IBD because toxic megacolon may be precipitated. Clonidine, an α<sub>2</sub>-adrenergic agonist, may allow control of diabetic diarrhea, although the medication may be poorly tolerated because it causes postural hypotension; an alternative to oral administration is a clonidine skin patch. The 5-HT<sub>3</sub> receptor antagonists (e.g., alosetron, ondansetron) may relieve diarrhea and urgency in patients with IBS diarrhea. Other medications approved for the treatment of diarrhea associated with IBS are the nonabsorbed antibiotic, rifaximin, and the mixed μ-opioid receptor (OR) and κ-OR agonist and δ-OR antagonist, eluxadoline. The latter may induce sphincter of Oddi spasm and subsequent acute pancreatitis, usually in patients with prior cholecystectomy. Crofelemer, an antisecretory agent, has been used for AIDS-associated diarrhea. For all patients with chronic diarrhea, fluid and electrolyte repletion is an important component of management (see “Acute Diarrhea,” earlier). Replacement of fat-soluble vitamins may also be necessary in patients with chronic steatorrhea.

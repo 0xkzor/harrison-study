@@ -1,0 +1,1289 @@
+# 05-infectious-diseases: PART 5 Infectious Diseases
+
+Chapters 124–242 (119 chapters), PDF pages 1000–1884.
+Sections: —
+
+Pages are PRINTED page numbers, as in the `[p. N]` markers.
+
+## Chapter 124: Approach to the Patient with an Infectious Disease
+Printed pp. 957–964 (PDF pp. 1000–1007). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch124_01_124-approach-to-the-patient-with-an-infectious-disease.md | HISTORIC PERSPECTIVE; GLOBAL CONSIDERATIONS; UNDERSTANDING THE MICROBIOTA; WHEN TO CONSIDER AN INFECTIOUS ETIOLOGY | 957–958 |
+| ch124_02_approach-to-the-patient.md | APPROACH TO THE PATIENT; PERSPECTIVE; FURTHER READING | 958–964 |
+
+## Chapter 125: Molecular Mechanisms of Microbial Pathogenesis
+Printed pp. 964–975 (PDF pp. 1007–1018). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch125_01_entry-into-the-human-host.md | ENTRY INTO THE HUMAN HOST | 964–965 |
+| ch125_02_establishment-of-infection.md | ESTABLISHMENT OF INFECTION; NICHE; ATTACHMENT; REPLICATIVE NICHE | 965–968 |
+| ch125_03_survival-in-the-vacuole.md | SURVIVAL IN THE VACUOLE; TYPE III SECRETION SYSTEMS; TYPE IV SECRETION SYSTEMS; OTHER SECRETION SYSTEMS; NUTRIENT ACQUISITION; CELLULAR TRAFFICKING | 968–969 |
+| ch125_04_avoidance-of-innate-immune-responses.md | AVOIDANCE OF INNATE IMMUNE RESPONSES; COMPLEMENT; LYSOSOMES; ANTIMICROBIAL PEPTIDES; OXIDATIVE BURST; NEUTROPHIL EXTRACELLULAR TRAPS; PATTERN RECOGNITION RECEPTORS, GUARD PROTEINS, AND THEIR EVASION | 969–971 |
+| ch125_05_toll-like-receptor-detection-of-extracellular-and-phagosomal.md | TOLL-LIKE RECEPTOR DETECTION OF EXTRACELLULAR AND PHAGOSOMAL LIGANDS; INHIBITION OF ADAPTIVE IMMUNE RESPONSES; BACTERIAL CYTOTOXINS; TISSUE DAMAGE AND PATHOGEN DISSEMINATION; SUMMARY; FURTHER READING | 971–975 |
+
+## Chapter 126: Microbial Genomics and Infectious Disease
+Printed pp. 975–989 (PDF pp. 1018–1032). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch126_01_microbial-diagnostics.md | MICROBIAL DIAGNOSTICS; HISTORICAL LIMITATIONS AND PROGRESS THROUGH GENETIC APPROACHES; ORGANISM IDENTIFICATION; PATHOGEN DISCOVERY; ANTIBIOTIC RESISTANCE; HOST-BASED DIAGNOSTICS | 975–983 |
+| ch126_02_therapeutics.md | THERAPEUTICS; GENOMIC DIAGNOSTICS INFORMING THERAPEUTICS; GENOMICS IN DRUG AND VACCINE DEVELOPMENT | 983–984 |
+| ch126_03_epidemiology-of-infectious-diseases.md | EPIDEMIOLOGY OF INFECTIOUS DISEASES; TRANSMISSION NETWORKS; ORIGINS AND DYNAMICS OF PATHOGEN SPREAD; EPIDEMIC POTENTIAL; PATHOGEN EVOLUTION | 984–988 |
+| ch126_04_global-considerations.md | GLOBAL CONSIDERATIONS | 988–988 |
+| ch126_05_genomics-and-the-covid-19-pandemic.md | GENOMICS AND THE COVID-19 PANDEMIC | 988–988 |
+| ch126_06_summary.md | SUMMARY; FURTHER READING | 988–989 |
+
+## Chapter 127: Approach to the Acutely Ill Infected Febrile Patient
+Printed pp. 989–996 (PDF pp. 1032–1039). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch127_01_approach-to-the-patient.md | APPROACH TO THE PATIENT | 989–989 |
+| ch127_02_treatment.md | TREATMENT | 990–990 |
+| ch127_03_specific-presentations.md | SPECIFIC PRESENTATIONS; SEPSIS WITHOUT AN OBVIOUS FOCUS OF PRIMARY INFECTION; SEPSIS WITH SKIN MANIFESTATIONS; (SEE ALSO CHAP. 21); SEPSIS WITH A SOFT TISSUE/MUSCLE PRIMARY FOCUS; NEUROLOGIC INFECTIONS WITH OR WITHOUT SEPTIC SHOCK; OTHER FOCAL SYNDROMES WITH A FULMINANT COURSE; Hantavirus Pulmonary Syndrome (See also Chap. 215) | 990–996 |
+| ch127_04_summary.md | SUMMARY; FURTHER READING | 996–996 |
+
+## Chapter 128: Principles of Immunization
+Printed pp. 996–1001 (PDF pp. 1039–1044). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch128_01_128-principles-of-immunization.md | IMMUNE RESPONSES TO VACCINES; VACCINE FORMULATIONS; VACCINE DEVELOPMENT; SUMMARY; FURTHER READING | 996–1001 |
+
+## Chapter 129: Immunization Principles and Vaccine Use
+Printed pp. 1001–1010 (PDF pp. 1044–1053). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch129_01_129-immunization-principles-and-vaccine-use.md | VACCINE IMPACT; IMMUNIZATION PRACTICE STANDARDS; SPECIFIC ADULT POPULATIONS; VACCINE INFORMATION STATEMENTS; STORAGE AND HANDLING; ADMINISTRATION OF VACCINES; MAINTENANCE OF VACCINE RECORDS; VACCINE SAFETY MONITORING AND ADVERSE EVENT REPORTING; CONSUMER ACCESS TO AND DEMAND FOR IMMUNIZATION; STRATEGIES FOR PROVIDERS AND HEALTH CARE FACILITIES; VACCINATION SETTINGS; PERFORMANCE MONITORING; FUTURE TRENDS; Acknowledgment; FURTHER READING | 1001–1010 |
+
+## Chapter 130: Health Recommendations for International Travel
+Printed pp. 1010–1023 (PDF pp. 1053–1066). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch130_01_epidemiology-of-travel-related-conditions.md | EPIDEMIOLOGY OF TRAVEL-RELATED CONDITIONS | 1010–1011 |
+| ch130_02_general-approach-to-advising-international-travelers.md | GENERAL APPROACH TO ADVISING INTERNATIONAL TRAVELERS | 1011–1011 |
+| ch130_03_immunizations-for-travelers.md | IMMUNIZATIONS FOR TRAVELERS; IMMUNIZATIONS FOR TRAVELERS TO MOST DESTINATIONS; IMMUNIZATIONS FOR CERTAIN REGIONS OR SITUATIONS | 1011–1017 |
+| ch130_04_prevention-of-arthropod-borne-infections.md | PREVENTION OF ARTHROPOD-BORNE INFECTIONS; MALARIA PREVENTION; PREVENTION OF OTHER ARTHROPOD-BORNE INFECTIONS | 1017–1018 |
+| ch130_05_gastrointestinal-illness.md | GASTROINTESTINAL ILLNESS | 1018–1019 |
+| ch130_06_prevention-of-other-travel-related-problems.md | PREVENTION OF OTHER TRAVEL-RELATED PROBLEMS; ACTIVITY-SPECIFIC INFECTION RISKS; VENOUS THROMBOEMBOLISM; ALTITUDE ILLNESS; MOTION SICKNESS; JET LAG; INJURIES | 1019–1020 |
+| ch130_07_travelers-with-preexisting-medical-conditions.md | TRAVELERS WITH PREEXISTING MEDICAL CONDITIONS; IMMUNOCOMPROMISED TRAVELERS; HIV-INFECTED TRAVELERS; PREGNANT TRAVELERS; TRAVELERS WITH SEVERE ALLERGIES | 1020–1021 |
+| ch130_08_other-pretravel-preparations.md | OTHER PRETRAVEL PREPARATIONS; TRAVEL HEALTH KITS; TRAVELING WITH PRESCRIPTION MEDICATIONS; HEALTH CARE OVERSEAS AND TRAVEL HEALTH INSURANCE | 1021–1021 |
+| ch130_09_special-travel-populations.md | SPECIAL TRAVEL POPULATIONS | 1021–1022 |
+| ch130_10_posttravel-medical-care.md | POSTTRAVEL MEDICAL CARE | 1022–1022 |
+| ch130_11_outbreaks-and-emerging-infectious-diseases.md | OUTBREAKS AND EMERGING INFECTIOUS DISEASES; FURTHER READING | 1022–1022 |
+
+## Chapter 131: Pneumonia
+Printed pp. 1023–1034 (PDF pp. 1066–1077). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch131_01_definition.md | DEFINITION | 1023–1023 |
+| ch131_02_pathophysiology.md | PATHOPHYSIOLOGY | 1023–1023 |
+| ch131_03_pathology.md | PATHOLOGY | 1023–1023 |
+| ch131_04_community-acquired-pneumonia.md | COMMUNITY-ACQUIRED PNEUMONIA; ETIOLOGY; EPIDEMIOLOGY; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1023–1026 |
+| ch131_05_treatment.md | TREATMENT; SITE OF CARE; ANTIBIOTIC RESISTANCE; INITIAL ANTIBIOTIC MANAGEMENT; ADJUNCTIVE MEASURES; FAILURE TO IMPROVE; COMPLICATIONS; FOLLOW-UP; PROGNOSIS; PREVENTION | 1026–1029 |
+| ch131_06_ventilator-associated-pneumonia.md | VENTILATOR-ASSOCIATED PNEUMONIA; ETIOLOGY; EPIDEMIOLOGY; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1029–1031 |
+| ch131_07_treatment.md | TREATMENT; ANTIBIOTIC RESISTANCE; EMPIRICAL THERAPY; SPECIFIC TREATMENT; FAILURE TO IMPROVE; COMPLICATIONS; FOLLOW-UP; PROGNOSIS; PREVENTION (TABLE 131-7) | 1031–1033 |
+| ch131_08_hospital-acquired-pneumonia.md | HOSPITAL-ACQUIRED PNEUMONIA | 1033–1033 |
+| ch131_09_global-impact.md | GLOBAL IMPACT; Acknowledgment; FURTHER READING | 1033–1034 |
+
+## Chapter 132: Lung Abscess
+Printed pp. 1034–1036 (PDF pp. 1077–1079). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch132_01_132-lung-abscess.md | ETIOLOGY; EPIDEMIOLOGY; PATHOGENESIS; PATHOLOGY AND MICROBIOLOGY; CLINICAL MANIFESTATIONS; DIFFERENTIAL DIAGNOSIS; DIAGNOSIS | 1034–1035 |
+| ch132_02_treatment.md | TREATMENT; COMPLICATIONS; PROGNOSIS AND PREVENTION | 1035–1036 |
+| ch132_03_approach-to-the-patient.md | APPROACH TO THE PATIENT; FURTHER READING | 1036–1036 |
+
+## Chapter 133: Infective Endocarditis
+Printed pp. 1036–1049 (PDF pp. 1079–1092). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch133_01_133-infective-endocarditis.md | ETIOLOGY; PATHOGENESIS; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1036–1041 |
+| ch133_02_treatment.md | TREATMENT; ANTIMICROBIAL THERAPY; SURGICAL TREATMENT; OUTCOME; PREVENTION; Acknowledgment; FURTHER READING | 1041–1048 |
+
+## Chapter 134: Infections of the Skin, Muscles, and Soft Tissues
+Printed pp. 1049–1055 (PDF pp. 1092–1098). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch134_01_anatomic-relationships-clues-to-the-diagnosis-of-soft-tissue.md | ANATOMIC RELATIONSHIPS: CLUES TO THE DIAGNOSIS OF SOFT TISSUE INFECTIONS | 1049–1049 |
+| ch134_02_infections-associated-with-vesicles.md | INFECTIONS ASSOCIATED WITH VESICLES | 1049–1051 |
+| ch134_03_infections-associated-with-bullae.md | INFECTIONS ASSOCIATED WITH BULLAE | 1051–1051 |
+| ch134_04_infections-associated-with-crusted-lesions.md | INFECTIONS ASSOCIATED WITH CRUSTED LESIONS | 1051–1051 |
+| ch134_05_folliculitis.md | FOLLICULITIS | 1051–1051 |
+| ch134_06_papular-and-nodular-lesions.md | PAPULAR AND NODULAR LESIONS | 1051–1051 |
+| ch134_07_ulcers-with-or-without-eschars.md | ULCERS WITH OR WITHOUT ESCHARS | 1051–1052 |
+| ch134_08_erysipelas.md | ERYSIPELAS | 1052–1052 |
+| ch134_09_cellulitis.md | CELLULITIS | 1052–1052 |
+| ch134_10_necrotizing-fasciitis.md | NECROTIZING FASCIITIS | 1052–1053 |
+| ch134_11_myositis-and-myonecrosis.md | MYOSITIS AND MYONECROSIS | 1053–1053 |
+| ch134_12_diagnosis.md | DIAGNOSIS | 1053–1053 |
+| ch134_13_treatment.md | TREATMENT; FURTHER READING | 1053–1055 |
+
+## Chapter 135: Infectious Arthritis
+Printed pp. 1055–1061 (PDF pp. 1098–1104). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch135_01_approach-to-the-patient.md | APPROACH TO THE PATIENT | 1055–1055 |
+| ch135_02_acute-bacterial-arthritis.md | ACUTE BACTERIAL ARTHRITIS; PATHOGENESIS; MICROBIOLOGY; NONGONOCOCCAL BACTERIAL ARTHRITIS | 1055–1056 |
+| ch135_03_treatment.md | TREATMENT; GONOCOCCAL ARTHRITIS | 1057–1058 |
+| ch135_04_treatment.md | TREATMENT | 1058–1058 |
+| ch135_05_spirochetal-arthritis.md | SPIROCHETAL ARTHRITIS; LYME DISEASE | 1058–1058 |
+| ch135_06_treatment.md | TREATMENT; SYPHILITIC ARTHRITIS | 1058–1058 |
+| ch135_07_mycobacterial-arthritis.md | MYCOBACTERIAL ARTHRITIS | 1058–1058 |
+| ch135_08_fungal-arthritis.md | FUNGAL ARTHRITIS | 1058–1059 |
+| ch135_09_viral-arthritis.md | VIRAL ARTHRITIS | 1059–1059 |
+| ch135_10_parasitic-arthritis.md | PARASITIC ARTHRITIS | 1059–1060 |
+| ch135_11_postinfectious-or-reactive-arthritis.md | POSTINFECTIOUS OR REACTIVE ARTHRITIS | 1060–1060 |
+| ch135_12_infections-in-prosthetic-joints.md | INFECTIONS IN PROSTHETIC JOINTS | 1060–1060 |
+| ch135_13_treatment.md | TREATMENT; PREVENTION; FURTHER READING | 1060–1061 |
+
+## Chapter 136: Osteomyelitis
+Printed pp. 1061–1069 (PDF pp. 1104–1112). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch136_01_classification.md | CLASSIFICATION | 1061–1061 |
+| ch136_02_vertebral-osteomyelitis.md | VERTEBRAL OSTEOMYELITIS; PATHOGENESIS; EPIDEMIOLOGY; MICROBIOLOGY; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1061–1062 |
+| ch136_03_treatment.md | TREATMENT; COMPLICATIONS; GLOBAL CONSIDERATIONS | 1062–1063 |
+| ch136_04_osteomyelitis-in-long-bones.md | OSTEOMYELITIS IN LONG BONES; PATHOGENESIS; EPIDEMIOLOGY; MICROBIOLOGY; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1063–1064 |
+| ch136_05_treatment.md | TREATMENT; COMPLICATIONS; GLOBAL CONSIDERATIONS | 1064–1066 |
+| ch136_06_periprosthetic-joint-infection.md | PERIPROSTHETIC JOINT INFECTION; PATHOGENESIS; EPIDEMIOLOGY; MICROBIOLOGY; CLASSIFICATION AND CLINICAL MANIFESTATIONS; DIAGNOSIS | 1066–1066 |
+| ch136_07_treatment.md | TREATMENT; PREVENTION OF HEMATOGENOUS INFECTION; GLOBAL CONSIDERATIONS | 1067–1067 |
+| ch136_08_sternal-osteomyelitis.md | STERNAL OSTEOMYELITIS; PATHOGENESIS; EPIDEMIOLOGY; MICROBIOLOGY; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1067–1067 |
+| ch136_09_treatment.md | TREATMENT; PROGNOSIS; GLOBAL CONSIDERATIONS | 1068–1068 |
+| ch136_10_foot-osteomyelitis.md | FOOT OSTEOMYELITIS; PATHOGENESIS; EPIDEMIOLOGY; RISK FACTORS; MICROBIOLOGY; DIAGNOSIS | 1068–1068 |
+| ch136_11_treatment.md | TREATMENT; GLOBAL CONSIDERATIONS; FURTHER READING | 1068–1069 |
+
+## Chapter 137: Intraabdominal Infections and Abscesses
+Printed pp. 1069–1076 (PDF pp. 1112–1119). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch137_01_peritonitis.md | PERITONITIS; PRIMARY (SPONTANEOUS) BACTERIAL PERITONITIS | 1069–1070 |
+| ch137_02_treatment.md | TREATMENT; SECONDARY PERITONITIS | 1070–1071 |
+| ch137_03_treatment.md | TREATMENT; PERITONITIS IN PATIENTS UNDERGOING CONTINUOUS AMBULATORY PERITONEAL DIALYSIS | 1071–1072 |
+| ch137_04_treatment.md | TREATMENT; TUBERCULOUS PERITONITIS | 1072–1072 |
+| ch137_05_intraabdominal-abscesses.md | INTRAABDOMINAL ABSCESSES; INTRAPERITONEAL ABSCESSES | 1072–1073 |
+| ch137_06_treatment.md | TREATMENT; VISCERAL ABSCESSES | 1073–1074 |
+| ch137_07_treatment.md | TREATMENT | 1074–1075 |
+| ch137_08_treatment.md | TREATMENT | 1075–1075 |
+| ch137_09_treatment.md | TREATMENT | 1075–1076 |
+| ch137_10_treatment.md | TREATMENT; FURTHER READING | 1076–1076 |
+
+## Chapter 138: Acute Infectious Diarrheal Diseases and Bacterial Food Poisoning
+Printed pp. 1076–1082 (PDF pp. 1119–1125). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch138_01_pathogenic-mechanisms.md | PATHOGENIC MECHANISMS; INOCULUM SIZE; ADHERENCE; TOXIN PRODUCTION; INVASION | 1076–1077 |
+| ch138_02_host-defenses.md | HOST DEFENSES; INTESTINAL MICROBIOTA; GASTRIC ACID; INTESTINAL MOTILITY; INTESTINAL MUCIN; IMMUNITY; GENETIC DETERMINANTS | 1077–1077 |
+| ch138_03_approach-to-the-patient.md | APPROACH TO THE PATIENT | 1078–1078 |
+| ch138_04_epidemiology.md | EPIDEMIOLOGY; TRAVEL HISTORY; LOCATION; AGE; HOST IMMUNE STATUS; BACTERIAL FOOD POISONING; LABORATORY EVALUATION | 1079–1080 |
+| ch138_05_treatment.md | TREATMENT | 1081–1081 |
+| ch138_06_prophylaxis.md | PROPHYLAXIS; Acknowledgment; FURTHER READING | 1081–1082 |
+
+## Chapter 139: Clostridioides difficile Infection, Including Pseudomembranous Colitis
+Printed pp. 1082–1086 (PDF pp. 1125–1129). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch139_01_139-clostridioides-difficile-infection-including-pseudomembr.md | DEFINITION; ETIOLOGY AND EPIDEMIOLOGY; PATHOLOGY AND PATHOGENESIS; GLOBAL CONSIDERATIONS; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1082–1084 |
+| ch139_02_treatment.md | TREATMENT; PRIMARY CDI; RECURRENT CDI; SEVERE COMPLICATED OR FULMINANT CDI; PROGNOSIS; PREVENTION AND CONTROL; FURTHER READING | 1084–1086 |
+
+## Chapter 140: Urinary Tract Infections: Cystitis, Prostatitis, and Pyelonephritis
+Printed pp. 1086–1096 (PDF pp. 1129–1139). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch140_01_140-urinary-tract-infections-cystitis-prostatitis-and-pyelon.md | DEFINITIONS; EPIDEMIOLOGY AND RISK FACTORS; ETIOLOGY; PATHOGENESIS | 1086–1088 |
+| ch140_02_approach-to-the-patient.md | APPROACH TO THE PATIENT; DIAGNOSTIC TOOLS | 1088–1092 |
+| ch140_03_treatment.md | TREATMENT; GENERAL CONSIDERATIONS FOR ANTIMICROBIAL THERAPY; ASYMPTOMATIC BACTERIURIA; CYSTITIS; PROSTATITIS; PYELONEPHRITIS; CATHETER-ASSOCIATED UTI; UTI IN PREGNANT PATIENTS; CANDIDURIA; PREVENTION OF RECURRENT UTI IN WOMEN; PROGNOSIS; FURTHER READING | 1092–1096 |
+
+## Chapter 141: Sexually Transmitted Infections: Overview and Clinical Approach
+Printed pp. 1096–1111 (PDF pp. 1139–1154). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch141_01_classification-and-epidemiology.md | CLASSIFICATION AND EPIDEMIOLOGY | 1096–1097 |
+| ch141_02_management-of-common-sexually-transmitted-disease-syndromes.md | MANAGEMENT OF COMMON SEXUALLY TRANSMITTED DISEASE SYNDROMES; URETHRITIS IN MEN | 1097–1098 |
+| ch141_03_approach-to-the-patient.md | APPROACH TO THE PATIENT | 1098–1099 |
+| ch141_04_treatment.md | TREATMENT; EPIDIDYMITIS | 1099–1099 |
+| ch141_05_treatment.md | TREATMENT; URETHRITIS AND THE URETHRAL SYNDROME IN WOMEN; VULVOVAGINAL INFECTIONS | 1099–1101 |
+| ch141_06_treatment.md | TREATMENT | 1102–1102 |
+| ch141_07_treatment.md | TREATMENT | 1102–1103 |
+| ch141_08_treatment.md | TREATMENT | 1103–1103 |
+| ch141_09_treatment.md | TREATMENT; MUCOPURULENT CERVICITIS | 1103–1104 |
+| ch141_10_treatment.md | TREATMENT; CERVICAL ECTOPY; PELVIC INFLAMMATORY DISEASE | 1104–1106 |
+| ch141_11_treatment.md | TREATMENT; FOLLOW-UP; SURGERY; ULCERATIVE GENITAL OR PERIANAL LESIONS | 1106–1108 |
+| ch141_12_treatment.md | TREATMENT; PROCTITIS, PROCTOCOLITIS, ENTEROCOLITIS, AND ENTERITIS | 1108–1109 |
+| ch141_13_treatment.md | TREATMENT | 1109–1109 |
+| ch141_14_prevention-and-control-of-stis.md | PREVENTION AND CONTROL OF STIs | 1109–1110 |
+| ch141_15_sti-risk-assessment.md | STI RISK ASSESSMENT; Acknowledgment; FURTHER READING | 1110–1111 |
+
+## Chapter 142: Encephalitis
+Printed pp. 1111–1118 (PDF pp. 1154–1161). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch142_01_142-encephalitis.md | DEFINITION; CLINICAL MANIFESTATIONS; ETIOLOGY; LABORATORY DIAGNOSIS; CSF POLYMERASE CHAIN REACTION; DIFFERENTIAL DIAGNOSIS | 1111–1115 |
+| ch142_02_treatment.md | TREATMENT; SEQUELAE | 1115–1116 |
+| ch142_03_chronic-encephalitis.md | CHRONIC ENCEPHALITIS; PROGRESSIVE MULTIFOCAL LEUKOENCEPHALOPATHY | 1116–1117 |
+| ch142_04_treatment.md | TREATMENT; SUBACUTE SCLEROSING PANENCEPHALITIS | 1117–1118 |
+| ch142_05_treatment.md | TREATMENT; PROGRESSIVE RUBELLA PANENCEPHALITIS; FURTHER READING | 1118–1118 |
+
+## Chapter 143: Acute Meningitis
+Printed pp. 1118–1128 (PDF pp. 1161–1171). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch143_01_bacterial-meningitis.md | BACTERIAL MENINGITIS; DEFINITION; EPIDEMIOLOGY; ETIOLOGY; PATHOPHYSIOLOGY; CLINICAL PRESENTATION; DIAGNOSIS; DIFFERENTIAL DIAGNOSIS | 1118–1122 |
+| ch143_02_treatment.md | TREATMENT; EMPIRICAL ANTIMICROBIAL THERAPY; SPECIFIC ANTIMICROBIAL THERAPY; ADJUNCTIVE THERAPY; INCREASED INTRACRANIAL PRESSURE; PROGNOSIS | 1122–1123 |
+| ch143_03_viral-meningitis.md | VIRAL MENINGITIS; CLINICAL MANIFESTATIONS; ETIOLOGY; EPIDEMIOLOGY; LABORATORY DIAGNOSIS; DIFFERENTIAL DIAGNOSIS; SPECIFIC VIRAL ETIOLOGIES | 1123–1126 |
+| ch143_04_treatment.md | TREATMENT; PROGNOSIS | 1126–1126 |
+| ch143_05_subacute-meningitis.md | SUBACUTE MENINGITIS; CLINICAL MANIFESTATIONS; ETIOLOGY; LABORATORY DIAGNOSIS | 1126–1127 |
+| ch143_06_treatment.md | TREATMENT; FURTHER READING | 1127–1127 |
+
+## Chapter 144: Chronic and Recurrent Meningitis
+Printed pp. 1128–1135 (PDF pp. 1171–1178). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch144_01_144-chronic-and-recurrent-meningitis.md | CLINICAL PATHOPHYSIOLOGY | 1128–1128 |
+| ch144_02_approach-to-the-patient.md | APPROACH TO THE PATIENT; THE IMMUNOSUPPRESSED PATIENT; FURTHER READING | 1128–1135 |
+
+## Chapter 145: Brain Abscess and Empyema
+Printed pp. 1135–1142 (PDF pp. 1178–1185). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch145_01_brain-abscess.md | BRAIN ABSCESS; DEFINITION; EPIDEMIOLOGY; ETIOLOGY; PATHOGENESIS AND HISTOPATHOLOGY; CLINICAL PRESENTATION; DIAGNOSIS; DIFFERENTIAL DIAGNOSIS | 1135–1137 |
+| ch145_02_treatment.md | TREATMENT; PROGNOSIS | 1137–1137 |
+| ch145_03_nonbacterial-causes-of-infectious-focal-cns-lesions.md | NONBACTERIAL CAUSES OF INFECTIOUS FOCAL CNS LESIONS; ETIOLOGY; CLINICAL PRESENTATION; DIAGNOSIS | 1138–1138 |
+| ch145_04_treatment.md | TREATMENT | 1138–1138 |
+| ch145_05_subdural-empyema.md | SUBDURAL EMPYEMA; EPIDEMIOLOGY; ETIOLOGY; PATHOPHYSIOLOGY; CLINICAL PRESENTATION; DIAGNOSIS; DIFFERENTIAL DIAGNOSIS | 1138–1140 |
+| ch145_06_treatment.md | TREATMENT; PROGNOSIS | 1140–1141 |
+| ch145_07_cranial-epidural-abscess.md | CRANIAL EPIDURAL ABSCESS; ETIOLOGY AND PATHOPHYSIOLOGY; CLINICAL PRESENTATION; DIAGNOSIS | 1141–1141 |
+| ch145_08_treatment.md | TREATMENT; PROGNOSIS | 1141–1141 |
+| ch145_09_suppurative-thrombophlebitis.md | SUPPURATIVE THROMBOPHLEBITIS; DEFINITION; ANATOMY AND PATHOPHYSIOLOGY; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1141–1142 |
+| ch145_10_treatment.md | TREATMENT; FURTHER READING | 1142–1142 |
+
+## Chapter 146: Infectious Complications of Bites
+Printed pp. 1142–1146 (PDF pp. 1185–1189). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch146_01_dog-bites.md | DOG BITES | 1142–1143 |
+| ch146_02_cat-bites.md | CAT BITES | 1143–1143 |
+| ch146_03_other-animal-bites.md | OTHER ANIMAL BITES | 1143–1143 |
+| ch146_04_human-bites.md | HUMAN BITES | 1143–1144 |
+| ch146_05_approach-to-the-patient.md | APPROACH TO THE PATIENT | 1144–1144 |
+| ch146_06_treatment.md | TREATMENT; WOUND MANAGEMENT; ANTIBIOTIC THERAPY; Acknowledgment; FURTHER READING | 1144–1146 |
+
+## Chapter 147: Infections Acquired in Health Care Facilities
+Printed pp. 1146–1154 (PDF pp. 1189–1197). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch147_01_organization-responsibilities-and-oversight-of-infection-pre.md | ORGANIZATION, RESPONSIBILITIES, AND OVERSIGHT OF INFECTION PREVENTION AND CONTROL PROGRAMS | 1146–1146 |
+| ch147_02_surveillance.md | SURVEILLANCE | 1146–1147 |
+| ch147_03_epidemiologic-basis-and-general-measures-for-prevention-and-.md | EPIDEMIOLOGIC BASIS AND GENERAL MEASURES FOR PREVENTION AND CONTROL; COLONIZATION; OUTBREAK INVESTIGATION AND RESPONSE | 1147–1147 |
+| ch147_04_nosocomial-and-device-related-infections.md | NOSOCOMIAL AND DEVICE-RELATED INFECTIONS; CATHETER-ASSOCIATED URINARY TRACT INFECTIONS; HEALTH CARE–ASSOCIATED PNEUMONIA; CATHETER-ASSOCIATED BLOODSTREAM INFECTIONS | 1147–1148 |
+| ch147_05_transmission-based-precautions.md | TRANSMISSION-BASED PRECAUTIONS | 1148–1149 |
+| ch147_06_emerging-infectious-diseases.md | EMERGING INFECTIOUS DISEASES; EPIDEMICS, EMERGING INFECTIOUS DISEASES, AND AGENTS OF BIOTERRORISM; VIRAL RESPIRATORY INFECTIONS WITH PANDEMIC POTENTIAL; HIGHLY PATHOGENIC AVIAN INFLUENZA; MPOX; VIRAL HEMORRHAGIC FEVER PREPAREDNESS | 1149–1149 |
+| ch147_07_health-care-associated-diarrhea.md | HEALTH CARE–ASSOCIATED DIARRHEA; CLOSTRIDIOIDES DIFFICILE INFECTION; NOROVIRUS | 1149–1150 |
+| ch147_08_tuberculosis.md | TUBERCULOSIS | 1150–1150 |
+| ch147_09_fungal-infections.md | FUNGAL INFECTIONS; MOLD INFECTIONS; CANDIDA INFECTIONS | 1150–1150 |
+| ch147_10_the-health-care-built-environment.md | THE HEALTH CARE BUILT ENVIRONMENT; ENVIRONMENTAL CLEANING; WATER SAFETY | 1150–1151 |
+| ch147_11_antibiotic-resistant-bacteria.md | ANTIBIOTIC-RESISTANT BACTERIA; METHICILLIN-RESISTANT STAPHYLOCOCCUS AUREUS; VANCOMYCIN-RESISTANT ENTEROCOCCUS (VRE); MULTIDRUG-RESISTANT GRAM-NEGATIVE BACTERIA; DIAGNOSTIC STEWARDSHIP | 1151–1153 |
+| ch147_12_occupational-health.md | OCCUPATIONAL HEALTH; VACCINATION OF HEALTH CARE PERSONNEL; BLOODBORNE PATHOGEN EXPOSURE; FURTHER READING | 1153–1154 |
+
+## Chapter 148: Infections in Transplant Recipients
+Printed pp. 1154–1165 (PDF pp. 1197–1208). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch148_01_general-concepts.md | GENERAL CONCEPTS | 1154–1154 |
+| ch148_02_infections-after-hematopoietic-stem-cell-transplantation.md | INFECTIONS AFTER HEMATOPOIETIC STEM CELL TRANSPLANTATION | 1154–1155 |
+| ch148_03_timeline-of-infections-after-hct.md | TIMELINE OF INFECTIONS AFTER HCT | 1155–1157 |
+| ch148_04_infections-after-solid-organ-transplant.md | INFECTIONS AFTER SOLID ORGAN TRANSPLANT; RISK FACTORS FOR INFECTION AFTER SOLID ORGAN TRANSPLANT; TIME COURSE OF INFECTIONS AFTER SOLID ORGAN TRANSPLANT (TABLE 148-2); Early Period: Infections in the First Month After Transplant; Intermediate Period: Infections 1–6 Months After Transplant | 1157–1158 |
+| ch148_05_vascular-composite-allografts.md | VASCULAR COMPOSITE ALLOGRAFTS | 1158–1158 |
+| ch148_06_donor-derived-infections.md | DONOR-DERIVED INFECTIONS | 1158–1160 |
+| ch148_07_important-pathogens-in-transplant-recipients.md | IMPORTANT PATHOGENS IN TRANSPLANT RECIPIENTS; CYTOMEGALOVIRUS; EPSTEIN-BARR VIRUS; POLYOMAVIRUSES; FUNGAL INFECTIONS; MYCOBACTERIAL INFECTIONS; NOCARDIOSIS | 1160–1164 |
+| ch148_08_prevention-of-infections-in-transplant-recipients.md | PREVENTION OF INFECTIONS IN TRANSPLANT RECIPIENTS; FURTHER READING | 1164–1165 |
+
+## Chapter 149: Treatment and Prophylaxis of Bacterial Infections
+Printed pp. 1165–1181 (PDF pp. 1208–1224). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch149_01_mechanisms-of-action.md | MECHANISMS OF ACTION; INHIBITION OF CELL WALL SYNTHESIS; INHIBITION OF PROTEIN SYNTHESIS; INHIBITION OF BACTERIAL METABOLISM; INHIBITION OF DNA AND RNA SYNTHESIS OR ACTIVITY; DISRUPTION OF MEMBRANE INTEGRITY | 1165–1167 |
+| ch149_02_pharmacokinetics-and-pharmacodynamics.md | PHARMACOKINETICS AND PHARMACODYNAMICS; PHARMACOKINETICS; PHARMACODYNAMICS | 1167–1168 |
+| ch149_03_approach-to-therapy.md | APPROACH TO THERAPY; EMPIRICAL AND DIRECTED THERAPY; SITE OF INFECTION; HOST FACTORS; DURATION OF THERAPY; FAILURE OF THERAPY; EXPERT GUIDANCE | 1168–1170 |
+| ch149_04_clinical-use-of-antibacterial-agents.md | CLINICAL USE OF ANTIBACTERIAL AGENTS; β-LACTAMS; SULBACTAM-DURLOBACTAM; GLYCOPEPTIDES AND LIPOGLYCOPEPTIDES; LIPOPEPTIDES; AMINOGLYCOSIDES; MACROLIDES AND KETOLIDES; CLINDAMYCIN; TETRACYCLINES; TRIMETHOPRIM-SULFAMETHOXAZOLE; FLUOROQUINOLONES; RIFAMYCINS; METRONIDAZOLE; OXAZOLIDINONES; PLEUROMUTILINS; NITROFURANTOIN; POLYMYXINS; QUINUPRISTIN-DALFOPRISTIN; FOSFOMYCIN; CHLORAMPHENICOL | 1170–1179 |
+| ch149_05_approach-to-prophylaxis-of-infection.md | APPROACH TO PROPHYLAXIS OF INFECTION | 1179–1179 |
+| ch149_06_antimicrobial-stewardship.md | ANTIMICROBIAL STEWARDSHIP; Acknowledgment; FURTHER READING | 1179–1180 |
+
+## Chapter 150: Bacterial Resistance to Antimicrobial Agents
+Printed pp. 1181–1187 (PDF pp. 1224–1230). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch150_01_150-bacterial-resistance-to-antimicrobial-agents.md | DEFINITION OF RESISTANCE; MECHANISMS OF RESISTANCE; EPIDEMIOLOGY OF RESISTANCE AND REDUCTION OF ITS OCCURRENCE; FURTHER READING | 1181–1187 |
+
+## Chapter 151: Pneumococcal Infections
+Printed pp. 1187–1195 (PDF pp. 1230–1238). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch151_01_151-pneumococcal-infections.md | MICROBIOLOGY; EPIDEMIOLOGY; PATHOGENESIS; HOST DEFENSE MECHANISMS | 1187–1191 |
+| ch151_02_approach-to-the-patient.md | APPROACH TO THE PATIENT; CLINICAL MANIFESTATIONS | 1191–1193 |
+| ch151_03_treatment.md | TREATMENT; MENINGITIS LIKELY OR PROVEN TO BE DUE TO S. PNEUMONIAE; SEPSIS (EXCLUDING MENINGITIS); ACUTE OTITIS MEDIA; PREVENTION; GLOBAL HEALTH; FURTHER READING; WEBSITES | 1193–1195 |
+
+## Chapter 152: Staphylococcal Infections
+Printed pp. 1195–1206 (PDF pp. 1238–1249). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch152_01_microbiology-and-taxonomy.md | MICROBIOLOGY AND TAXONOMY | 1195–1196 |
+| ch152_02_s-aureus-infections.md | S. AUREUS INFECTIONS; EPIDEMIOLOGY; PATHOGENESIS; DIAGNOSIS; CLINICAL SYNDROMES; Infections Associated with Community-Acquired | 1196–1201 |
+| ch152_03_non-s-aureus-staphylococcal-infections.md | NON–S. AUREUS STAPHYLOCOCCAL INFECTIONS; PATHOGENESIS; DIAGNOSIS; CLINICAL SYNDROMES | 1201–1202 |
+| ch152_04_treatment.md | TREATMENT; GENERAL PRINCIPLES OF THERAPY; DURATION OF ANTIMICROBIAL THERAPY; CHOICE OF ANTIMICROBIAL AGENTS; ANTIMICROBIAL THERAPY FOR SELECTED SETTINGS; NONTRADITIONAL APPROACHES TO ANTISTAPHYLOCOCCAL THERAPY; PREVENTION; FURTHER READING | 1202–1206 |
+
+## Chapter 153: Streptococcal Infections
+Printed pp. 1206–1215 (PDF pp. 1249–1258). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch153_01_153-streptococcal-infections.md |  | 1206–1206 |
+| ch153_02_group-a-streptococci.md | GROUP A STREPTOCOCCI; PATHOGENESIS; CLINICAL MANIFESTATIONS | 1206–1208 |
+| ch153_03_treatment.md | TREATMENT | 1208–1209 |
+| ch153_04_bacteriologic-treatment-failure-and-the-asymptomatic-carrier.md | BACTERIOLOGIC TREATMENT FAILURE AND THE ASYMPTOMATIC CARRIER STATE | 1209–1209 |
+| ch153_05_treatment.md | TREATMENT | 1209–1209 |
+| ch153_06_impetigo-pyoderma.md | IMPETIGO (PYODERMA) | 1209–1210 |
+| ch153_07_treatment.md | TREATMENT | 1210–1210 |
+| ch153_08_cellulitis.md | CELLULITIS | 1210–1211 |
+| ch153_09_treatment.md | TREATMENT | 1211–1211 |
+| ch153_10_deep-soft-tissue-infections.md | DEEP SOFT TISSUE INFECTIONS | 1211–1211 |
+| ch153_11_treatment.md | TREATMENT | 1211–1212 |
+| ch153_12_treatment.md | TREATMENT; PREVENTION | 1212–1212 |
+| ch153_13_streptococci-of-groups-c-and-g.md | STREPTOCOCCI OF GROUPS C AND G | 1212–1212 |
+| ch153_14_treatment.md | TREATMENT | 1212–1213 |
+| ch153_15_group-b-streptococci.md | GROUP B STREPTOCOCCI; INFECTION IN NEONATES | 1213–1213 |
+| ch153_16_treatment.md | TREATMENT; INFECTION IN ADULTS | 1213–1214 |
+| ch153_17_treatment.md | TREATMENT | 1214–1214 |
+| ch153_18_nonenterococcal-group-d-streptococci.md | NONENTEROCOCCAL GROUP D STREPTOCOCCI | 1214–1214 |
+| ch153_19_viridans-and-other-streptococci.md | VIRIDANS AND OTHER STREPTOCOCCI; VIRIDANS STREPTOCOCCI | 1214–1214 |
+| ch153_20_treatment.md | TREATMENT; ABIOTROPHIA AND GRANULICATELLA SPECIES (NUTRITIONALLY VARIANT STREPTOCOCCI) | 1214–1214 |
+| ch153_21_treatment.md | TREATMENT; OTHER STREPTOCOCCI; FURTHER READING | 1214–1215 |
+
+## Chapter 154: Enterococcal Infections
+Printed pp. 1215–1221 (PDF pp. 1258–1264). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch154_01_154-enterococcal-infections.md | MICROBIOLOGY AND TAXONOMY; PATHOGENESIS; EPIDEMIOLOGY; CLINICAL SYNDROMES | 1215–1218 |
+| ch154_02_treatment.md | TREATMENT; GENERAL PRINCIPLES; CHOICE OF ANTIMICROBIAL AGENTS; ANTIMICROBIAL RESISTANCE; Acknowledgment; FURTHER READING | 1218–1221 |
+
+## Chapter 155: Diphtheria and Other Corynebacterial Infections
+Printed pp. 1221–1227 (PDF pp. 1264–1270). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch155_01_diphtheria.md | DIPHTHERIA; ETIOLOGY; EPIDEMIOLOGY; PATHOGENESIS AND IMMUNOLOGY | 1221–1223 |
+| ch155_02_approach-to-the-patient.md | APPROACH TO THE PATIENT; CLINICAL MANIFESTATIONS; COMPLICATIONS; DIAGNOSIS | 1223–1224 |
+| ch155_03_treatment.md | TREATMENT; DIPHTHERIA ANTITOXIN; ANTIMICROBIAL THERAPY; MANAGEMENT STRATEGIES; PROGNOSIS; PREVENTION | 1224–1225 |
+| ch155_04_other-corynebacterial-and-rhodococcus-infections.md | OTHER CORYNEBACTERIAL AND RHODOCOCCUS INFECTIONS; MICROBIOLOGY AND LABORATORY DIAGNOSIS; EPIDEMIOLOGY; CLINICAL MANIFESTATIONS; FURTHER READING | 1225–1226 |
+
+## Chapter 156: Listeria monocytogenes Infections
+Printed pp. 1227–1230 (PDF pp. 1270–1273). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch156_01_156-listeria-monocytogenes-infections.md | MICROBIOLOGY; PATHOGENESIS; IMMUNE RESPONSE; EPIDEMIOLOGY; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1227–1229 |
+| ch156_02_treatment.md | TREATMENT; PREVENTION; FURTHER READING | 1229–1230 |
+
+## Chapter 157: Tetanus
+Printed pp. 1230–1233 (PDF pp. 1273–1276). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch157_01_157-tetanus.md | DEFINITION; ETIOLOGY; EPIDEMIOLOGY; PATHOGENESIS | 1230–1230 |
+| ch157_02_approach-to-the-patient.md | APPROACH TO THE PATIENT; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1230–1231 |
+| ch157_03_treatment.md | TREATMENT; PROGNOSIS; PREVENTION; Acknowledgment; FURTHER READING; WEBSITES | 1231–1233 |
+
+## Chapter 158: Botulism
+Printed pp. 1233–1238 (PDF pp. 1276–1281). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch158_01_158-botulism.md | ETIOLOGY AND PATHOGENESIS; EPIDEMIOLOGY; CLINICAL MANIFESTATIONS; CLINICAL DIAGNOSIS AND LABORATORY CONFIRMATION | 1233–1237 |
+| ch158_02_treatment.md | TREATMENT; PREVENTION; GLOBAL CONSIDERATIONS; FURTHER READING | 1237–1238 |
+
+## Chapter 159: Gas Gangrene and Other Clostridial Infections
+Printed pp. 1238–1244 (PDF pp. 1281–1287). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch159_01_etiologic-agent.md | ETIOLOGIC AGENT | 1238–1238 |
+| ch159_02_epidemiology-and-transmission.md | EPIDEMIOLOGY AND TRANSMISSION | 1239–1239 |
+| ch159_03_clinical-syndromes.md | CLINICAL SYNDROMES; CLOSTRIDIAL WOUND CONTAMINATION; POLYMICROBIAL INFECTIONS INVOLVING CLOSTRIDIA; ENTERIC CLOSTRIDIAL INFECTIONS; CLOSTRIDIAL BACTEREMIA; CLOSTRIDIAL SKIN AND SOFT TISSUE INFECTIONS | 1239–1242 |
+| ch159_04_treatment.md | TREATMENT; FURTHER READING | 1242–1244 |
+
+## Chapter 160: Meningococcal Infections
+Printed pp. 1244–1253 (PDF pp. 1287–1296). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch160_01_160-meningococcal-infections.md | DEFINITION; ETIOLOGY AND MICROBIOLOGY; EPIDEMIOLOGY; PATHOGENESIS; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1244–1249 |
+| ch160_02_treatment.md | TREATMENT; COMPLICATIONS; PROGNOSIS; PREVENTION; MANAGEMENT OF CONTACTS; FURTHER READING | 1249–1253 |
+
+## Chapter 161: Gonococcal Infections
+Printed pp. 1253–1260 (PDF pp. 1296–1303). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch161_01_161-gonococcal-infections.md | DEFINITION; MICROBIOLOGY; EPIDEMIOLOGY; PATHOGENESIS, IMMUNOLOGY, AND ANTIMICROBIAL RESISTANCE; CLINICAL MANIFESTATIONS; Gonococcal Infections in Women • GONOCOCCAL CERVICITIS; LABORATORY DIAGNOSIS | 1253–1258 |
+| ch161_02_treatment.md | TREATMENT; PREVENTION AND CONTROL; FURTHER READING | 1258–1260 |
+
+## Chapter 162: Haemophilus and Moraxella Infections
+Printed pp. 1260–1265 (PDF pp. 1303–1308). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch162_01_haemophilus-influenzae.md | HAEMOPHILUS INFLUENZAE; MICROBIOLOGY; EPIDEMIOLOGY AND TRANSMISSION; PATHOGENESIS; IMMUNE RESPONSE; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1260–1263 |
+| ch162_02_treatment.md | TREATMENT; PREVENTION | 1263–1263 |
+| ch162_03_haemophilus-ducreyi.md | HAEMOPHILUS DUCREYI; MICROBIOLOGY; EPIDEMIOLOGY AND PREVALENCE; CLINICAL MANIFESTATIONS AND DIFFERENTIAL DIAGNOSIS; DIAGNOSIS | 1263–1264 |
+| ch162_04_treatment.md | TREATMENT | 1264–1264 |
+| ch162_05_moraxella-catarrhalis.md | MORAXELLA CATARRHALIS; MICROBIOLOGY; EPIDEMIOLOGY; PATHOGENESIS; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1264–1265 |
+| ch162_06_treatment.md | TREATMENT; FURTHER READING | 1265–1265 |
+
+## Chapter 163: Infections Due to the HACEK Group and Miscellaneous Gram-Negative Bacteria
+Printed pp. 1265–1269 (PDF pp. 1308–1312). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch163_01_the-hacek-group.md | THE HACEK GROUP | 1265–1266 |
+| ch163_02_treatment.md | TREATMENT | 1266–1267 |
+| ch163_03_other-fastidious-gram-negative-bacteria.md | OTHER FASTIDIOUS GRAM-NEGATIVE BACTERIA | 1267–1267 |
+| ch163_04_treatment.md | TREATMENT | 1267–1267 |
+| ch163_05_treatment.md | TREATMENT | 1267–1267 |
+| ch163_06_other-gram-negative-bacteria.md | OTHER GRAM-NEGATIVE BACTERIA | 1267–1267 |
+| ch163_07_treatment.md | TREATMENT | 1267–1268 |
+| ch163_08_treatment.md | TREATMENT | 1268–1268 |
+| ch163_09_treatment.md | TREATMENT | 1268–1268 |
+| ch163_10_miscellaneous-organisms.md | MISCELLANEOUS ORGANISMS; FURTHER READING | 1268–1269 |
+
+## Chapter 164: Legionella Infections
+Printed pp. 1269–1276 (PDF pp. 1312–1319). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch164_01_164-legionella-infections.md | PATHOGEN AND PATHOGENICITY; EPIDEMIOLOGY; CLINICAL PRESENTATIONS; PONTIAC FEVER; DIAGNOSIS | 1269–1274 |
+| ch164_02_treatment.md | TREATMENT; OUTCOMES; PREVENTION; FURTHER READING | 1275–1276 |
+
+## Chapter 165: Pertussis and Other Bordetella Infections
+Printed pp. 1276–1281 (PDF pp. 1319–1324). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch165_01_165-pertussis-and-other-bordetella-infections.md | MICROBIOLOGY; EPIDEMIOLOGY; PATHOGENESIS; IMMUNITY; CLINICAL MANIFESTATIONS; COMPLICATIONS; DIAGNOSIS; DIFFERENTIAL DIAGNOSIS | 1276–1279 |
+| ch165_02_treatment.md | TREATMENT; ANTIBIOTICS; SUPPORTIVE CARE; INFECTION CONTROL MEASURES; PREVENTION; FURTHER READING | 1279–1281 |
+
+## Chapter 166: Diseases Caused by Gram-Negative Enteric Bacilli
+Printed pp. 1281–1294 (PDF pp. 1324–1337). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch166_01_general-features-and-principles.md | GENERAL FEATURES AND PRINCIPLES; EPIDEMIOLOGY; STRUCTURE AND FUNCTION; PATHOGENESIS; INFECTIOUS SYNDROMES; DIAGNOSIS | 1281–1282 |
+| ch166_02_treatment.md | TREATMENT; ANTIMICROBIAL TREATMENT AND RESISTANCE MECHANISMS; PREVENTION | 1282–1285 |
+| ch166_03_escherichia-coli-infections.md | ESCHERICHIA COLI INFECTIONS; COMMENSAL STRAINS; EXTRAINTESTINAL PATHOGENIC STRAINS | 1285–1286 |
+| ch166_04_treatment.md | TREATMENT; INTESTINAL PATHOGENIC STRAINS | 1286–1289 |
+| ch166_05_treatment.md | TREATMENT | 1289–1289 |
+| ch166_06_klebsiella-infections.md | KLEBSIELLA INFECTIONS; INFECTIOUS SYNDROMES; DIAGNOSIS | 1289–1290 |
+| ch166_07_treatment.md | TREATMENT | 1291–1291 |
+| ch166_08_proteus-infections.md | PROTEUS INFECTIONS; INFECTIOUS SYNDROMES; DIAGNOSIS | 1291–1291 |
+| ch166_09_treatment.md | TREATMENT | 1291–1291 |
+| ch166_10_enterobacter-and-cronobacter-infections.md | ENTEROBACTER AND CRONOBACTER INFECTIONS; INFECTIOUS SYNDROMES; DIAGNOSIS | 1291–1292 |
+| ch166_11_treatment.md | TREATMENT | 1292–1292 |
+| ch166_12_serratia-infections.md | SERRATIA INFECTIONS; INFECTIOUS SYNDROMES; DIAGNOSIS | 1292–1292 |
+| ch166_13_treatment.md | TREATMENT | 1292–1293 |
+| ch166_14_citrobacter-infections.md | CITROBACTER INFECTIONS; INFECTIOUS SYNDROMES; DIAGNOSIS | 1293–1293 |
+| ch166_15_treatment.md | TREATMENT | 1293–1293 |
+| ch166_16_morganella-and-providencia-infections.md | MORGANELLA AND PROVIDENCIA INFECTIONS; INFECTIOUS SYNDROMES; DIAGNOSIS | 1293–1293 |
+| ch166_17_treatment.md | TREATMENT | 1293–1293 |
+| ch166_18_edwardsiella-infections.md | EDWARDSIELLA INFECTIONS; INFECTIOUS SYNDROMES; DIAGNOSIS | 1294–1294 |
+| ch166_19_treatment.md | TREATMENT | 1294–1294 |
+| ch166_20_infections-caused-by-miscellaneous-genera.md | INFECTIONS CAUSED BY MISCELLANEOUS GENERA; FURTHER READING | 1294–1294 |
+
+## Chapter 167: Acinetobacter Infections
+Printed pp. 1294–1298 (PDF pp. 1337–1341). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch167_01_167-acinetobacter-infections.md | DEFINITION; ETIOLOGY AND EPIDEMIOLOGY; PATHOGENESIS; CLINICAL MANIFESTATIONS | 1294–1296 |
+| ch167_02_treatment.md | TREATMENT; COMPLICATIONS AND PROGNOSIS; INFECTION CONTROL AND PREVENTION; FURTHER READING | 1296–1298 |
+
+## Chapter 168: Helicobacter pylori Infections
+Printed pp. 1298–1303 (PDF pp. 1341–1346). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch168_01_168-helicobacter-pylori-infections.md | ETIOLOGIC AGENT; EPIDEMIOLOGY; PATHOLOGY AND PATHOGENESIS; CLINICAL MANIFESTATIONS; PEPTIC ULCER DISEASE; DIAGNOSIS | 1298–1301 |
+| ch168_02_treatment.md | TREATMENT; INDICATIONS; REGIMENS; PREVENTION; Acknowledgment; FURTHER READING | 1301–1303 |
+
+## Chapter 169: Infections Due to Campylobacter and Related Organisms
+Printed pp. 1303–1307 (PDF pp. 1346–1350). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch169_01_169-infections-due-to-campylobacter-and-related-organisms.md | DEFINITION; ETIOLOGY; EPIDEMIOLOGY; PATHOLOGY AND PATHOGENESIS; CLINICAL MANIFESTATIONS; COMPLICATIONS; DIAGNOSIS; DIFFERENTIAL DIAGNOSIS | 1303–1306 |
+| ch169_02_treatment.md | TREATMENT; PROGNOSIS; FURTHER READING | 1306–1306 |
+
+## Chapter 170: Infections Due to Pseudomonas, Burkholderia, and Stenotrophomonas Species
+Printed pp. 1307–1314 (PDF pp. 1350–1357). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch170_01_pseudomonas-aeruginosa.md | PSEUDOMONAS AERUGINOSA; EPIDEMIOLOGY; LABORATORY FEATURES; PATHOGENESIS; CLINICAL MANIFESTATIONS | 1307–1308 |
+| ch170_02_treatment.md | TREATMENT | 1308–1310 |
+| ch170_03_treatment.md | TREATMENT | 1310–1310 |
+| ch170_04_treatment.md | TREATMENT | 1310–1310 |
+| ch170_05_treatment.md | TREATMENT | 1310–1311 |
+| ch170_06_treatment.md | TREATMENT | 1311–1311 |
+| ch170_07_treatment.md | TREATMENT | 1311–1311 |
+| ch170_08_treatment.md | TREATMENT | 1311–1311 |
+| ch170_09_treatment.md | TREATMENT | 1311–1312 |
+| ch170_10_treatment.md | TREATMENT | 1312–1312 |
+| ch170_11_treatment.md | TREATMENT | 1312–1312 |
+| ch170_12_treatment.md | TREATMENT | 1312–1313 |
+| ch170_13_burkholderia-species.md | BURKHOLDERIA SPECIES; BURKHOLDERIA CEPACIA COMPLEX | 1313–1313 |
+| ch170_14_treatment.md | TREATMENT; BURKHOLDERIA PSEUDOMALLEI | 1313–1313 |
+| ch170_15_treatment.md | TREATMENT; BURKHOLDERIA MALLEI | 1313–1313 |
+| ch170_16_treatment.md | TREATMENT | 1313–1314 |
+| ch170_17_stenotrophomonas-maltophilia.md | STENOTROPHOMONAS MALTOPHILIA | 1314–1314 |
+| ch170_18_treatment.md | TREATMENT; FURTHER READING | 1314–1314 |
+
+## Chapter 171: Salmonellosis
+Printed pp. 1314–1322 (PDF pp. 1357–1365). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch171_01_171-salmonellosis.md | ETIOLOGY; PATHOGENESIS | 1314–1315 |
+| ch171_02_enteric-typhoid-fever.md | ENTERIC (TYPHOID) FEVER; EPIDEMIOLOGY; CLINICAL COURSE; DIAGNOSIS | 1315–1317 |
+| ch171_03_treatment.md | TREATMENT; PREVENTION AND CONTROL | 1317–1319 |
+| ch171_04_nontyphoidal-salmonellosis.md | NONTYPHOIDAL SALMONELLOSIS; EPIDEMIOLOGY; CLINICAL MANIFESTATIONS; Localized Infections • INTRAABDOMINAL INFECTIONS; DIAGNOSIS | 1319–1320 |
+| ch171_05_treatment.md | TREATMENT; PREVENTION AND CONTROL; FURTHER READING | 1320–1321 |
+
+## Chapter 172: Shigellosis
+Printed pp. 1322–1325 (PDF pp. 1365–1368). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch172_01_172-shigellosis.md | ETIOLOGIC AGENT; EPIDEMIOLOGY; PATHOGENESIS AND PATHOLOGY; CLINICAL MANIFESTATIONS; LABORATORY DIAGNOSIS | 1322–1324 |
+| ch172_02_treatment.md | TREATMENT; ANTIBIOTIC SUSCEPTIBILITY OF SHIGELLA; ANTIBIOTIC TREATMENT OF SHIGELLOSIS (TABLE 172-1); REHYDRATION AND NUTRITION; NONSPECIFIC, SYMPTOM-BASED THERAPY; TREATMENT OF COMPLICATIONS; PREVENTION; FURTHER READING | 1324–1325 |
+
+## Chapter 173: Cholera and Other Vibrioses
+Printed pp. 1325–1331 (PDF pp. 1368–1374). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch173_01_cholera.md | CHOLERA; DEFINITION; MICROBIOLOGY AND EPIDEMIOLOGY; PATHOGENESIS; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1325–1328 |
+| ch173_02_treatment.md | TREATMENT; PREVENTION | 1328–1329 |
+| ch173_03_other-vibrio-species.md | OTHER VIBRIO SPECIES; SPECIES ASSOCIATED PRIMARILY WITH GASTROINTESTINAL ILLNESS; SPECIES ASSOCIATED PRIMARILY WITH SOFT TISSUE INFECTION OR BACTEREMIA; FURTHER READING | 1329–1331 |
+
+## Chapter 174: Brucellosis
+Printed pp. 1331–1335 (PDF pp. 1374–1378). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch174_01_174-brucellosis.md | DEFINITION; ETIOLOGIC AGENTS; EPIDEMIOLOGY; IMMUNITY AND PATHOGENESIS; CLINICAL FEATURES; DIAGNOSIS | 1331–1334 |
+| ch174_02_treatment.md | TREATMENT; PROGNOSIS AND FOLLOW-UP; PREVENTION; FURTHER READING | 1334–1335 |
+
+## Chapter 175: Tularemia
+Printed pp. 1335–1341 (PDF pp. 1378–1384). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch175_01_175-tularemia.md | DEFINITION; ETIOLOGY; EPIDEMIOLOGY; PATHOGENESIS | 1335–1337 |
+| ch175_02_approach-to-the-patient.md | APPROACH TO THE PATIENT; CLINICAL MANIFESTATIONS; DIAGNOSIS; PATHOLOGY | 1337–1339 |
+| ch175_03_treatment.md | TREATMENT; COMPLICATIONS; PROGNOSIS; PREVENTION; GLOBAL CONSIDERATIONS; FURTHER READING | 1339–1341 |
+
+## Chapter 176: Plague and Other Yersinia Infections
+Printed pp. 1341–1350 (PDF pp. 1384–1393). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch176_01_plague.md | PLAGUE; ETIOLOGY; EPIDEMIOLOGY; GLOBAL FEATURES; PATHOGENESIS; CLINICAL MANIFESTATIONS; LABORATORY DIAGNOSIS | 1341–1346 |
+| ch176_02_treatment.md | TREATMENT; PREVENTION | 1346–1347 |
+| ch176_03_yersiniosis.md | YERSINIOSIS; EPIDEMIOLOGY; PATHOGENESIS; CLINICAL MANIFESTATIONS; POSTINFECTIVE PHENOMENA; LABORATORY DIAGNOSIS | 1347–1349 |
+| ch176_04_treatment.md | TREATMENT; PREVENTION AND CONTROL; FURTHER READING; Plague; Yersiniosis | 1349–1350 |
+
+## Chapter 177: Bartonella Infections, Including Cat-Scratch Disease
+Printed pp. 1350–1356 (PDF pp. 1393–1399). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch177_01_177-bartonella-infections-including-cat-scratch-disease.md |  | 1350–1351 |
+| ch177_02_cat-scratch-disease.md | CAT-SCRATCH DISEASE; DEFINITION AND ETIOLOGY; EPIDEMIOLOGY; PATHOGENESIS; CLINICAL MANIFESTATIONS AND PROGNOSIS; DIAGNOSIS | 1351–1353 |
+| ch177_03_approach-to-the-patient.md | APPROACH TO THE PATIENT | 1353–1353 |
+| ch177_04_treatment.md | TREATMENT; PREVENTION | 1353–1354 |
+| ch177_05_trench-fever-and-chronic-bacteremia.md | TRENCH FEVER AND CHRONIC BACTEREMIA; DEFINITION AND ETIOLOGY; EPIDEMIOLOGY; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1354–1354 |
+| ch177_06_treatment.md | TREATMENT | 1354–1354 |
+| ch177_07_bartonella-endocarditis.md | BARTONELLA ENDOCARDITIS; DEFINITION AND ETIOLOGY; EPIDEMIOLOGY; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1354–1354 |
+| ch177_08_treatment.md | TREATMENT | 1354–1354 |
+| ch177_09_bacillary-angiomatosis-and-peliosis.md | BACILLARY ANGIOMATOSIS AND PELIOSIS; DEFINITION AND ETIOLOGY; EPIDEMIOLOGY; CLINICAL MANIFESTATIONS; PATHOLOGY; DIAGNOSIS | 1354–1355 |
+| ch177_10_treatment.md | TREATMENT; PREVENTION | 1355–1355 |
+| ch177_11_carri-n-s-disease-oroya-fever-and-verruga-peruana.md | CARRIÓN’S DISEASE (OROYA FEVER AND VERRUGA PERUANA); DEFINITION AND ETIOLOGY; EPIDEMIOLOGY AND PREVENTION; PATHOGENESIS; CLINICAL MANIFESTATIONS; DIAGNOSIS AND APPROACH TO THE PATIENT | 1356–1356 |
+| ch177_12_treatment.md | TREATMENT; COMPLICATIONS AND PROGNOSIS; FURTHER READING | 1356–1356 |
+
+## Chapter 178: Donovanosis
+Printed pp. 1356–1358 (PDF pp. 1399–1401). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch178_01_178-donovanosis.md | ETIOLOGY; EPIDEMIOLOGY; CLINICAL FEATURES; DIAGNOSIS | 1356–1357 |
+| ch178_02_treatment.md | TREATMENT; CONTROL AND PREVENTION; FURTHER READING | 1357–1358 |
+
+## Chapter 179: Nocardiosis
+Printed pp. 1358–1363 (PDF pp. 1401–1406). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch179_01_179-nocardiosis.md | INTRODUCTION; MICROBIOLOGY; EPIDEMIOLOGY AND RISK FACTORS; PATHOGENESIS; PATHOLOGY; CLINICAL MANIFESTATIONS; DIAGNOSIS; EVALUATION OF PATIENTS WITH ESTABLISHED NOCARDIOSIS | 1358–1362 |
+| ch179_02_treatment.md | TREATMENT; PREVENTION; FURTHER READING | 1362–1362 |
+
+## Chapter 180: Actinomycosis
+Printed pp. 1363–1367 (PDF pp. 1406–1410). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch180_01_180-actinomycosis.md | ETIOLOGIC AGENTS; EPIDEMIOLOGY; PATHOGENESIS AND PATHOLOGY; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1363–1365 |
+| ch180_02_treatment.md | TREATMENT; FURTHER READING | 1365–1367 |
+
+## Chapter 181: Whipple Disease
+Printed pp. 1367–1371 (PDF pp. 1410–1414). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch181_01_181-whipple-disease.md | ETIOLOGIC AGENT; EPIDEMIOLOGY; PATHOGENESIS AND PATHOLOGY; CLINICAL MANIFESTATIONS; REINFECTION/RELAPSING DISEASE/IMMUNE RECONSTITUTION; DIAGNOSIS | 1367–1370 |
+| ch181_02_treatment.md | TREATMENT; PREVENTION; FURTHER READING | 1370–1370 |
+
+## Chapter 182: Infections Due to Mixed Anaerobic Organisms
+Printed pp. 1371–1380 (PDF pp. 1414–1423). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch182_01_182-infections-due-to-mixed-anaerobic-organisms.md | HISTORIC PERSPECTIVE; DIFFERENCES BETWEEN ANAEROBIC AND AEROBIC ORGANISMS; ANAEROBES OF THE HUMAN MICROBIOTA; ANAEROBES AND HUMAN HEALTH; ETIOLOGY; PATHOGENESIS | 1371–1373 |
+| ch182_02_approach-to-the-patient.md | APPROACH TO THE PATIENT; EPIDEMIOLOGY; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1373–1378 |
+| ch182_03_treatment.md | TREATMENT; ANTIBIOTIC THERAPY AND RESISTANCE; FAILURE OF THERAPY; FURTHER READING | 1378–1380 |
+
+## Chapter 183: Tuberculosis
+Printed pp. 1380–1404 (PDF pp. 1423–1447). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch183_01_etiologic-agent.md | ETIOLOGIC AGENT | 1380–1381 |
+| ch183_02_epidemiology.md | EPIDEMIOLOGY; FROM EXPOSURE TO INFECTION; FROM INFECTION TO DISEASE; NATURAL HISTORY OF DISEASE | 1381–1383 |
+| ch183_03_pathogenesis-and-immunity.md | PATHOGENESIS AND IMMUNITY; INFECTION AND MACROPHAGE INVASION; VIRULENCE OF TUBERCLE BACILLI; INNATE RESISTANCE TO INFECTION; THE HOST RESPONSE, GRANULOMA FORMATION, AND “LATENCY”; MACROPHAGE-ACTIVATING RESPONSE; DELAYED-TYPE HYPERSENSITIVITY; ROLE OF MACROPHAGES AND MONOCYTES; ROLE OF T LYMPHOCYTES; MYCOBACTERIAL LIPIDS AND PROTEINS; SKIN-TEST REACTIVITY | 1383–1385 |
+| ch183_04_clinical-manifestations.md | CLINICAL MANIFESTATIONS; PULMONARY TB; EXTRAPULMONARY TB | 1385–1391 |
+| ch183_05_diagnosis.md | DIAGNOSIS; NUCLEIC ACID AMPLIFICATION TECHNOLOGY; AFB MICROSCOPY; MYCOBACTERIAL CULTURE; DRUG SUSCEPTIBILITY TESTING; RADIOGRAPHIC PROCEDURES; ADDITIONAL DIAGNOSTIC PROCEDURES; BIOMARKERS; DIAGNOSIS OF M. TUBERCULOSIS INFECTION | 1391–1394 |
+| ch183_06_treatment.md | TREATMENT; REGIMENS; PATIENT CARE AND SUPPORT; MONITORING TREATMENT RESPONSE AND DRUG TOXICITY; TREATMENT FAILURE AND RELAPSE; DRUG-RESISTANT TB; HIV-ASSOCIATED TB; SPECIAL CLINICAL SITUATIONS | 1394–1400 |
+| ch183_07_prevention.md | PREVENTION; BCG VACCINATION; TB PREVENTIVE TREATMENT (TPT); PRINCIPLES OF TB CONTROL; FURTHER READING; WEBSITES | 1400–1403 |
+
+## Chapter 184: Leprosy
+Printed pp. 1404–1414 (PDF pp. 1447–1457). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch184_01_184-leprosy.md | ETIOLOGY; EPIDEMIOLOGY; PATHOGENESIS; CLINICAL MANIFESTATIONS; LEPROSY REACTIONS; Nerve Function Impairment, Neuritis, and Disfigurement; DIAGNOSIS | 1404–1410 |
+| ch184_02_treatment.md | TREATMENT; TREATMENT OF LEPROSY; TREATMENT OF LEPROSY REACTIONS; TREATMENT AND PROGNOSIS OF NERVE FUNCTION IMPAIRMENT; TREATMENT OF (NEUROPATHIC) PAIN; DISEASE MANAGEMENT DURING TREATMENT; REHABILITATION AND SOCIAL ASPECTS; PREVENTION AND CONTROL; Acknowledgment; FURTHER READING | 1410–1414 |
+
+## Chapter 185: Nontuberculous Mycobacterial Infections
+Printed pp. 1414–1418 (PDF pp. 1457–1461). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch185_01_185-nontuberculous-mycobacterial-infections.md | EPIDEMIOLOGY; PATHOBIOLOGY; CLINICAL MANIFESTATIONS; DIAGNOSIS; PREVENTION | 1414–1417 |
+| ch185_02_treatment.md | TREATMENT; PROGNOSIS; GLOBAL CONSIDERATIONS; FURTHER READING | 1417–1418 |
+
+## Chapter 186: Antimycobacterial Agents
+Printed pp. 1418–1428 (PDF pp. 1461–1471). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch186_01_tuberculosis.md | TUBERCULOSIS; GENERAL PRINCIPLES; FIRST-LINE ANTITUBERCULOSIS DRUGS; OTHER RIFAMYCIN DRUGS; SECOND-LINE ANTITUBERCULOSIS DRUGS; DRUGS IN DEVELOPMENT | 1418–1426 |
+| ch186_02_nontuberculous-mycobacteria.md | NONTUBERCULOUS MYCOBACTERIA; THERAPEUTIC CONSIDERATIONS FOR SPECIFIC NTM; DRUGS FOR THE TREATMENT OF NTM | 1426–1428 |
+| ch186_03_conclusion.md | CONCLUSION; FURTHER READING | 1428–1428 |
+
+## Chapter 187: Syphilis
+Printed pp. 1428–1436 (PDF pp. 1471–1479). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch187_01_definition.md | DEFINITION | 1428–1428 |
+| ch187_02_etiology.md | ETIOLOGY | 1428–1429 |
+| ch187_03_transmission-and-epidemiology.md | TRANSMISSION AND EPIDEMIOLOGY; SYPHILIS IN THE UNITED STATES; GLOBAL SYPHILIS | 1429–1429 |
+| ch187_04_natural-course-and-pathogenesis-of-untreated-syphilis.md | NATURAL COURSE AND PATHOGENESIS OF UNTREATED SYPHILIS | 1429–1430 |
+| ch187_05_clinical-manifestations.md | CLINICAL MANIFESTATIONS; PRIMARY SYPHILIS; SECONDARY SYPHILIS; LATENT SYPHILIS; REINFECTION SYPHILIS; INVOLVEMENT OF THE CNS; OTHER MANIFESTATIONS OF LATE SYPHILIS; CONGENITAL SYPHILIS | 1430–1433 |
+| ch187_06_laboratory-examinations.md | LABORATORY EXAMINATIONS; DEMONSTRATION OF THE ORGANISM; SEROLOGIC TESTS FOR SYPHILIS; EVALUATION FOR NEURO-, OCULAR, AND OTIC SYPHILIS; EVALUATION OF HIV-INFECTED PATIENTS FOR SYPHILIS | 1433–1434 |
+| ch187_07_treatment.md | TREATMENT; TREATMENT OF ACQUIRED SYPHILIS; EVALUATION AND MANAGEMENT OF CONGENITAL SYPHILIS; JARISCH-HERXHEIMER REACTION; FOLLOW-UP EVALUATION OF RESPONSES TO THERAPY | 1434–1436 |
+| ch187_08_immunity-to-syphilis.md | IMMUNITY TO SYPHILIS; FURTHER READING | 1436–1436 |
+
+## Chapter 188: Endemic Treponematoses
+Printed pp. 1436–1439 (PDF pp. 1479–1482). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch188_01_188-endemic-treponematoses.md | EPIDEMIOLOGY; MICROBIOLOGY; CLINICAL FEATURES; DIAGNOSIS | 1436–1439 |
+| ch188_02_treatment.md | TREATMENT; CONTROL; FURTHER READING | 1439–1439 |
+
+## Chapter 189: Leptospirosis
+Printed pp. 1439–1444 (PDF pp. 1482–1487). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch189_01_189-leptospirosis.md | ETIOLOGIC AGENT; EPIDEMIOLOGY; PATHOGENESIS; CLINICAL MANIFESTATIONS; DIAGNOSIS; DIFFERENTIAL DIAGNOSIS | 1439–1443 |
+| ch189_02_treatment.md | TREATMENT; PROGNOSIS; PREVENTION; Acknowledgment; FURTHER READING | 1443–1444 |
+
+## Chapter 190: Relapsing Fever
+Printed pp. 1444–1448 (PDF pp. 1487–1491). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch190_01_190-relapsing-fever.md | ETIOLOGIC AGENT; EPIDEMIOLOGY; PATHOGENESIS AND IMMUNITY; CLINICAL MANIFESTATIONS; DIAGNOSIS; DIFFERENTIAL DIAGNOSIS | 1444–1447 |
+| ch190_02_treatment.md | TREATMENT; PROGNOSIS; PREVENTION; FURTHER READING | 1447–1448 |
+
+## Chapter 191: Lyme Borreliosis
+Printed pp. 1448–1454 (PDF pp. 1491–1497). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch191_01_191-lyme-borreliosis.md | DEFINITION; ETIOLOGIC AGENT; EPIDEMIOLOGY; PATHOGENESIS AND IMMUNITY; CLINICAL MANIFESTATIONS; DIAGNOSIS; DIFFERENTIAL DIAGNOSIS | 1448–1452 |
+| ch191_02_treatment.md | TREATMENT; ANTIBIOTIC TREATMENT; CHRONIC LYME DISEASE; PROPHYLAXIS AFTER A TICK BITE; PROGNOSIS; REINFECTION; PREVENTION; FURTHER READING | 1452–1454 |
+
+## Chapter 192: Rickettsial Diseases
+Printed pp. 1454–1464 (PDF pp. 1497–1507). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch192_01_192-rickettsial-diseases.md |  | 1454–1454 |
+| ch192_02_tick-mite-louse-and-flea-borne-rickettsioses.md | TICK-, MITE-, LOUSE-, AND FLEA-BORNE RICKETTSIOSES; ROCKY MOUNTAIN SPOTTED FEVER | 1454–1457 |
+| ch192_03_treatment.md | TREATMENT; MEDITERRANEAN SPOTTED FEVER (BOUTONNEUSE FEVER), AFRICAN TICK-BITE FEVER, AND OTHER TICK-BORNE SPOTTED FEVERS | 1457–1458 |
+| ch192_04_treatment.md | TREATMENT; RICKETTSIALPOX; FLEA-BORNE SPOTTED FEVER; EPIDEMIC (LOUSE-BORNE) TYPHUS; ENDEMIC MURINE TYPHUS; SCRUB TYPHUS | 1458–1460 |
+| ch192_05_ehrlichioses-and-anaplasmoses.md | EHRLICHIOSES AND ANAPLASMOSES; HUMAN MONOCYTOTROPIC EHRLICHIOSIS; EWINGII EHRLICHIOSIS AND EHRLICHIA MURIS EAUCLAIRENSIS INFECTIONS; “CANDIDATUS NEOEHRLICHIA MIKURENSIS” INFECTION | 1460–1461 |
+| ch192_06_treatment.md | TREATMENT; HUMAN GRANULOCYTOTROPIC ANAPLASMOSIS | 1461–1462 |
+| ch192_07_treatment.md | TREATMENT | 1462–1462 |
+| ch192_08_q-fever.md | Q FEVER | 1462–1463 |
+| ch192_09_treatment.md | TREATMENT; ANTIBIOTICS; FOLLOW-UP; Acknowledgment; FURTHER READING | 1463–1464 |
+
+## Chapter 193: Infections Due to Mycoplasmas
+Printed pp. 1464–1467 (PDF pp. 1507–1510). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch193_01_mycoplasma-pneumoniae.md | MYCOPLASMA PNEUMONIAE; PATHOGENESIS; EPIDEMIOLOGY; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1464–1466 |
+| ch193_02_treatment.md | TREATMENT | 1466–1466 |
+| ch193_03_urogenital-mycoplasmas.md | UROGENITAL MYCOPLASMAS; EPIDEMIOLOGY; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1466–1467 |
+| ch193_04_treatment.md | TREATMENT; FURTHER READING | 1467–1467 |
+
+## Chapter 194: Chlamydial Infections
+Printed pp. 1467–1477 (PDF pp. 1510–1520). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch194_01_etiologic-agents.md | ETIOLOGIC AGENTS | 1467–1468 |
+| ch194_02_biology-growth-cycle-and-pathogenesis.md | BIOLOGY, GROWTH CYCLE, AND PATHOGENESIS; BIOLOGY; GROWTH CYCLE; PATHOGENESIS | 1468–1469 |
+| ch194_03_c-trachomatis-infections.md | C. TRACHOMATIS INFECTIONS; GENITAL INFECTIONS (SEE ALSO CHAP. 141) | 1469–1474 |
+| ch194_04_treatment.md | TREATMENT; SEX PARTNERS; NEONATES AND INFANTS; TRACHOMA | 1474–1475 |
+| ch194_05_treatment.md | TREATMENT | 1475–1475 |
+| ch194_06_psittacosis.md | PSITTACOSIS; EPIDEMIOLOGY; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1475–1476 |
+| ch194_07_treatment.md | TREATMENT | 1476–1476 |
+| ch194_08_c-pneumoniae-infections.md | C. PNEUMONIAE INFECTIONS; EPIDEMIOLOGY; PATHOGENESIS; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1476–1477 |
+| ch194_09_treatment.md | TREATMENT; Acknowledgment; FURTHER READING | 1477–1477 |
+
+## Chapter 195: Principles of Medical Virology
+Printed pp. 1477–1484 (PDF pp. 1520–1527). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch195_01_virus-structure.md | VIRUS STRUCTURE | 1477–1479 |
+| ch195_02_classification-of-viruses.md | CLASSIFICATION OF VIRUSES | 1479–1479 |
+| ch195_03_viral-replication-in-cells.md | VIRAL REPLICATION IN CELLS; VIRAL ENTRY; VIRAL REPLICATION STRATEGIES | 1479–1481 |
+| ch195_04_viral-effects-on-the-host-cell.md | VIRAL EFFECTS ON THE HOST CELL | 1481–1481 |
+| ch195_05_host-antiviral-responses-and-viral-antagonistic-mechanisms.md | HOST ANTIVIRAL RESPONSES AND VIRAL ANTAGONISTIC MECHANISMS; TYPES OF CELLULAR INFECTIONS; STAGES OF INFECTION OF A HOST | 1481–1482 |
+| ch195_06_viral-evolution.md | VIRAL EVOLUTION | 1482–1483 |
+| ch195_07_molecular-epidemiology-of-viruses.md | MOLECULAR EPIDEMIOLOGY OF VIRUSES | 1483–1483 |
+| ch195_08_detection-and-quantification-of-viruses.md | DETECTION AND QUANTIFICATION OF VIRUSES; DETECTION OF INFECTIOUS VIRUS; DETECTION OF VIRAL PARTICLES, THEIR COMPONENTS, AND VIRAL GENE PRODUCTS | 1483–1484 |
+| ch195_09_detection-of-virus-specific-antibodies.md | DETECTION OF VIRUS-SPECIFIC ANTIBODIES | 1484–1484 |
+| ch195_10_immunization-against-viral-diseases.md | IMMUNIZATION AGAINST VIRAL DISEASES | 1484–1484 |
+| ch195_11_antiviral-therapeutics.md | ANTIVIRAL THERAPEUTICS; ANTIVIRAL DRUGS; VIRUSES AS THERAPEUTICS | 1484–1484 |
+| ch195_12_summary.md | SUMMARY; FURTHER READING | 1484–1484 |
+
+## Chapter 196: Antiviral Chemotherapy, Excluding Antiretroviral Drugs
+Printed pp. 1484–1495 (PDF pp. 1527–1538). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch196_01_antiviral-drugs-for-herpesvirus-infections.md | ANTIVIRAL DRUGS FOR HERPESVIRUS INFECTIONS; ACYCLOVIR, VALACYCLOVIR, FAMCICLOVIR, AND PENCICLOVIR; GANCICLOVIR AND VALGANCICLOVIR; FOSCARNET; CIDOFOVIR; LETERMOVIR; MARIBAVIR; TRIFLURIDINE AND VIDARABINE; INVESTIGATIONAL AND OTHER AGENTS | 1484–1487 |
+| ch196_02_antiviral-drugs-for-respiratory-virus-infections.md | ANTIVIRAL DRUGS FOR RESPIRATORY VIRUS INFECTIONS; INFLUENZA; RESPIRATORY SYNCYTIAL VIRUS; SARS-COV-2 (SEE CHAP. 204); INVESTIGATIONAL AGENTS FOR RESPIRATORY VIRUS INFECTIONS | 1487–1489 |
+| ch196_03_antiviral-drugs-for-human-papillomavirus-and-poxvirus-infect.md | ANTIVIRAL DRUGS FOR HUMAN PAPILLOMAVIRUS AND POXVIRUS INFECTIONS | 1489–1489 |
+| ch196_04_investigational-antiviral-drugs-for-picornavirus.md | INVESTIGATIONAL ANTIVIRAL DRUGS FOR PICORNAVIRUS | 1489–1489 |
+| ch196_05_antiviral-drugs-for-hepatitis-b-virus-infection.md | ANTIVIRAL DRUGS FOR HEPATITIS B VIRUS INFECTION; LAMIVUDINE; ADEFOVIR; TELBIVUDINE; ENTECAVIR; TENOFOVIR; INTERFERONS | 1489–1492 |
+| ch196_06_antiviral-drugs-for-hepatitis-c-infection.md | ANTIVIRAL DRUGS FOR HEPATITIS C INFECTION; NS5B POLYMERASE AND NS5A-CONTAINING REGIMENS; PROTEASE INHIBITOR–CONTAINING REGIMENS; INTERFERONS; RIBAVIRIN | 1492–1494 |
+| ch196_07_antiviral-drugs-for-hepatitis-d-infection.md | ANTIVIRAL DRUGS FOR HEPATITIS D INFECTION; INTERFERONS; ENTRY INHIBITORS; Acknowledgment; FURTHER READING | 1494–1495 |
+
+## Chapter 197: Herpes Simplex Virus Infections
+Printed pp. 1495–1504 (PDF pp. 1538–1547). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch197_01_197-herpes-simplex-virus-infections.md | DEFINITION; ETIOLOGIC AGENT; PATHOGENESIS; IMMUNITY; EPIDEMIOLOGY; CLINICAL SPECTRUM; DIAGNOSIS | 1495–1502 |
+| ch197_02_treatment.md | TREATMENT; SUPPRESSION OF MUCOCUTANEOUS HERPES; REDUCED HSV TRANSMISSION TO SEXUAL PARTNERS; ACYCLOVIR RESISTANCE; ACYCLOVIR EFFICACY IN THE DEVELOPING WORLD; PREVENTION; FURTHER READING | 1502–1504 |
+
+## Chapter 198: Varicella-Zoster Virus Infections
+Printed pp. 1504–1508 (PDF pp. 1547–1551). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch198_01_198-varicella-zoster-virus-infections.md | DEFINITION; HISTORY AND ETIOLOGY; PATHOGENESIS AND PATHOLOGY; EPIDEMIOLOGY AND CLINICAL MANIFESTATIONS; DIFFERENTIAL DIAGNOSIS; LABORATORY FINDINGS | 1504–1507 |
+| ch198_02_treatment.md | TREATMENT; PREVENTION; FURTHER READING | 1507–1508 |
+
+## Chapter 199: Epstein-Barr Virus Infections, Including Infectious Mononucleosis
+Printed pp. 1508–1512 (PDF pp. 1551–1555). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch199_01_199-epstein-barr-virus-infections-including-infectious-monon.md | DEFINITION; EPIDEMIOLOGY; PATHOGENESIS; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1508–1511 |
+| ch199_02_treatment.md | TREATMENT; PREVENTION; FURTHER READING | 1512–1512 |
+
+## Chapter 200: Cytomegalovirus and Human Herpesvirus Types 6, 7, and 8
+Printed pp. 1512–1517 (PDF pp. 1555–1560). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch200_01_cytomegalovirus.md | CYTOMEGALOVIRUS; DEFINITION; EPIDEMIOLOGY; PATHOGENESIS; PATHOLOGY; CLINICAL MANIFESTATIONS; DIAGNOSIS; PREVENTION | 1512–1515 |
+| ch200_02_treatment.md | TREATMENT | 1515–1516 |
+| ch200_03_human-herpesvirus-hhv-types-6-7-and-8.md | HUMAN HERPESVIRUS (HHV) TYPES 6, 7, AND 8; HHV-6 AND HHV-7; HHV-8; FURTHER READING; Cytomegalovirus; Human Herpesvirus (HHV) Types 6, 7, and 8 | 1516–1517 |
+
+## Chapter 201: Monkeypox, Molluscum Contagiosum, and Other Poxvirus Infections
+Printed pp. 1517–1522 (PDF pp. 1560–1565). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch201_01_poxviruses.md | POXVIRUSES; DEFINITION AND ETIOLOGY; EPIDEMIOLOGY; PATHOGENESIS; CLINICAL MANIFESTATIONS; DIFFERENTIAL DIAGNOSIS | 1517–1521 |
+| ch201_02_treatment.md | TREATMENT; PROGNOSIS; PREVENTION; Acknowledgment; FURTHER READING | 1521–1522 |
+
+## Chapter 202: Parvovirus Infections
+Printed pp. 1522–1525 (PDF pp. 1565–1568). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch202_01_parvovirus-b19.md | PARVOVIRUS B19; DEFINITION; EPIDEMIOLOGY; PATHOGENESIS; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1522–1524 |
+| ch202_02_treatment.md | TREATMENT; PREVENTION | 1524–1524 |
+| ch202_03_human-bocaparvoviruses.md | HUMAN BOCAPARVOVIRUSES; DEFINITION; EPIDEMIOLOGY; CLINICAL MANIFESTATIONS AND DIAGNOSIS | 1525–1525 |
+| ch202_04_other-human-parvoviruses.md | OTHER HUMAN PARVOVIRUSES; BUFA- AND CUTAVIRUSES; PARVOVIRUS 4; ADENO-ASSOCIATED VIRUSES; Acknowledgment; FURTHER READING | 1525–1525 |
+
+## Chapter 203: Human Papillomavirus Infections
+Printed pp. 1525–1531 (PDF pp. 1568–1574). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch203_01_203-human-papillomavirus-infections.md | PATHOGENESIS; THE NATURAL HISTORY OF HPV-ASSOCIATED MALIGNANCY; THE EFFECTS OF HIV ON HPV-ASSOCIATED DISEASE; CLINICAL MANIFESTATIONS OF HPV INFECTION; PREVENTION OF HPV INFECTION AND DISEASE; SCREENING FOR HPV-ASSOCIATED CANCER | 1525–1530 |
+| ch203_02_treatment.md | TREATMENT; THERAPEUTIC OPTIONS; RECOMMENDATIONS FOR TREATMENT; COUNSELING PATIENTS REGARDING HPV DISEASE; FURTHER READING | 1530–1531 |
+
+## Chapter 204: Common Viral Respiratory Infections, Other Than COVID-19
+Printed pp. 1531–1539 (PDF pp. 1574–1582). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch204_01_anatomic-sites-in-the-human-respiratory-tract.md | ANATOMIC SITES IN THE HUMAN RESPIRATORY TRACT | 1531–1532 |
+| ch204_02_disease-syndromes.md | DISEASE SYNDROMES | 1532–1532 |
+| ch204_03_etiologic-agents.md | ETIOLOGIC AGENTS; RESPIRATORY VIRUSES CAUSING DISEASE IN IMMUNOCOMPETENT HOSTS; RESPIRATORY VIRUSES CAUSING DISEASE IN IMMUNOCOMPROMISED HOSTS; SPECIFIC VIRAL CAUSES OF RESPIRATORY DISEASE; Pneumoviridae/Paramyxoviridae (the formal species names of family Pneumoviridae were updated in 2023; Table 204-1) | 1532–1536 |
+| ch204_04_epidemiology.md | EPIDEMIOLOGY; AGE; SEASON; RISK FACTORS FOR DISEASE; TRANSMISSION | 1536–1536 |
+| ch204_05_approach-to-the-patient.md | APPROACH TO THE PATIENT | 1536–1537 |
+| ch204_06_clinical-manifestations.md | CLINICAL MANIFESTATIONS | 1537–1537 |
+| ch204_07_diagnosis.md | DIAGNOSIS | 1537–1537 |
+| ch204_08_treatment.md | TREATMENT; INFLUENZA (SEE ALSO CHAP. 206); RSV INFECTION; OTHER VIRAL TARGETS | 1537–1537 |
+| ch204_09_complications-co-infections.md | COMPLICATIONS: CO-INFECTIONS | 1538–1538 |
+| ch204_10_prevention.md | PREVENTION; VACCINES; PASSIVE PROTECTION WITH IMMUNOTHERAPY; ISOLATION PROCEDURES, PERSONAL PROTECTIVE EQUIPMENT, AND HAND WASHING | 1538–1539 |
+| ch204_11_global-considerations.md | GLOBAL CONSIDERATIONS; HENDRA AND NIPAH VIRUSES; BUNYAVIRIDAE: HANTAVIRUS | 1539–1539 |
+| ch204_12_summary.md | SUMMARY; FURTHER READING | 1539–1539 |
+
+## Chapter 205: SARS-CoV-2 and COVID-19
+Printed pp. 1539–1544 (PDF pp. 1582–1587). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch205_01_coronavirus-disease-2019-covid-19.md | CORONAVIRUS DISEASE 2019 (COVID-19); EPIDEMIOLOGY; PREVENTATIVE MEASURES; CLINICAL MANIFESTATIONS; DIAGNOSIS OF COVID-19; CLINICAL COURSE; COMPLICATIONS; GENERAL MEDICAL MANAGEMENT; SPECIFIC TREATMENTS; OUTPATIENT MANAGEMENT; INPATIENT MANAGEMENT; ANTIBODY-BASED THERAPIES; TREATMENT OF COMPLICATIONS; ANTIBODY-BASED PREVENTION; PREVENTION BY IMMUNOPROPHYLAXIS; FURTHER READING | 1539–1543 |
+
+## Chapter 206: Influenza
+Printed pp. 1544–1550 (PDF pp. 1587–1593). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch206_01_206-influenza.md | DEFINITION; ETIOLOGIC AGENTS; EPIDEMIOLOGY; PATHOGENESIS AND IMMUNITY | 1544–1547 |
+| ch206_02_clinical-manifestations.md | CLINICAL MANIFESTATIONS; COMPLICATIONS; LABORATORY FINDINGS AND DIAGNOSIS; DIFFERENTIAL DIAGNOSIS; IMMUNIZATION | 1547–1549 |
+| ch206_03_treatment.md | TREATMENT; FURTHER READING | 1549–1550 |
+
+## Chapter 207: The Human Retroviruses
+Printed pp. 1550–1556 (PDF pp. 1593–1599). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch207_01_207-the-human-retroviruses.md |  | 1550–1551 |
+| ch207_02_structure-and-life-cycle.md | STRUCTURE AND LIFE CYCLE | 1551–1553 |
+| ch207_03_human-t-cell-lymphotropic-virus.md | HUMAN T-CELL LYMPHOTROPIC VIRUS; BIOLOGY AND MOLECULAR BIOLOGY; FEATURES OF HTLV-1 INFECTION | 1553–1555 |
+| ch207_04_treatment.md | TREATMENT; FEATURES OF HTLV-2 INFECTION | 1555–1556 |
+| ch207_05_human-immunodeficiency-virus.md | HUMAN IMMUNODEFICIENCY VIRUS; FURTHER READING | 1556–1556 |
+
+## Chapter 208: Human Immunodeficiency Virus Disease: AIDS and Related Disorders
+Printed pp. 1556–1627 (PDF pp. 1599–1670). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch208_01_208-human-immunodeficiency-virus-disease-aids-and-related-di.md | DEFINITION | 1556–1557 |
+| ch208_02_etiologic-agent.md | ETIOLOGIC AGENT; MORPHOLOGY OF HIV; REPLICATION CYCLE OF HIV; HIV GENOME; MOLECULAR HETEROGENEITY OF HIV-1 | 1557–1562 |
+| ch208_03_transmission.md | TRANSMISSION; SEXUAL TRANSMISSION; TRANSMISSION THROUGH INJECTION DRUG USE; TRANSMISSION BY TRANSFUSED BLOOD AND BLOOD PRODUCTS; OCCUPATIONAL TRANSMISSION OF HIV: HEALTH CARE WORKERS, LABORATORY WORKERS, AND THE HEALTH CARE SETTING; MOTHER-TO-CHILD TRANSMISSION OF HIV; TRANSMISSION OF HIV BY OTHER BODY FLUIDS | 1562–1565 |
+| ch208_04_epidemiology.md | EPIDEMIOLOGY; HIV INFECTION AND AIDS WORLDWIDE; HIV INFECTION IN THE UNITED STATES | 1565–1569 |
+| ch208_05_pathophysiology-and-pathogenesis.md | PATHOPHYSIOLOGY AND PATHOGENESIS; EARLY EVENTS IN HIV INFECTION: PRIMARY INFECTION AND INITIAL DISSEMINATION OF VIRUS; ESTABLISHMENT OF CHRONIC INFECTION; The HIV Reservoir: Obstacles to the Eradication of Virus; ADVANCED HIV DISEASE; LONG-TERM SURVIVORS, LONG-TERM NONPROGRESSORS, AND ELITE CONTROLLERS; LYMPHOID ORGANS AND HIV PATHOGENESIS; THE ROLE OF IMMUNE ACTIVATION AND INFLAMMATION IN HIV PATHOGENESIS; INDUCTION OF HIV REPLICATION BY ABERRANT IMMUNE ACTIVATION; MICROBIAL TRANSLOCATION AND PERSISTENT IMMUNE ACTIVATION; CYTOKINES AND OTHER SOLUBLE FACTORS IN HIV PATHOGENESIS; LYMPHOCYTE TUR | 1569–1586 |
+| ch208_06_immune-response-to-hiv.md | IMMUNE RESPONSE TO HIV; HUMORAL IMMUNE RESPONSE; CELLULAR IMMUNE RESPONSE | 1586–1588 |
+| ch208_07_diagnosis-and-laboratory-monitoring-of-hiv-infection.md | DIAGNOSIS AND LABORATORY MONITORING OF HIV INFECTION; DIAGNOSIS OF HIV INFECTION; LABORATORY MONITORING OF PATIENTS WITH HIV INFECTION; Co-Receptor Tropism Assays | 1588–1591 |
+| ch208_08_clinical-manifestations.md | CLINICAL MANIFESTATIONS; ACUTE HIV INFECTION; THE ASYMPTOMATIC STAGE—CLINICAL LATENCY; SYMPTOMATIC DISEASE; Diseases of the Oropharynx and Gastrointestinal System; Diseases of the Endocrine System and Metabolic Disorders; Immune Reconstitution Inflammatory Syndrome (IRIS); Additional Disseminated Infections and Wasting Syndrome | 1592–1614 |
+| ch208_09_idiopathic-cd4-t-lymphocytopenia.md | IDIOPATHIC CD4+ T LYMPHOCYTOPENIA | 1614–1615 |
+| ch208_10_treatment.md | TREATMENT; GENERAL PRINCIPLES OF PATIENT MANAGEMENT; ANTIRETROVIRAL THERAPY | 1615–1625 |
+| ch208_11_hiv-and-the-health-care-worker.md | HIV AND THE HEALTH CARE WORKER | 1625–1625 |
+| ch208_12_hiv-prevention.md | HIV PREVENTION; HIV VACCINES; FURTHER READING | 1625–1627 |
+
+## Chapter 209: Viral Gastroenteritis
+Printed pp. 1627–1632 (PDF pp. 1670–1675). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch209_01_209-viral-gastroenteritis.md | HUMAN CALICIVIRUSES | 1627–1629 |
+| ch209_02_treatment.md | TREATMENT; ROTAVIRUS | 1629–1631 |
+| ch209_03_treatment.md | TREATMENT; OTHER VIRAL AGENTS OF GASTROENTERITIS; FURTHER READING | 1631–1632 |
+
+## Chapter 210: Enterovirus, Parechovirus, and Reovirus Infections
+Printed pp. 1632–1638 (PDF pp. 1675–1681). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch210_01_enteroviruses.md | ENTEROVIRUSES; CLASSIFICATION AND CHARACTERIZATION; PATHOGENESIS AND IMMUNITY; EPIDEMIOLOGY; CLINICAL FEATURES; DIAGNOSIS | 1632–1636 |
+| ch210_02_treatment.md | TREATMENT; PREVENTION AND ERADICATION OF POLIOVIRUS | 1636–1638 |
+| ch210_03_parechoviruses.md | PARECHOVIRUSES | 1638–1638 |
+| ch210_04_reoviruses.md | REOVIRUSES; FURTHER READING | 1638–1638 |
+
+## Chapter 211: Measles (Rubeola)
+Printed pp. 1638–1643 (PDF pp. 1681–1686). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch211_01_211-measles-rubeola.md | DEFINITION; GLOBAL CONSIDERATIONS; ETIOLOGY; EPIDEMIOLOGY; PATHOGENESIS; IMMUNE RESPONSES | 1638–1640 |
+| ch211_02_approach-to-the-patient.md | APPROACH TO THE PATIENT; CLINICAL MANIFESTATIONS; DIFFERENTIAL DIAGNOSIS; DIAGNOSIS | 1640–1641 |
+| ch211_03_treatment.md | TREATMENT; COMPLICATIONS; PROGNOSIS; PREVENTION; PROSPECTS FOR MEASLES ERADICATION; Acknowledgment; FURTHER READING | 1641–1643 |
+
+## Chapter 212: Rubella (German Measles)
+Printed pp. 1643–1646 (PDF pp. 1686–1689). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch212_01_212-rubella-german-measles.md | ETIOLOGY; PATHOGENESIS AND PATHOLOGY; EPIDEMIOLOGY; CLINICAL FEATURES; DIAGNOSIS | 1643–1645 |
+| ch212_02_treatment.md | TREATMENT; PREVENTION; FURTHER READING | 1645–1646 |
+
+## Chapter 213: Mumps
+Printed pp. 1646–1650 (PDF pp. 1689–1693). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch213_01_213-mumps.md | ETIOLOGIC AGENT; EPIDEMIOLOGY; PATHOGENESIS; CLINICAL MANIFESTATIONS; DIFFERENTIAL DIAGNOSIS; LABORATORY DIAGNOSIS | 1646–1649 |
+| ch213_02_treatment.md | TREATMENT; PREVENTION; Acknowledgment; FURTHER READING | 1649–1650 |
+
+## Chapter 214: Rabies and Other Rhabdovirus Infections
+Printed pp. 1650–1655 (PDF pp. 1693–1698). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch214_01_rabies.md | RABIES; ETIOLOGIC AGENT; EPIDEMIOLOGY; PATHOGENESIS; CLINICAL MANIFESTATIONS; LABORATORY INVESTIGATIONS; DIAGNOSIS; DIFFERENTIAL DIAGNOSIS | 1650–1654 |
+| ch214_02_treatment.md | TREATMENT; PROGNOSIS; PREVENTION | 1654–1655 |
+| ch214_03_other-rhabdoviruses.md | OTHER RHABDOVIRUSES; OTHER LYSSAVIRUSES; VESICULAR STOMATITIS VIRUS; FURTHER READING | 1655–1655 |
+
+## Chapter 215: Arthropod-Borne and Rodent-Borne Virus Infections
+Printed pp. 1655–1679 (PDF pp. 1698–1722). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch215_01_etiology.md | ETIOLOGY; ALSUVIRICETES: TOGAVIRIDAE; BUNYAVIRICETES: ARENAVIRIDAE; BUNYAVIRICETES: HANTAVIRIDAE, NAIROVIRIDAE, PERIBUNYAVIRIDAE, AND PHENUIVIRIDAE; FLASUVIRICETES: FLAVIVIRIDAE; INSTHOVIRICETES: ORTHOMYXOVIRIDAE; MONJIVIRICETES: BORNAVIRIDAE AND RHABDOVIRIDAE; RESENTOVIRICETES: SEDOREOVIRIDAE; AND SPINAREOVIRIDAE | 1655–1663 |
+| ch215_02_epidemiology.md | EPIDEMIOLOGY | 1663–1663 |
+| ch215_03_diagnosis.md | DIAGNOSIS | 1663–1663 |
+| ch215_04_clinical-disease-syndromes.md | CLINICAL DISEASE SYNDROMES; FEVER AND MYALGIA (F&M); ARTHRITIS AND RASH (A&R); ENCEPHALITIS; PULMONARY DISEASE; VIRAL HEMORRHAGIC FEVER; Acknowledgment; FURTHER READING; WEBSITE | 1663–1679 |
+
+## Chapter 216: The Filovirids: Orthoebolavirus and Orthomarburgvirus Infections
+Printed pp. 1679–1687 (PDF pp. 1722–1730). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch216_01_216-filovirids-orthoebolavirus-and-orthomarburgvirus-infecti.md | ETIOLOGY; EPIDEMIOLOGY; PATHOGENESIS; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1679–1685 |
+| ch216_02_treatment.md | TREATMENT; COMPLICATIONS; PROGNOSIS; CONTROL AND PREVENTION; FURTHER READING | 1685–1687 |
+
+## Chapter 217: Pathogenesis, Diagnosis, and Treatment of Fungal Infections
+Printed pp. 1687–1692 (PDF pp. 1730–1735). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch217_01_definition-and-etiology.md | DEFINITION AND ETIOLOGY; PATHOGENESIS; DIAGNOSIS; ANTIFUNGAL DRUGS; AMPHOTERICIN B; AZOLES; ECHINOCANDINS; IBREXAFUNGERP; FLUCYTOSINE (5-FLUOROCYTOSINE); TERBINAFINE; TOPICAL ANTIFUNGAL AGENTS; FURTHER READING | 1687–1692 |
+
+## Chapter 218: Histoplasmosis
+Printed pp. 1692–1696 (PDF pp. 1735–1739). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch218_01_218-histoplasmosis.md | ETIOLOGY; EPIDEMIOLOGY; PATHOGENESIS AND PATHOLOGY; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1692–1695 |
+| ch218_02_treatment.md | TREATMENT; FURTHER READING | 1695–1696 |
+
+## Chapter 219: Coccidioidomycosis
+Printed pp. 1696–1699 (PDF pp. 1739–1742). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch219_01_219-coccidioidomycosis.md | DEFINITION AND ETIOLOGY; EPIDEMIOLOGY; PATHOGENESIS, PATHOLOGY, AND IMMUNE RESPONSE; CLINICAL AND LABORATORY MANIFESTATIONS; DIAGNOSIS | 1696–1698 |
+| ch219_02_treatment.md | TREATMENT; PREVENTION; FURTHER READING | 1698–1699 |
+
+## Chapter 220: Blastomycosis
+Printed pp. 1699–1703 (PDF pp. 1742–1746). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch220_01_220-blastomycosis.md | DEFINITION; ETIOLOGY; EPIDEMIOLOGY; PATHOGENESIS | 1699–1701 |
+| ch220_02_approach-to-the-patient.md | APPROACH TO THE PATIENT; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1701–1702 |
+| ch220_03_treatment.md | TREATMENT; PROGNOSIS; PREVENTION; FURTHER READING | 1702–1703 |
+
+## Chapter 221: Cryptococcosis
+Printed pp. 1703–1706 (PDF pp. 1746–1749). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch221_01_221-cryptococcosis.md | DEFINITION AND ETIOLOGY; EPIDEMIOLOGY; PATHOGENESIS | 1703–1704 |
+| ch221_02_approach-to-the-patient.md | APPROACH TO THE PATIENT; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1704–1705 |
+| ch221_03_treatment.md | TREATMENT; PROGNOSIS AND COMPLICATIONS; PREVENTION; FURTHER READING | 1705–1706 |
+
+## Chapter 222: Candidiasis
+Printed pp. 1706–1713 (PDF pp. 1749–1756). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch222_01_222-candidiasis.md | EPIDEMIOLOGY; PATHOGENESIS; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1706–1710 |
+| ch222_02_treatment.md | TREATMENT; MUCOCUTANEOUS CANDIDA INFECTION; CANDIDEMIA AND SUSPECTED HEMATOGENOUSLY DISSEMINATED CANDIDIASIS; PROPHYLAXIS; FURTHER READING | 1710–1712 |
+
+## Chapter 223: Aspergillosis
+Printed pp. 1713–1717 (PDF pp. 1756–1760). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch223_01_223-aspergillosis.md | EPIDEMIOLOGY AND ECOLOGY; RISK FACTORS AND PATHOGENESIS; CLINICAL FEATURES AND APPROACH TO THE PATIENT; DIAGNOSIS | 1713–1716 |
+| ch223_02_treatment.md | TREATMENT; PROPHYLAXIS; OUTCOME; FURTHER READING | 1716–1717 |
+
+## Chapter 224: Mucormycosis
+Printed pp. 1717–1722 (PDF pp. 1760–1765). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch224_01_224-mucormycosis.md | ETIOLOGY; PATHOGENESIS; EPIDEMIOLOGY; CLINICAL MANIFESTATIONS; DIAGNOSIS; DIFFERENTIAL DIAGNOSIS | 1717–1720 |
+| ch224_02_treatment.md | TREATMENT; GENERAL PRINCIPLES; ANTIFUNGAL THERAPY; PROGNOSIS; FURTHER READING | 1720–1722 |
+
+## Chapter 225: Superficial Fungal Infections
+Printed pp. 1722–1725 (PDF pp. 1765–1768). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch225_01_225-superficial-fungal-infections.md | MALASSEZIA INFECTIONS; MUCOCUTANEOUS CANDIDA INFECTIONS; DERMATOPHYTE INFECTIONS; SPOROTRICHOSIS; EUMYCETOMA AND CHROMOBLASTOMYCOSIS; Clinical Manifestations and Differential Diagnosis; FURTHER READING | 1722–1725 |
+
+## Chapter 226: Uncommon Disseminated Fungal Infections
+Printed pp. 1725–1730 (PDF pp. 1768–1773). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch226_01_endemic-mycoses-dimorphic-fungi.md | ENDEMIC MYCOSES (DIMORPHIC FUNGI); PARACOCCIDIOIDOMYCOSIS; TALAROMYCOSIS; EMERGOMYCOSIS (DISSEMINATED EMMONSIOSIS); ADIASPIROMYCOSIS | 1725–1727 |
+| ch226_02_mold-infections.md | MOLD INFECTIONS; PHAEOHYPHOMYCOSES; FUSARIOSIS; SCEDOSPORIOSIS AND LOMENTOSPORIOSIS | 1727–1730 |
+| ch226_03_yeast-infections.md | YEAST INFECTIONS; TRICHOSPORONOSIS; FURTHER READING | 1730–1730 |
+
+## Chapter 227: Pneumocystis Infections
+Printed pp. 1730–1735 (PDF pp. 1773–1778). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch227_01_227-pneumocystis-infections.md | DEFINITION AND DESCRIPTION; EPIDEMIOLOGY; PATHOGENESIS AND PATHOLOGY; CLINICAL FEATURES; DIAGNOSIS; COURSE AND PROGNOSIS | 1730–1733 |
+| ch227_02_treatment.md | TREATMENT; PREVENTION; FURTHER READING | 1733–1735 |
+
+## Chapter 228: Introduction to Parasitic Infections
+Printed pp. 1735–1740 (PDF pp. 1778–1783). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch228_01_228-introduction-to-parasitic-infections.md |  | 1735–1736 |
+| ch228_02_helminthic-infections.md | HELMINTHIC INFECTIONS; FLATWORMS; ROUNDWORMS | 1736–1737 |
+| ch228_03_protozoal-infections.md | PROTOZOAL INFECTIONS; INTESTINAL PROTOZOA; FREE-LIVING AMOEBAS; BLOOD AND TISSUE PROTOZOANS | 1737–1738 |
+| ch228_04_approach-to-the-patient.md | APPROACH TO THE PATIENT; FURTHER READING | 1738–1740 |
+
+## Chapter 229: Agents Used to Treat Parasitic Infections
+Printed pp. 1740–1753 (PDF pp. 1783–1796). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch229_01_229-agents-used-to-treat-parasitic-infections.md | FURTHER READING | 1740–1753 |
+
+## Chapter 230: Amebiasis and Infection with Free-Living Amebae
+Printed pp. 1753–1760 (PDF pp. 1796–1803). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch230_01_amebiasis.md | AMEBIASIS; DEFINITION; LIFE CYCLE AND TRANSMISSION; EPIDEMIOLOGY; PATHOGENESIS AND PATHOLOGY; CLINICAL SYNDROMES; DIAGNOSTIC TESTS | 1753–1757 |
+| ch230_02_treatment.md | TREATMENT; INTESTINAL DISEASE (TABLE 230-1); AMEBIC LIVER ABSCESS; PREVENTION | 1757–1758 |
+| ch230_03_infection-with-free-living-amebae.md | INFECTION WITH FREE-LIVING AMEBAE; EPIDEMIOLOGY; NAEGLERIA INFECTIONS; ACANTHAMOEBA INFECTIONS; BALAMUTHIA INFECTIONS; FURTHER READING; Amebiasis; Free-Living Amebae | 1758–1760 |
+
+## Chapter 231: Malaria
+Printed pp. 1760–1775 (PDF pp. 1803–1818). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch231_01_etiology-and-pathogenesis.md | ETIOLOGY AND PATHOGENESIS | 1760–1761 |
+| ch231_02_epidemiology.md | EPIDEMIOLOGY | 1761–1762 |
+| ch231_03_pathophysiology.md | PATHOPHYSIOLOGY; ERYTHROCYTE CHANGES; HOST RESPONSE | 1762–1763 |
+| ch231_04_clinical-features.md | CLINICAL FEATURES; SEVERE FALCIPARUM MALARIA; MALARIA IN PREGNANCY; MALARIA IN CHILDREN; TRANSFUSION MALARIA | 1763–1766 |
+| ch231_05_chronic-complications-of-malaria.md | CHRONIC COMPLICATIONS OF MALARIA; HYPERREACTIVE MALARIAL SPLENOMEGALY; QUARTAN MALARIAL NEPHROPATHY; BURKITT’S LYMPHOMA AND EPSTEIN-BARR VIRUS INFECTION | 1766–1766 |
+| ch231_06_diagnosis-of-malaria.md | DIAGNOSIS OF MALARIA; DEMONSTRATION OF THE PARASITE; RAPID DIAGNOSTIC TESTS; LABORATORY FINDINGS IN ACUTE MALARIA | 1766–1768 |
+| ch231_07_treatment.md | TREATMENT; SEVERE MALARIA; UNCOMPLICATED MALARIA; MANAGEMENT OF COMPLICATIONS OF MALARIA | 1768–1773 |
+| ch231_08_global-considerations.md | GLOBAL CONSIDERATIONS | 1773–1773 |
+| ch231_09_malaria-prevention.md | MALARIA PREVENTION; PERSONAL PROTECTION AGAINST MALARIA; CHEMOPROPHYLAXIS; Acknowledgment; FURTHER READING | 1773–1775 |
+
+## Chapter 232: Babesiosis
+Printed pp. 1775–1781 (PDF pp. 1818–1824). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch232_01_232-babesiosis.md | ETIOLOGY, EPIDEMIOLOGY, AND MODES OF TRANSMISSION; CLINICAL MANIFESTATIONS; PATHOGENESIS; DIAGNOSIS | 1775–1779 |
+| ch232_02_treatment.md | TREATMENT; MILD TO MODERATE B. MICROTI ILLNESS; SEVERE B. MICROTI ILLNESS; OTHER BABESIA INFECTIONS; GLOBAL CONSIDERATIONS; PREVENTION; FURTHER READING | 1779–1781 |
+
+## Chapter 233: Leishmaniasis
+Printed pp. 1781–1788 (PDF pp. 1824–1831). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch233_01_233-leishmaniasis.md | ETIOLOGY AND LIFE CYCLE; EPIDEMIOLOGY; VISCERAL LEISHMANIASIS | 1781–1784 |
+| ch233_02_treatment.md | TREATMENT; GENERAL CONSIDERATIONS; PENTAVALENT ANTIMONIAL COMPOUNDS; AMPHOTERICIN B; PAROMOMYCIN; MILTEFOSINE; MULTIDRUG THERAPY; CUTANEOUS LEISHMANIASIS | 1784–1786 |
+| ch233_03_treatment.md | TREATMENT; MUCOSAL LEISHMANIASIS | 1787–1787 |
+| ch233_04_treatment.md | TREATMENT; PREVENTION OF LEISHMANIASIS; FURTHER READING | 1787–1788 |
+
+## Chapter 234: Chagas Disease and African Trypanosomiasis
+Printed pp. 1788–1797 (PDF pp. 1831–1840). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch234_01_chagas-disease-american-trypanosomiasis.md | CHAGAS DISEASE (AMERICAN TRYPANOSOMIASIS); DEFINITION; TRANSMISSION; EPIDEMIOLOGY; PATHOLOGY; CLINICAL MANIFESTATIONS | 1788–1790 |
+| ch234_02_approach-to-the-patient.md | APPROACH TO THE PATIENT; DIAGNOSIS AND STAGING | 1790–1791 |
+| ch234_03_treatment.md | TREATMENT; ETIOLOGIC TREATMENT; NONETIOLOGIC TREATMENT; CLINICAL FOLLOW-UP; PREVENTION; GLOBAL CONSIDERATIONS | 1791–1792 |
+| ch234_04_human-african-trypanosomiasis-sleeping-sickness.md | HUMAN AFRICAN TRYPANOSOMIASIS (SLEEPING SICKNESS); DEFINITION; EPIDEMIOLOGY; PATHOLOGY AND PATHOGENESIS | 1792–1794 |
+| ch234_05_approach-to-the-patient.md | APPROACH TO THE PATIENT; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1794–1795 |
+| ch234_06_treatment.md | TREATMENT; T. B. GAMBIENSE; T. B. RHODESIENSE; PROGNOSIS; GLOBAL CONSIDERATIONS; FURTHER READING | 1795–1796 |
+
+## Chapter 235: Toxoplasma Infections
+Printed pp. 1797–1804 (PDF pp. 1840–1847). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch235_01_235-toxoplasma-infections.md | DEFINITION; ETIOLOGY; EPIDEMIOLOGY; TRANSMISSION; PATHOGENESIS; PATHOLOGY; HOST IMMUNE RESPONSE; CLINICAL MANIFESTATIONS; DIAGNOSIS | 1797–1802 |
+| ch235_02_treatment.md | TREATMENT; CONGENITAL INFECTION; INFECTION IN IMMUNOCOMPETENT PATIENTS; INFECTION IN IMMUNOCOMPROMISED PATIENTS; PREVENTION; Acknowledgment; FURTHER READING | 1802–1803 |
+
+## Chapter 236: Protozoal Intestinal Infections and Trichomoniasis
+Printed pp. 1804–1809 (PDF pp. 1847–1852). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch236_01_protozoal-infections.md | PROTOZOAL INFECTIONS; GIARDIASIS | 1804–1805 |
+| ch236_02_treatment.md | TREATMENT; CRYPTOSPORIDIOSIS | 1805–1806 |
+| ch236_03_treatment.md | TREATMENT; CYSTOISOSPORIASIS | 1806–1806 |
+| ch236_04_treatment.md | TREATMENT; CYCLOSPORIASIS | 1806–1806 |
+| ch236_05_treatment.md | TREATMENT; MICROSPORIDIOSIS; OTHER INTESTINAL PROTOZOA | 1807–1808 |
+| ch236_06_trichomoniasis.md | TRICHOMONIASIS | 1808–1808 |
+| ch236_07_treatment.md | TREATMENT; FURTHER READING | 1808–1809 |
+
+## Chapter 237: Introduction to Helminthic Infections
+Printed pp. 1809–1810 (PDF pp. 1852–1853). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch237_01_237-introduction-to-helminthic-infections.md | NEMATODES; CESTODES; TREMATODES; CONCLUSION | 1809–1810 |
+
+## Chapter 238: Trichinellosis and Other Tissue Nematode Infections
+Printed pp. 1810–1814 (PDF pp. 1853–1857). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch238_01_238-trichinellosis-and-other-tissue-nematode-infections.md | TRICHINELLOSIS | 1810–1811 |
+| ch238_02_treatment.md | TREATMENT; VISCERAL AND OCULAR LARVA MIGRANS | 1811–1812 |
+| ch238_03_treatment.md | TREATMENT; CUTANEOUS LARVA MIGRANS; ANGIOSTRONGYLIASIS | 1812–1813 |
+| ch238_04_treatment.md | TREATMENT; GNATHOSTOMIASIS; FURTHER READING | 1813–1814 |
+
+## Chapter 239: Intestinal Nematode Infections
+Printed pp. 1814–1819 (PDF pp. 1857–1862). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch239_01_239-intestinal-nematode-infections.md | ASCARIASIS | 1814–1815 |
+| ch239_02_treatment.md | TREATMENT; HOOKWORM | 1815–1816 |
+| ch239_03_treatment.md | TREATMENT; STRONGYLOIDIASIS | 1816–1817 |
+| ch239_04_treatment.md | TREATMENT; TRICHURIASIS; ENTEROBIASIS (PINWORM) | 1817–1818 |
+| ch239_05_treatment.md | TREATMENT; TRICHOSTRONGYLIASIS; ANISAKIASIS; CAPILLARIASIS; ABDOMINAL ANGIOSTRONGYLIASIS; Acknowledgment; FURTHER READING | 1818–1819 |
+
+## Chapter 240: Filarial and Related Infections
+Printed pp. 1819–1825 (PDF pp. 1862–1868). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch240_01_lymphatic-filariasis.md | LYMPHATIC FILARIASIS; EPIDEMIOLOGY; PATHOLOGY; CLINICAL FEATURES; DIAGNOSIS | 1819–1821 |
+| ch240_02_treatment.md | TREATMENT; PREVENTION AND CONTROL | 1821–1822 |
+| ch240_03_tropical-pulmonary-eosinophilia.md | TROPICAL PULMONARY EOSINOPHILIA; CLINICAL FEATURES; PATHOLOGY; DIFFERENTIAL DIAGNOSIS | 1822–1822 |
+| ch240_04_treatment.md | TREATMENT | 1822–1822 |
+| ch240_05_onchocerciasis.md | ONCHOCERCIASIS; EPIDEMIOLOGY; ETIOLOGY; PATHOLOGY; CLINICAL FEATURES; DIAGNOSIS | 1822–1823 |
+| ch240_06_treatment.md | TREATMENT; PREVENTION | 1823–1824 |
+| ch240_07_loiasis.md | LOIASIS; ETIOLOGY AND EPIDEMIOLOGY; CLINICAL FEATURES; PATHOLOGY; DIAGNOSIS | 1824–1824 |
+| ch240_08_treatment.md | TREATMENT | 1824–1824 |
+| ch240_09_streptocerciasis.md | STREPTOCERCIASIS | 1824–1824 |
+| ch240_10_mansonella-perstans-infection.md | MANSONELLA PERSTANS INFECTION | 1824–1824 |
+| ch240_11_mansonella-ozzardi-infection.md | MANSONELLA OZZARDI INFECTION | 1824–1824 |
+| ch240_12_zoonotic-filarial-infections.md | ZOONOTIC FILARIAL INFECTIONS | 1824–1825 |
+| ch240_13_dracunculiasis-guinea-worm-infection.md | DRACUNCULIASIS (GUINEA WORM INFECTION); ETIOLOGY AND EPIDEMIOLOGY; CLINICAL FEATURES; DIAGNOSIS | 1825–1825 |
+| ch240_14_treatment.md | TREATMENT; PREVENTION; Acknowledgment; FURTHER READING | 1825–1825 |
+
+## Chapter 241: Schistosomiasis and Other Trematode Infections
+Printed pp. 1825–1832 (PDF pp. 1868–1875). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch241_01_approach-to-the-patient.md | APPROACH TO THE PATIENT | 1825–1826 |
+| ch241_02_schistosomiasis.md | SCHISTOSOMIASIS; ETIOLOGY; EPIDEMIOLOGY; PATHOGENESIS; CLINICAL FEATURES; DIAGNOSIS | 1826–1830 |
+| ch241_03_treatment.md | TREATMENT; PREVENTION AND CONTROL | 1830–1830 |
+| ch241_04_food-borne-trematode-infections.md | FOOD-BORNE TREMATODE INFECTIONS; LIVER FLUKES; INTESTINAL FLUKES; LUNG FLUKES | 1830–1832 |
+| ch241_05_treatment.md | TREATMENT; CONTROL AND PREVENTION; FURTHER READING | 1832–1832 |
+
+## Chapter 242: Cestode Infections
+Printed pp. 1832–1841 (PDF pp. 1875–1884). 
+
+| File | Headings in the file | Printed pages |
+|---|---|---|
+| ch242_01_242-cestode-infections.md | TAENIASIS SAGINATA AND TAENIASIS ASIATICA | 1832–1833 |
+| ch242_02_treatment.md | TREATMENT; TAENIASIS SOLIUM AND CYSTICERCOSIS | 1833–1834 |
+| ch242_03_treatment.md | TREATMENT; INITIAL MANAGEMENT OF NEUROCYSTICERCOSIS; MANAGING HYDROCEPHALUS; ANTIPARASITIC DRUGS AND ANTI-INFLAMMATORY THERAPY; ECHINOCOCCOSIS | 1834–1837 |
+| ch242_04_treatment.md | TREATMENT; CYSTIC HYDATID DISEASE; ALVEOLAR HYDATID DISEASE; RODENTOLEPIS NANA (PREVIOUSLY HYMENOLEPIS NANA) | 1837–1838 |
+| ch242_05_treatment.md | TREATMENT; HYMENOLEPIASIS DIMINUTA; DIPHYLLOBOTHRIASIS (DIBOTHRIOCEPHALUS/ADENOCEPHALUS) | 1838–1839 |
+| ch242_06_treatment.md | TREATMENT; DIPYLIDIASIS; SPARGANOSIS; COENUROSIS; Acknowledgment; FURTHER READING | 1839–1840 |
+

@@ -1,0 +1,10 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 329: Thrombotic Renovascular Disorders. Part 3 of 4. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch329_02_treatment.md -->
+
+## RENAL VEIN THROMBOSIS
+
+[p. 2447]
+
+Renal vein thrombosis either can present with flank pain, tenderness, hematuria, rapid decline in renal function, and proteinuria or can be silent. Occasionally, renal vein thrombosis is identified during a workup for pulmonary embolism. The left renal vein is more commonly involved, and two-thirds of cases are bilateral. Etiologies can be divided into three broad categories: endothelial damage, venous stasis, and hypercoagulability. Homocystinuria, endovascular intervention, and surgery can produce vascular endothelial damage. Dehydration, which is more common among male patients, is a common cause of stasis in the pediatric population. Stasis also can result from compression and kinking of the renal veins from retroperitoneal processes such as retroperitoneal fibrosis and abdominal neoplasms. Thrombosis can occur throughout the renal circulation, including the renal veins, with antiphospholipid syndrome. Renal vein thrombosis can also be secondary to nephrotic syndrome, particularly membranous nephropathy. Other hypercoagulable states less commonly associated with renal vein thrombosis include proteins C and S, antithrombin deficiency, factor V Leiden, disseminated malignancy, and oral contraceptives. Severe nephrotic syndrome may also predispose patients to renal vein thrombosis.
+
+Diagnostic screening can be performed with Doppler ultrasonography, which is more sensitive than ultrasonography alone. Computed tomography angiography is almost 100% sensitive. Magnetic resonance angiography is another option but is more expensive. Treatment for renal vein thrombosis consists of anticoagulation and therapy for the underlying cause. Endovascular thrombolysis may be considered in severe cases. Occasionally, nephrectomy may be undertaken for life-threatening complications. In patients who cannot receive anticoagulation, suprarenal inferior vena cava filters can be considered.

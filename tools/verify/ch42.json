@@ -1,0 +1,51 @@
+{
+ "chapter": "42",
+ "title": "Hypoxia and Cyanosis",
+ "pdf_pages": [
+  319,
+  322
+ ],
+ "printed_pages": [
+  "276",
+  "279"
+ ],
+ "files": [
+  "ch42_01_hypoxia.md",
+  "ch42_02_cyanosis.md",
+  "ch42_03_approach-to-the-patient.md",
+  "ch42_04_clubbing.md"
+ ],
+ "words_pdf": 3281,
+ "words_book": 3281,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "42-1",
+   "pdf_page": 321,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 23,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch42_table42-1.md",
+   "image": "images/ch42_p0321_table42-1.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "TABLE 42-1 (p. 278) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 279: display-type text kept as its own paragraph: 'Cyanosis'"
+ ],
+ "joins": 59,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

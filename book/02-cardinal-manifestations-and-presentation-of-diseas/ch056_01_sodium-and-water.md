@@ -1,0 +1,115 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 56: Fluid and Electrolyte Disturbances. Part 1 of 8. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+
+# 56 Fluid and Electrolyte Disturbances
+
+[p. 344]
+
+David B. Mount
+
+## SODIUM AND WATER
+
+### COMPOSITION OF BODY FLUIDS
+
+Water is the most abundant constituent in the body, comprising ~50% of body weight in women and 60% in men. Total-body water is distributed in two major compartments: 55–75% is intracellular (intracellular fluid [ICF]), and 25–45% is extracellular (extracellular fluid [ECF]). The ECF is further subdivided into intravascular (plasma water) and extravascular (interstitial) spaces in a ratio of 1:3. Fluid movement between the intravascular and interstitial spaces occurs across the capillary wall and is determined by Starling forces, i.e., capillary hydraulic pressure and colloid osmotic pressure. The transcapillary hydraulic pressure gradient exceeds the corresponding oncotic pressure gradient, thereby favoring the movement of plasma ultrafiltrate into the extravascular space. The return of fluid into the intravascular compartment occurs via lymphatic flow.
+
+The solute or particle concentration of a fluid is known as its osmolality, expressed as milliosmoles per kilogram of water (mOsm/kg). Water easily diffuses across most cell membranes to achieve osmotic equilibrium (ECF osmolality = ICF osmolality). Notably, the extracellular and intracellular solute compositions differ considerably owing to the activity of various transporters, channels, and ATP-driven membrane pumps. The major ECF particles are Na<sup>+</sup> and its accompanying anions Cl<sup>–</sup> and HCO<sub>3</sub><sup>–</sup>, whereas K<sup>+</sup> and organic phosphate esters (ATP, creatine phosphate, and phospholipids) are the predominant ICF osmoles. Solutes that are restricted to the ECF or the ICF determine the “tonicity” or effective osmolality of that compartment. Certain solutes, particularly urea, do not contribute to water shifts across most membranes and are thus known as ineffective osmoles.
+
+#### Water Balance
+
+Vasopressin secretion, water ingestion, and renal water transport collaborate to maintain human body fluid osmolality between 280 and 295 mOsm/kg. Vasopressin (AVP) is synthesized in magnocellular neurons within the hypothalamus; the distal axons of these neurons project to the posterior pituitary or neurohypophysis, from which AVP is released into the circulation. A network of central “osmoreceptor” neurons, which includes the AVP-expressing magnocellular neurons themselves, sense circulating osmolality via nonselective, stretch-activated cation channels. These osmoreceptor neurons are activated or inhibited by modest increases and decreases in circulating osmolality, respectively; activation leads to AVP release and thirst.
+
+AVP secretion is stimulated as systemic osmolality increases above a threshold level of ~285 mOsm/kg, above which there is a linear relationship between osmolality and circulating AVP (Fig. 56-1). Thirst and thus water ingestion are also activated at ~285 mOsm/kg, beyond which there is an equivalent linear increase in the perceived intensity of thirst as a function of circulating osmolality. Changes in blood volume and blood pressure are also direct stimuli for AVP release and thirst, albeit with a less sensitive response profile. Of perhaps greater clinical relevance to the pathophysiology of water homeostasis, ECF volume strongly modulates the relationship between circulating osmolality and AVP release, such that hypovolemia reduces the osmotic threshold and increases the slope of the response curve to osmolality; hypervolemia has an opposite effect, increasing the osmotic threshold and reducing the slope of the response curve (Fig. 56-1). Notably, AVP has a half-life in the circulation of only 10–20 min; thus, changes in ECF volume and/or circulating osmolality can rapidly affect water homeostasis. In addition to volume status, a number of other “nonosmotic” stimuli have potent activating effects on [p. 345] osmosensitive neurons and AVP release, including nausea, intracerebral angiotensin II, serotonin, and multiple drugs.
+
+<!-- float -->
+[p. 344]
+
+![FIGURE 56-1](../../images/02-cardinal-manifestations-and-presentation-of-diseas/ch056_p0387_fig56-1.png)
+
+FIGURE 56-1 Circulating levels of vasopressin (AVP) in response to changes in osmolality. Plasma AVP becomes detectable in euvolemic, healthy individuals at a threshold of ~285 mOsm/kg, above which there is a linear relationship between osmolality and circulating AVP. The AVP response to osmolality is modulated strongly by volume status. The osmotic threshold is thus slightly lower in hypovolemia, with a steeper response curve; hypervolemia reduces the sensitivity of circulating AVP levels to osmolality.
+
+Description (added): none written. Open the picture to see the figure.
+<!-- /float -->
+
+[p. 345]
+
+The excretion or retention of electrolyte-free water by the kidney is modulated by circulating AVP. AVP acts on renal, V<sub>2</sub>-type receptors in the thick ascending limb of Henle and principal cells of the collecting duct (CD), increasing intracellular levels of cyclic AMP and activating protein kinase A (PKA)–dependent phosphorylation of multiple transport proteins. The AVP- and PKA-dependent activation of Na<sup>+</sup>-Cl<sup>–</sup> and K<sup>+</sup> transport by the thick ascending limb of the loop of Henle (TALH) is a key participant in the countercurrent mechanism (Fig. 56-2). The countercurrent mechanism ultimately increases the interstitial osmolality in the inner medulla of the kidney, driving water absorption across the renal CD. However, water, salt, and solute transport by both proximal and distal nephron segments participates in the renal concentrating mechanism (Fig. 56-2). Water transport across apical and basolateral aquaporin-1 water channels in the descending thin limb of the loop of Henle is thus involved, as is passive absorption of Na<sup>+</sup>-Cl<sup>–</sup> by the thin ascending limb, via apical and basolateral CLC-K1 chloride channels and paracellular Na<sup>+</sup> transport. Renal urea transport in turn plays important roles in the generation of the medullary osmotic gradient and the ability to excrete solute-free water under conditions of both high and low protein intake (Fig. 56-2).
+
+AVP-induced, PKA-dependent phosphorylation of the aquaporin-2 water channel in principal cells stimulates the insertion of active water channels into the lumen of the CD, resulting in transepithelial water absorption down the medullary osmotic gradient (Fig. 56-3). Under “antidiuretic” conditions, with increased circulating AVP, the kidney reabsorbs water filtered by the glomerulus, equilibrating the osmolality across the CD epithelium to excrete a hypertonic, “concentrated” urine (osmolality of up to 1200 mOsm/kg). In the absence of circulating AVP, insertion of aquaporin-2 channels and water absorption across the CD is essentially abolished, resulting in secretion of a hypotonic, dilute urine (osmolality as low as 30–50 mOsm/kg). Abnormalities in this “final common pathway” are involved in most disorders of water homeostasis, e.g., a reduced or absent insertion of active aquaporin-2 water channels into the membrane of principal cells in diabetes insipidus (DI).
+
+#### Maintenance of Arterial Circulatory Integrity
+
+Sodium is actively pumped out of cells by the Na<sup>+</sup>/K<sup>+</sup>-ATPase membrane pump. In consequence, 85–90% of body Na<sup>+</sup> is extracellular, and the ECF volume (ECFV) is a function of total-body Na<sup>+</sup> content. Arterial perfusion and circulatory integrity are, in turn, determined by renal Na<sup>+</sup> retention or excretion, in addition to the modulation of systemic arterial resistance. Within the kidney, Na<sup>+</sup> is filtered by the glomeruli and then sequentially reabsorbed by the renal tubules. The Na<sup>+</sup> cation is typically reabsorbed with the chloride anion (Cl<sup>–</sup>), and thus, chloride homeostasis also affects the ECFV. On a quantitative level, at a glomerular filtration rate (GFR) of 180 L/d and serum Na<sup>+</sup> of ~140 mM, the kidney filters some 25,200 mmol/d of Na<sup>+</sup>. This is equivalent to ~1.5 kg of salt, which would occupy roughly 10 times the extracellular space; 99.6% of filtered Na<sup>+</sup>-Cl<sup>–</sup> must be reabsorbed to excrete 100 mM per day. Minute changes in renal Na<sup>+</sup>-Cl<sup>–</sup> excretion will thus have significant effects on the ECFV, leading to edema syndromes or hypovolemia.
+
+<!-- float -->
+[p. 345]
+
+![FIGURE 56-2](../../images/02-cardinal-manifestations-and-presentation-of-diseas/ch056_p0388_fig56-2.png)
+
+FIGURE 56-2 The renal concentrating mechanism. Water, salt, and solute transport by both proximal and distal nephron segments participates in the renal concentrating mechanism (see text for details). Diagram showing the location of the major transport proteins involved; a loop of Henle is depicted on the left, collecting duct on the right. AQP, aquaporin; CLC-K1, chloride channel; NKCC2, Na-K-2Cl cotransporter; ROMK, renal outer medullary K<sup>+</sup> channel; UT, urea transporter. (Reproduced with permission from JM Sands: Molecular approaches to urea transporters. J Am Soc Nephro 13(11):2795, 2002.)
+
+Description (added): none written. Open the picture to see the figure.
+<!-- /float -->
+
+<!-- float -->
+[p. 345]
+
+![FIGURE 56-3](../../images/02-cardinal-manifestations-and-presentation-of-diseas/ch056_p0388_fig56-3.png)
+
+FIGURE 56-3 Vasopressin and the regulation of water permeability in the renal collecting duct. Vasopressin binds to the type 2 vasopressin receptor (V2R) on the basolateral membrane of principal cells, activates adenylyl cyclase (AC), increases intracellular cyclic adenosine monophosphatase (cAMP), and stimulates protein kinase A (PKA) activity. Cytoplasmic vesicles carrying aquaporin-2 (AQP) water channel proteins are inserted into the luminal membrane in response to vasopressin, thereby increasing the water permeability of this membrane. When vasopressin stimulation ends, water channels are retrieved by an endocytic process and water permeability returns to its low basal rate. The AQP3 and AQP4 water channels are expressed on the basolateral membrane and complete the transcellular pathway for water reabsorption. pAQP2, phosphorylated aquaporin-2. (From Annals of Internal Medicine JM Sands, DG Bichet: Nephrogenic diabetes insipidus. 144:186, 2006. Copyright © 2006 American College of Physicians. All Rights Reserved. Reprinted with the permission of American College of Physicians, Inc.)
+
+Description (added): none written. Open the picture to see the figure.
+<!-- /float -->
+
+Approximately two-thirds of filtered Na<sup>+</sup>-Cl<sup>–</sup> is reabsorbed by the renal proximal tubule, via both paracellular and transcellular mechanisms. The TALH subsequently reabsorbs another 25–30% of filtered Na<sup>+</sup>-Cl<sup>–</sup> via the apical, furosemide-sensitive Na<sup>+</sup>-K<sup>+</sup>-2Cl<sup>–</sup> cotransporter. The adjacent aldosterone-sensitive distal nephron, comprising the distal convoluted tubule (DCT), connecting tubule (CNT), and CD, accomplishes the “fine-tuning” of renal Na<sup>+</sup>-Cl<sup>–</sup> excretion. The thiazide-sensitive apical Na<sup>+</sup>-Cl<sup>–</sup> cotransporter (NCC) reabsorbs 5–10% of filtered Na<sup>+</sup>-Cl<sup>–</sup> in the DCT. Principal cells in the CNT and CD reabsorb Na<sup>+</sup> via electrogenic, amiloride-sensitive epithelial Na<sup>+</sup> channels (ENaC); Cl<sup>–</sup> ions are primarily reabsorbed by adjacent intercalated cells, via apical Cl<sup>–</sup> exchange (Cl<sup>–</sup>-OH<sup>–</sup> and Cl<sup>–</sup>-HCO<sub>3</sub><sup>–</sup> exchange, mediated by the SLC26A4 anion exchanger) (Fig. 56-4).
+
+Renal tubular reabsorption of filtered Na<sup>+</sup>-Cl<sup>–</sup> is regulated by multiple circulating and paracrine hormones, in addition to the activity of renal nerves. Angiotensin II activates proximal Na<sup>+</sup>-Cl<sup>–</sup> reabsorption, as do adrenergic receptors under the influence of renal sympathetic
+
+<!-- float -->
+[p. 346]
+
+![FIGURE 56-4](../../images/02-cardinal-manifestations-and-presentation-of-diseas/ch056_p0389_fig56-4.png)
+
+FIGURE 56-4 Sodium, water, and potassium transport in principal cells (PC) and adjacent α-intercalated cells (B-IC). The absorption of Na<sup>+</sup> via the amiloride-sensitive epithelial sodium channel (ENaC) generates a lumen-negative potential difference, which drives K<sup>+</sup> excretion through the apical secretory K<sup>+</sup> channel ROMK (renal outer medullary K<sup>+</sup> channel) and/or the flow-dependent BK channel. Transepithelial Cl<sup>–</sup> transport occurs in adjacent β-intercalated cells, via apical Cl<sup>–</sup>-HCO<sub>3</sub>
+
+Description (added): none written. Open the picture to see the figure.
+<!-- /float -->
+
+[p. 346]
+
+Check (added): the paragraphs from here to the next heading or page marker sit outside the normal text columns on p. 346 (for example in a box or a picture); their place in the reading order is not certain.
+
+<!-- outside --><sup>–</sup> and Cl<sup>–</sup>-OH<sup>–</sup> exchange (SLC26A4 anion exchanger, also known as pendrin) basolateral CLC chloride channels. Water is absorbed down the osmotic gradient by principal cells, through the apical aquaporin-2 (AQP-2) and basolateral aquaporin-3 and aquaporin-4 (Fig. 56-3).
+
+[p. 346] innervation; locally generated dopamine, in contrast, has a natriuretic effect. Aldosterone primarily activates Na<sup>+</sup>-Cl<sup>–</sup> reabsorption within the aldosterone-sensitive distal nephron. In particular, aldosterone activates the ENaC channel in principal cells, inducing Na<sup>+</sup> absorption and promoting K<sup>+</sup> excretion (Fig. 56-4).
+
+Circulatory integrity is critical for the perfusion and function of vital organs. “Underfilling” of the arterial circulation is sensed by ventricular and vascular pressure receptors, resulting in a neurohumoral activation (increased sympathetic tone, activation of the renin-angiotensin-aldosterone axis, and increased circulating AVP) that synergistically increases renal Na<sup>+</sup>-Cl<sup>–</sup> reabsorption, vascular resistance, and renal water reabsorption. This occurs in the context of decreased cardiac output, as occurs in hypovolemic states, low-output cardiac failure, decreased oncotic pressure, and/or increased capillary permeability. Alternatively, excessive arterial vasodilation results in relative arterial underfilling, leading to neurohumoral activation in the defense of tissue perfusion. These physiologic responses play important roles in many of the disorders discussed in this chapter. In particular, it is important to appreciate that AVP functions in the defense of circulatory integrity, inducing vasoconstriction, increasing sympathetic nervous system tone, increasing renal retention of both water and Na<sup>+</sup>-Cl<sup>–</sup>, and modulating the arterial baroreceptor reflex. Most of these responses involve activation of systemic V<sub>1A</sub> AVP receptors, but concomitant activation of V<sub>2</sub> receptors in the kidney can result in renal water retention and hyponatremia.
+
+### HYPOVOLEMIA
+
+#### Etiology
+
+True volume depletion, or hypovolemia, generally refers to a state of combined salt and water loss, leading to contraction of the ECFV. The loss of salt and water may be renal or nonrenal in origin.
+
+#### RENAL CAUSES
+
+Excessive urinary Na<sup>+</sup>-Cl<sup>–</sup> and water loss is a feature of several conditions. A high filtered load of endogenous solutes, such as glucose and urea, can impair tubular reabsorption of Na<sup>+</sup>-Cl<sup>–</sup> and water, leading to an osmotic diuresis. Exogenous mannitol, often used to decrease intracerebral pressure, is filtered by glomeruli but not reabsorbed by the proximal tubule, thus causing an osmotic diuresis. Pharmacologic diuretics selectively impair Na<sup>+</sup>-Cl<sup>–</sup> reabsorption at specific sites along the nephron, leading to increased urinary Na<sup>+</sup>-Cl<sup>–</sup> excretion. Other drugs can induce natriuresis as a side effect. For example, acetazolamide can inhibit proximal tubular Na<sup>+</sup>-Cl<sup>–</sup> absorption via its inhibition of carbonic anhydrase; other drugs, such as the antibiotics trimethoprim (TMP) and pentamidine, inhibit distal tubular Na<sup>+</sup> reabsorption through the amiloride-sensitive ENaC channel, leading to urinary Na<sup>+</sup>-Cl<sup>–</sup> loss. Hereditary defects in renal transport proteins are also associated with reduced reabsorption of filtered Na<sup>+</sup>-Cl<sup>–</sup> and/or water. Alternatively, mineralocorticoid deficiency, mineralocorticoid resistance, or inhibition of the mineralocorticoid receptor (MLR) can reduce Na<sup>+</sup>-Cl<sup>–</sup> reabsorption by the aldosterone-sensitive distal nephron. Finally, tubulointerstitial injury, as occurs in interstitial nephritis, acute tubular injury, or obstructive uropathy, can reduce distal tubular Na<sup>+</sup>-Cl<sup>–</sup> and/or water absorption.
+
+Excessive excretion of free water, i.e., water without electrolytes, can also lead to hypovolemia. However, the effect on ECFV is usually less marked, given that two-thirds of the water volume is lost from the ICF. Excessive renal water excretion occurs in the setting of decreased circulating AVP or renal resistance to AVP (central and nephrogenic DI, respectively).
+
+#### EXTRARENAL CAUSES
+
+Nonrenal causes of hypovolemia include fluid loss from the gastrointestinal tract, skin, and respiratory system. Accumulations of fluid within specific tissue compartments, typically the interstitium, peritoneum, or gastrointestinal tract, can also cause hypovolemia.
+
+Approximately 9 L of fluid enter the gastrointestinal tract daily, 2 L by ingestion and 7 L by secretion; almost 98% of this volume is absorbed, such that daily fecal fluid loss is only 100–200 mL. Impaired gastrointestinal reabsorption or enhanced secretion of fluid can cause hypovolemia. Because gastric secretions have a low pH (high H<sup>+</sup> concentration), whereas biliary, pancreatic, and intestinal secretions are alkaline (high HCO<sub>3</sub><sup>–</sup> concentration), vomiting and diarrhea are often accompanied by metabolic alkalosis and acidosis, respectively.
+
+Evaporation of water from the skin and respiratory tract (so-called “insensible losses”) constitutes the major route for loss of solute-free water, which is typically 500–650 mL/d in healthy adults. This evaporative loss can increase during febrile illness or prolonged heat exposure. Hyperventilation can also increase insensible losses via the respiratory tract, particularly in ventilated patients; the humidity of inspired air is another determining factor. In addition, increased exertion and/or ambient temperature will increase insensible losses via sweat, which is hypotonic to plasma. Profuse sweating without adequate repletion of water and Na<sup>+</sup>-Cl<sup>–</sup> can thus lead to both hypovolemia and hypertonicity. Alternatively, replacement of these insensible losses with a surfeit of free water, without adequate replacement of electrolytes, may lead to hypovolemic hyponatremia.
+
+Excessive fluid accumulation in interstitial and/or peritoneal spaces can also cause intravascular hypovolemia. Increases in vascular permeability and/or a reduction in oncotic pressure (hypoalbuminemia) alter Starling forces, resulting in excessive “third spacing” of the ECFV. This occurs in sepsis syndrome, burns, pancreatitis, nutritional hypoalbuminemia, and peritonitis. Alternatively, distributive hypovolemia can occur due to accumulation of fluid within specific compartments, for example, within the bowel lumen in gastrointestinal obstruction or ileus. Hypovolemia can also occur after extracorporeal hemorrhage or after significant hemorrhage into an expandable space, for example, the retroperitoneum.
+
+#### Diagnostic Evaluation
+
+A careful history will usually determine the etiologic cause of hypovolemia. Symptoms of hypovolemia are nonspecific and include fatigue, weakness, thirst, and postural dizziness; more severe symptoms and signs include oliguria, cyanosis, abdominal [p. 347] and chest pain, and confusion or obtundation. Associated electrolyte disorders may cause additional symptoms, for example, muscle weakness in patients with hypokalemia. On examination, diminished skin turgor and dry oral mucous membranes are less than ideal markers of a decreased ECFV in adult patients; more reliable signs of hypovolemia include a decreased jugular venous pressure (JVP), orthostatic tachycardia (an increase of >15–20 beats/min upon standing), and orthostatic hypotension (a >10–20 mmHg drop in blood pressure on standing). More severe fluid loss leads to hypovolemic shock, with hypotension, tachycardia, peripheral vasoconstriction, and peripheral hypoperfusion; these patients may exhibit peripheral cyanosis, cold extremities, oliguria, and altered mental status.
+
+Routine chemistries may reveal an increase in blood urea nitrogen (BUN) and creatinine, reflective of a decrease in GFR. Creatinine is the more dependable measure of GFR, because BUN levels may be influenced by an increase in tubular reabsorption (“prerenal azotemia”), an increase in urea generation in catabolic states, hyperalimentation, or gastrointestinal bleeding, and/or a decreased urea generation in decreased protein intake. In hypovolemic shock, liver function tests and cardiac biomarkers may show evidence of hepatic and cardiac ischemia, respectively. Routine chemistries and/or blood gases may reveal evidence of acid-base disorders. For example, bicarbonate loss due to diarrheal illness is a very common cause of metabolic acidosis; alternatively, patients with severe hypovolemic shock may develop lactic acidosis with an elevated anion gap.
+
+The neurohumoral response to hypovolemia stimulates an increase in renal tubular Na<sup>+</sup> and water reabsorption. Therefore, the urine Na<sup>+</sup> concentration is typically <20 mM in nonrenal causes of hypovolemia, with a urine osmolality of >450 mOsm/kg. The reduction in both GFR and distal tubular Na<sup>+</sup> delivery may cause a defect in renal potassium excretion, with an increase in plasma K<sup>+</sup> concentration. Of note, patients with hypovolemia and a hypochloremic alkalosis due to vomiting, diarrhea, or diuretics will typically have a urine Na<sup>+</sup> concentration >20 mM and urine pH of >7.0, due to the increase in filtered HCO<sub>3</sub><sup>–</sup>; the urine Cl<sup>–</sup> concentration in this setting is a more accurate indicator of volume status, with a level <25 mM suggestive of hypovolemia. The urine Na<sup>+</sup> concentration is often >20 mM in patients with renal causes of hypovolemia, such as acute tubular necrosis; similarly, patients with DI will have an inappropriately dilute urine.

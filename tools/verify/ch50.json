@@ -1,0 +1,65 @@
+{
+ "chapter": "50",
+ "title": "Unintentional Weight Loss",
+ "pdf_pages": [
+  357,
+  359
+ ],
+ "printed_pages": [
+  "314",
+  "316"
+ ],
+ "files": [
+  "ch50_01_50-unintentional-weight-loss.md",
+  "ch50_02_treatment.md"
+ ],
+ "words_pdf": 1872,
+ "words_book": 1872,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "50-1",
+   "pdf_page": 358,
+   "status": "no-hrules",
+   "cols": 2,
+   "rows": 69,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch50_table50-1.md",
+   "image": "images/ch50_p0358_table50-1.png",
+   "verified": false
+  },
+  {
+   "label": "50-2",
+   "pdf_page": 359,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 19,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch50_table50-2.md",
+   "image": "images/ch50_p0359_table50-2.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "TABLE 50-1 (p. 315) not verified: no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 316: display-type text kept as its own paragraph: 'Unintentional Weight Loss'"
+ ],
+ "joins": 19,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

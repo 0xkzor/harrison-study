@@ -1,0 +1,17 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 148: Infections in Transplant Recipients. Part 1 of 8. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+
+# 148 Infections in Transplant Recipients
+
+[p. 1154]
+
+Jennifer M. Cuellar-Rodriguez, Juan C. Gea-Banacloche
+
+## GENERAL CONCEPTS
+
+This chapter discusses infections in recipients of solid organ transplant (SOT), vascular composite allografts (VCAs), and hematopoietic stem cell transplantation (HCT). Despite the notable differences between these procedures, they share the fact that recipients receive immunosuppression (in the case of SOT and VCAs, for life). They become immunocompromised and, consequently, are at increased risk for infection.
+
+Infections in immunocompromised patients may be caused by the common pathogens that affect everybody but also by opportunistic microorganisms that usually do not cause significant illness in healthy people. The physician taking care of transplant recipients should be aware of the risk of unusual pathogens, uncommon presentation of infections, and multiple concomitant infections. In addition, response to treatment may be suboptimal due to the effect of immunosuppressive medication and corticosteroids as well as coexisting medical or surgical complications. Professional societies issue and regularly update guidelines for the diagnosis and management of infections in these patients. For SOT, the reader is referred to the guidelines from the American Society of Transplantation Infectious Diseases Community of Practice and, for HCT, to the guidelines published by the American Society for Transplantation and Cellular Therapy and the European Conference on Infections in Leukemia (ECIL).
+
+In this textbook, there are chapters dedicated to SOT (Chaps. 271, 309, 325, and 356), HCT (Chap. 119), and cellular therapy (Chap. 483), as well as chapters about every one of the pathogens that will be mentioned here. Our goal is to focus on the particulars of infections as they pertain to transplant, as well as to discuss some relevant topics that are not included elsewhere. These include pretransplant evaluation of transplant candidates, assessment of potential donors, infections acquired through the transplant, and prophylaxis of infections.
+
+Understanding the similarities between transplants regarding increased risk of infection (e.g., immunosuppressive agents) is important, as is understanding some of the basic differences. An obvious and relevant difference is that SOT and VCA transplants include surgical procedures, and the operations are extremely challenging. Most early infections are related to complications of the surgery, and sometimes even late infections may have their origin in the operating room. In contrast, early infections after HCT are related to the neutropenia induced by the conditioning regimen. Another difference is that both SOT and VCA transplants require lifelong immunosuppression to prevent rejection. This means the risk of opportunistic infection never goes away. Conversely, immunosuppression is not typically administered after autologous HCT (auto-HCT), and it is only given for a few months after allogeneic HCT (allo-HCT). Finally, both SOT and allo-HCT carry a risk of unfavorable immune reactions: rejection of the transplanted organ and graft-versus-host disease (GHVD), respectively. Both rejection and GVHD are treated by increasing the immunosuppression, with consequent increased risk of infection.

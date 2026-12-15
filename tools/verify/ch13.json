@@ -1,0 +1,199 @@
+{
+ "chapter": "13",
+ "title": "Palliative and End-of-Life Care",
+ "pdf_pages": [
+  117,
+  136
+ ],
+ "printed_pages": [
+  "74",
+  "93"
+ ],
+ "files": [
+  "ch13_01_epidemiology.md",
+  "ch13_02_hospice-and-the-palliative-care-framework.md",
+  "ch13_03_interventions.md",
+  "ch13_04_psychological-symptoms-and-their-management.md",
+  "ch13_05_managing-the-last-stages.md"
+ ],
+ "words_pdf": 20321,
+ "words_book": 20323,
+ "words_only_in_pdf": {
+  "29)": 1,
+  "—4832": 1
+ },
+ "words_only_in_book": {
+  "—": 1,
+  "4832": 1,
+  "29": 1,
+  ")": 1
+ },
+ "running_text_order_diffs": [
+  [
+   "replace",
+   [
+    "29)"
+   ],
+   [
+    "29",
+    ")"
+   ]
+  ]
+ ],
+ "n_order_diffs": 1,
+ "tables": [
+  {
+   "label": "13-1",
+   "pdf_page": 118,
+   "status": "ruled",
+   "cols": 5,
+   "rows": 13,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch13_table13-1.md",
+   "image": "images/ch13_p0118_table13-1.png",
+   "verified": true
+  },
+  {
+   "label": "13-2",
+   "pdf_page": 120,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 8,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch13_table13-2.md",
+   "image": "images/ch13_p0120_table13-2.png",
+   "verified": true
+  },
+  {
+   "label": "13-3",
+   "pdf_page": 121,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 17,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch13_table13-3.md",
+   "image": "images/ch13_p0121_table13-3.png",
+   "verified": true
+  },
+  {
+   "label": "13-4",
+   "pdf_page": 122,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 17,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch13_table13-4.md",
+   "image": "images/ch13_p0122_table13-4.png",
+   "verified": true
+  },
+  {
+   "label": "13-5",
+   "pdf_page": 125,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 15,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch13_table13-5.md",
+   "image": "images/ch13_p0125_table13-5.png",
+   "verified": true
+  },
+  {
+   "label": "13-6",
+   "pdf_page": 126,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 13,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch13_table13-6.md",
+   "image": "images/ch13_p0126_table13-6.png",
+   "verified": true
+  },
+  {
+   "label": "13-7",
+   "pdf_page": 129,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 13,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch13_table13-7.md",
+   "image": "images/ch13_p0129_table13-7.png",
+   "verified": true
+  },
+  {
+   "label": "13-8",
+   "pdf_page": 132,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 5,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch13_table13-8.md",
+   "image": "images/ch13_p0132_table13-8.png",
+   "verified": true
+  },
+  {
+   "label": "13-9",
+   "pdf_page": 134,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 10,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch13_table13-9.md",
+   "image": "images/ch13_p0134_table13-9.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 93: display-type text kept as its own paragraph: 'Cardinal Manifestations and Presentation of Diseases PART 2'",
+  "p. 93: display-type text kept as its own paragraph: 'Section 1 Pain'"
+ ],
+ "joins": 248,
+ "pages_with_little_text": [],
+ "text_check": "FAIL",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": true
+}

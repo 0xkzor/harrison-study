@@ -1,0 +1,19 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 363: Urticaria, Angioedema, and Allergic Rhinitis. Part 3 of 5. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch363_02_urticaria-and-angioedema.md -->
+
+## TREATMENT
+
+[p. 2808]
+
+<!-- float -->
+<!-- added: printed in display type outside the running text (p. 2808) -->
+Urticaria and Angioedema
+<!-- /float -->
+
+For most forms of urticaria, H<sub>1</sub> antihistamines effectively attenuate both urtication and pruritus; long-acting, nonsedating agents, such as loratadine and fexofenadine, or low-sedating agents, such as cetirizine, generally are used first and can be increased to up to four times daily dosing. Earlier generation antihistamines, such as diphenhydramine, are sedating and induce psychomotor impairment. Their anticholinergic (muscarinic) effects include visual disturbance, urinary retention, and constipation. Some clinical practice guidelines indicate that the addition of an H<sub>2</sub> antagonist such as ranitidine or famotidine in conventional dosages and a CysLT<sub>1</sub> receptor antagonist, such as montelukast 10 mg daily, may [p. 2809] add benefit when H<sub>1</sub> antihistamines are inadequate. For chronic urticaria that fails to respond to first-line options, a monoclonal anti-IgE antibody (omalizumab) is the next line of therapy. Older agents with antihistamine properties such as doxepin, cyproheptadine, and hydroxyzine have proven effective when H<sub>1</sub> antihistamines fail but are less effective than omalizumab and are sedating. Cyclosporine is efficacious for patients with chronic spontaneous urticaria that is severe and poorly responsive to other modalities. Phase III trial data of a Btk inhibitor, remibrutinib, showed promise in the treatment of chronic spontaneous urticaria that resisted improvement with H1 antagonists.
+
+Topical glucocorticoids are of no value, and systemic glucocorticoids are generally avoided in idiopathic, allergen-induced, or inducible urticarias due to long-term toxicity. Systemic glucocorticoids are useful in the management of patients with pressure urticaria, vasculitic urticaria (especially with eosinophil prominence), idiopathic angioedema with or without urticaria, or chronic urticaria that responds poorly to conventional treatment and should be considered in any patient with debilitating disease. With persistent vasculitic urticaria, hydroxychloroquine, dapsone, or colchicine may be added to the regimen before or along with systemic glucocorticoids. In certain contexts, refractory chronic spontaneous urticaria may be treated with immunosuppressants (i.e., calcineurin inhibitors) and anti-inflammatory agents (i.e., hydroxychloroquine), though evidence is lacking.
+
+### BRADYKININ-MEDIATED ANGIOEDEMA
+
+Infusion of plasma-derived C1INH protein, a monoclonal antiplasma kallikrein antibody (lanadelumab), and a small-molecule plasma kallikrein inhibitor (berotralstat) are approved for prophylaxis of HAE attacks. Administration of plasma-derived or recombinant C1INH protein, a bradykinin 2 receptor antagonist (icatibant), or a kallikrein inhibitor (ecallantide) may be used for treatment of an acute attack of HAE. Older, less expensive preventative options include attenuated androgens, which stimulate production by the normal gene of an amount of functional C1INH. The antifibrinolytic agent ε-aminocaproic acid may be used for preoperative prophylaxis but is contraindicated in patients with thrombotic tendencies or arterial atherosclerosis. Fresh frozen plasma infusion can be used for acute attacks in a setting where newer modalities are not available. Published studies are conflicting on the efficacy of bradykinin 2 receptor antagonists and C1INH protein in the treatment of ACE inhibitor–induced angioedema. Treatment of the underlying autoimmune disease or malignancy is indicated for acquired C1INH deficiency.

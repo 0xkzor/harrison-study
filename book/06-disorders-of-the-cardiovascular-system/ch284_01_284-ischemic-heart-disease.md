@@ -1,0 +1,37 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 284: Ischemic Heart Disease. Part 1 of 7. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+
+# 284 Ischemic Heart Disease
+
+[p. 2090]
+
+Robert P. Giugliano, Elliott M. Antman, Joseph Loscalzo
+
+Ischemic heart disease (IHD) is a condition in which there is an inadequate supply of blood and oxygen to a portion of the myocardium; it typically occurs when there is an imbalance between myocardial oxygen supply and demand. The most common cause of myocardial ischemia is atherosclerotic disease of an epicardial coronary artery (or arteries) sufficient to cause a regional reduction in myocardial blood flow and inadequate perfusion of the myocardium supplied by the involved coronary artery. This chapter focuses on the chronic manifestations and treatment of IHD (sometimes referred to as chronic coronary disease or chronic coronary syndrome), while the subsequent chapters address the acute phases of IHD.
+
+### EPIDEMIOLOGY AND GLOBAL TRENDS
+
+IHD causes more deaths and disability and incurs greater economic costs than any other illness in the developed world. IHD is the most common, serious, chronic, life-threatening illness in the United States, where 20.5 million persons have IHD. Although there is regional variation, ~3–4% of the population has sustained a myocardial infarction. Genetic factors, a high-fat and energy-rich diet, smoking, and a sedentary lifestyle are associated with the emergence of IHD. In the United States and Western Europe, IHD is growing among low-income groups, but primary prevention has delayed the disease to later in life across socioeconomic groups. Despite these sobering statistics, it is worth noting that epidemiologic data show a decline in the rate of deaths due to IHD, about half of which is attributable to treatments and half to prevention by risk factor modification.
+
+Obesity, insulin resistance, and type 2 diabetes mellitus are increasing and are powerful risk factors for IHD. These trends are occurring in the general context of population growth and as a result of the increase in the average age of the world’s population. With urbanization in countries with emerging economies and a growing middle class, elements of the energy-rich Western diet are being adopted. As a result, the prevalence of risk factors for IHD and the prevalence of IHD itself are both increasing rapidly, so that in analyses of the global burden of disease, there is a shift from communicable to noncommunicable diseases, and it is estimated that globally over 200 million people live with IHD. Population subgroups that appear to be particularly affected are men in South Asian countries, especially India and the Middle East. IHD is a major contributor to the number of disability-adjusted life-years (DALYs) experienced globally.
+
+### PATHOPHYSIOLOGY
+
+Central to an understanding of the pathophysiology of myocardial ischemia is the concept of myocardial supply and demand. In normal conditions, for any given level of a demand for oxygen, the myocardium will control the supply of oxygen-rich blood to prevent underperfusion of myocytes and the subsequent development of ischemia and infarction. The major determinants of myocardial oxygen demand (MVO<sub>2</sub>) are heart rate, myocardial contractility, and myocardial wall tension (stress). An adequate supply of oxygen to the myocardium requires a satisfactory level of oxygen-carrying capacity of the blood (determined by the inspired level of oxygen, pulmonary function, and hemoglobin concentration and function) and an adequate level of coronary blood flow. Blood flows through the coronary arteries in a phasic fashion, with the majority occurring during diastole. About 75% of the total coronary resistance to flow occurs across three sets of arteries: (1) large epicardial arteries (Resistance 1 = R<sub>1</sub>), (2) prearteriolar vessels (R<sub>2</sub>), and (3) arteriolar and intramyocardial capillary vessels (R<sub>3</sub>). In the absence of significant flow-limiting atherosclerotic obstructions, R<sub>1</sub> is trivial; the major determinant of coronary resistance is found in R<sub>2</sub> and R<sub>3</sub> (Fig. 284-1). The normal coronary circulation is dominated and controlled by the heart’s requirements for oxygen. This need is met by the ability of the coronary vascular bed to vary its resistance (and, therefore, blood flow) considerably while the myocardium extracts a high and relatively fixed percentage of oxygen. Normally, intramyocardial resistance vessels demonstrate a great capacity for dilation (R<sub>2</sub> and R<sub>3</sub> decrease). The changing oxygen needs of the heart with exercise and emotional stress affect coronary [p. 2091] vascular resistance and, in this manner, regulate the supply of oxygen and substrate to the myocardium (metabolic regulation). The coronary resistance vessels also adapt to physiologic alterations in blood pressure to maintain coronary blood flow at levels appropriate to myocardial needs (autoregulation).
+
+<!-- float -->
+[p. 2090]
+
+![FIGURE 284-1](../../images/06-disorders-of-the-cardiovascular-system/ch284_p2133_fig284-1.png)
+
+FIGURE 284-1 Macrocirculation and microcirculation across segments and sizes of the arteries. The location and size of the arteries supplying blood to the heart is shown at the top. Vasomotion of the arterial segments occurs in response to the stimuli shown. The main function of each of the arterial segments is shown next, followed by a depiction of the relative resistance to antegrade flow. (Adapted from J Knuuti et al: 2019 ESC guidelines for the diagnosis and management of chronic coronary syndromes. Eur Heart J 41:407, 2020/.)
+
+Description (added): none written. Open the picture to see the figure.
+<!-- /float -->
+
+[p. 2091]
+
+By reducing the lumen of the coronary arteries, atherosclerosis limits appropriate increases in perfusion when the demand for more coronary flow occurs. When the luminal reduction is severe, myocardial perfusion in the basal state is reduced. Coronary blood flow also can be limited by spasm (see vasospastic angina in Chap. 285), arterial thrombi, and, rarely, coronary emboli as well as by ostial narrowing due to aortitis. Congenital abnormalities such as the origin of the left anterior descending coronary artery from the pulmonary artery may cause myocardial ischemia and infarction in infancy, but this cause is very rare in adults.
+
+Myocardial ischemia also can occur if myocardial oxygen demands are markedly increased and particularly when coronary blood flow may be limited, as occurs in severe left ventricular hypertrophy (LVH) due to aortic stenosis. The latter can present with angina that is indistinguishable from that caused by coronary atherosclerosis largely owing to subendocardial ischemia (Chap. 272). A reduction in the oxygen-carrying capacity of the blood, as in extremely severe anemia or in the presence of carboxyhemoglobin, rarely causes myocardial ischemia by itself but may lower the threshold for ischemia in patients with moderate coronary obstruction.
+
+Not infrequently, two or more causes of ischemia coexist in a patient, such as an increase in oxygen demand due to LVH secondary to hypertension and a reduction in oxygen supply secondary to coronary atherosclerosis and anemia. Abnormal constriction or failure of normal dilation of the coronary resistance vessels also can cause ischemia. When it causes angina, this condition is referred to as microvascular angina.

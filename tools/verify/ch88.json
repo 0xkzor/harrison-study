@@ -1,0 +1,103 @@
+{
+ "chapter": "88",
+ "title": "Pancreatic Cancer",
+ "pdf_pages": [
+  714,
+  719
+ ],
+ "printed_pages": [
+  "671",
+  "676"
+ ],
+ "files": [
+  "ch88_01_88-pancreatic-cancer.md",
+  "ch88_02_treatment.md"
+ ],
+ "words_pdf": 4857,
+ "words_book": 4857,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "88-1",
+   "pdf_page": 714,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 8,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch88_table88-1.md",
+   "image": "images/ch88_p0714_table88-1.png",
+   "verified": true
+  },
+  {
+   "label": "88-2",
+   "pdf_page": 718,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 30,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch88_table88-2.md",
+   "image": "images/ch88_p0718_table88-2.png",
+   "verified": true
+  },
+  {
+   "label": "88-3",
+   "pdf_page": 718,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 4,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch88_table88-3.md",
+   "image": "images/ch88_p0718_table88-3.png",
+   "verified": true
+  },
+  {
+   "label": "88-4",
+   "pdf_page": 719,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 6,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch88_table88-4.md",
+   "image": "images/ch88_p0719_table88-4.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 674: display-type text kept as its own paragraph: 'Pancreatic Cancer'",
+  "p. 674: text outside the normal layout kept as its own paragraph: 'RESECTABLE DISEASE (10–20%) For all patients with localized '",
+  "p. 674: text outside the normal layout kept as its own paragraph: 'Postoperative Adjuvant Therapy  A standard of care is 24 wee'",
+  "p. 674: text outside the normal layout kept as its own paragraph: 'Neoadjuvant Therapy  A newer approach is the use of neoadjuv'",
+  "p. 674: text outside the normal layout kept as its own paragraph: 'LOCALLY ADVANCED DISEASE (25–30% OF PATIENTS) For patients w'",
+  "p. 674: text outside the normal layout kept as its own paragraph: 'METASTATIC DISEASE (50–60% OF PATIENTS) The mainstay of trea'",
+  "p. 675: text outside the normal layout kept as its own paragraph: 'PATIENTS WITH A SPECIFIC MOLECULAR PROFILE IN THEIR TUMOR/GE'",
+  "p. 676: text outside the normal layout kept as its own paragraph: 'cancers); however, agents that target more common KRAS mutat'"
+ ],
+ "joins": 63,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

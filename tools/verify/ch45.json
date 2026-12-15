@@ -1,0 +1,31 @@
+{
+ "chapter": "45",
+ "title": "Palpitations",
+ "pdf_pages": [
+  334,
+  334
+ ],
+ "printed_pages": [
+  "291",
+  "291"
+ ],
+ "files": [
+  "ch45_01_45-palpitations.md",
+  "ch45_02_approach-to-the-patient.md"
+ ],
+ "words_pdf": 927,
+ "words_book": 927,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [],
+ "notes": [
+  "p. 291: display-type text kept as its own paragraph: 'Palpitations'"
+ ],
+ "joins": 21,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

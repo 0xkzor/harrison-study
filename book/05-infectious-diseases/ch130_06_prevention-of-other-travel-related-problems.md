@@ -1,0 +1,32 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 130: Health Recommendations for International Travel. Part 6 of 11. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch130_05_gastrointestinal-illness.md -->
+
+## PREVENTION OF OTHER TRAVEL-RELATED PROBLEMS
+
+[p. 1019]
+
+### ACTIVITY-SPECIFIC INFECTION RISKS
+
+Travelers should avoid direct contact with freshwater bodies (lakes, ponds, rivers) because of possible risks of leptospirosis and schistosomiasis. Schistosomiasis is endemic in Africa, Asia, and South America. Diving in African Rift Valley lakes (especially Lake Malawi) and rafting on the Nile River are popular activities that put travelers at risk for schistosomiasis. Appropriate footwear is important in tropical countries to prevent infection with Strongyloides stercoralis and hookworm as well as snakebites. Animals of all types (wild, stray, or even pets) are best avoided to minimize bite risk.
+
+Travelers who engage in casual sex, including that with commercial sex workers, should be aware that the risk of sexually transmitted infections (Chap. 141) can be high, especially when barrier protections are not used. The multinational outbreak of mpox in 2022 was spread through close (skin-to-skin) contact, largely among networks of men who have sex with men (MSM). Given the continued transmission of mpox worldwide, vaccination against mpox should be considered for travelers who may engage in high-risk activity. Injection drug use, tattooing, and even acupuncture in unhygienic settings can pose a high risk for blood-borne infections such as HIV infection and hepatitis B and C.
+
+### VENOUS THROMBOEMBOLISM
+
+Travelers are at risk for venous thromboembolism (Chap. 122), particularly after long-haul flights or other extended periods of limited mobility. General precautions for prevention include ambulation during travel, calf exercises, and aisle seating. Travelers at increased risk for venous thromboembolism may benefit from graduated compression stockings. Anticoagulation may be considered for high-risk individuals.
+
+### ALTITUDE ILLNESS
+
+Travelers to high-altitude destinations (>2500 m) should be counseled on altitude illness, and the prescription of medications for prophylaxis, such as acetazolamide, may be indicated (Chap. 475). Popular high-altitude destinations include Cusco, Peru (the usual gateway to Machu [p. 1020] Picchu), mountains that attract climbers (e.g., Mt. Kilimanjaro), and Nepal (trekking).
+
+### MOTION SICKNESS
+
+Motion sickness triggered by various modes of transportation can be significant for many travelers. Nonpharmacologic interventions can be helpful, such as avoiding known triggers, staying hydrated, getting adequate rest, and optimizing positions in vehicles near windows. For travelers with significant motion sickness history, over-the-counter and prescription antihistamines (e.g., dimenhydrinate, cyclizine, promethazine) can be effective in preventing and treating motion sickness; however, sedation and anticholinergic effects can limit their use. Nonsedating antihistamines appear to be less effective. A prescription for transdermal scopolamine patches can be helpful for susceptible travelers who anticipate prolonged risk periods (e.g., on cruises or extended bus trips), although like the antihistamines, anticholinergic and central nervous system effects are a concern with scopolamine, particularly in elderly travelers. While the evidence supporting complementary and integrative health approaches to prevent and treat motion sickness is limited or anecdotal, approaches such as acupressure bands or ginger are relatively simple to use and might have some benefit for individual travelers. Travelers should be counseled about potential drug–drug interactions between supplements and their routine medications.
+
+### JET LAG
+
+Jet lag (Chap. 33) occurs when travel across time zones causes the traveler’s circadian rhythm to become asynchronous with the local time zone. Symptoms are most significant with travel across more than three time zones and can result in poor sleep, daytime sleepiness (with poor physical and mental performance), gastrointestinal symptoms, and altered mood. Strategies to help circadian rhythms adjust to new time zones include shifting of sleep schedules prior to travel, timed light exposures after arrival, and melatonin use. Online resources to assist travelers in timing interventions to minimize jet lag are available (Table 130-2), although none has been validated in clinical trials. While caffeine use can reduce daytime drowsiness, it can also disrupt sleep. Prescription of hypnotics (e.g., zolpidem) for travel-related insomnia should generally be avoided, since adverse effects, including excessive fatigue and impaired cognition upon awakening, can be problematic during travel. When used, the lowest effective dose of a hypnotic medication should be used, and travelers should be cautioned about use during flights (when extended immobilization is problematic) or any situation when a full course of sleep is not possible. Sedative-hypnotic and anxiolytic medications are among the classes of drugs that are potentially restricted by certain countries (see “Traveling with Prescription Medications,” below).
+
+### INJURIES
+
+International travel presents numerous factors that contribute a higher risk of injuries and death. Travelers may face unfamiliar environments and language barriers and rely heavily on other people (e.g., drivers and tour operators) for protection. Furthermore, in low- and middle-income countries, safety protections that are typical in high-income countries are often less stringent, unenforced, or nonexistent. Travelers often exhibit increased risk-taking behaviors during travel, frequently in association with the use of alcohol. When injuries do occur, access to adequate trauma care can be limited. Motor vehicle accidents are a common cause of injury deaths in travelers. In addition to poor road conditions, traffic rules are often less strictly enforced overseas. Riding on motorbikes (especially without a helmet), on overcrowded public transit, in improperly maintained vehicles, and in vehicles without seatbelts should be avoided. Drowning prevention and crime avoidance are important safety topics. The U.S. State Department provides country-specific safety and security advice for U.S. travelers (Table 130-2).

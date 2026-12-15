@@ -1,0 +1,112 @@
+{
+ "chapter": "17",
+ "title": "Headache",
+ "pdf_pages": [
+  156,
+  160
+ ],
+ "printed_pages": [
+  "113",
+  "117"
+ ],
+ "files": [
+  "ch17_01_17-headache.md",
+  "ch17_02_secondary-headache.md",
+  "ch17_03_primary-headache-disorders.md",
+  "ch17_04_approach-to-the-patient.md",
+  "ch17_05_primary-care-and-headache-management.md"
+ ],
+ "words_pdf": 4720,
+ "words_book": 4720,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "17-1",
+   "pdf_page": 156,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 7,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch17_table17-1.md",
+   "image": "images/ch17_p0156_table17-1.png",
+   "verified": true
+  },
+  {
+   "label": "17-2",
+   "pdf_page": 157,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 13,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch17_table17-2.md",
+   "image": "images/ch17_p0157_table17-2.png",
+   "verified": false
+  },
+  {
+   "label": "17-3",
+   "pdf_page": 158,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 6,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch17_table17-3.md",
+   "image": "images/ch17_p0158_table17-3.png",
+   "verified": true
+  },
+  {
+   "label": "17-4",
+   "pdf_page": 159,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 2,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch17_table17-4.md",
+   "image": "images/ch17_p0159_table17-4.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "TABLE 17-2 (p. 114) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 115: display-type text kept as its own paragraph: 'Chronic Daily Headache'",
+  "p. 115: text outside the normal layout kept as its own paragraph: 'MANAGEMENT OF MEDICALLY INTRACTABLE DISABLING PRIMARY HEADAC'",
+  "p. 115: text outside the normal layout kept as its own paragraph: 'MEDICATION-RELATED AND MEDICATION-OVERUSE HEADACHE Overuse o'",
+  "p. 115: text outside the normal layout kept as its own paragraph: 'Management of Medication Overuse: Outpatients  For patients '",
+  "p. 116: text outside the normal layout kept as its own paragraph: 'Management of Medication Overuse or Treatment-Refractory Hea'",
+  "p. 116: text outside the normal layout kept as its own paragraph: 'NEW DAILY PERSISTENT HEADACHE New daily persistent headache '",
+  "p. 116: text outside the normal layout kept as its own paragraph: 'Clinical Presentation  NDPH presents with headache on most i'",
+  "p. 116: text outside the normal layout kept as its own paragraph: 'Secondary NDPH  •  Low CSF Volume Headache  In these syndrom'",
+  "p. 117: text outside the normal layout kept as its own paragraph: 'Raised CSF Pressure Headache  Raised CSF pressure is well re'",
+  "p. 117: text outside the normal layout kept as its own paragraph: 'Idiopathic Intracranial Hypertension (Pseudotumor Cerebri)  '",
+  "p. 117: text outside the normal layout kept as its own paragraph: 'Posttraumatic Headache  A traumatic event can trigger a head'",
+  "p. 117: text outside the normal layout kept as its own paragraph: 'Other Causes  In one series, one-third of patients with NDPH'",
+  "p. 117: text outside the normal layout kept as its own paragraph: 'Treatment  Treatment is largely empirical and directed at th'"
+ ],
+ "joins": 61,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

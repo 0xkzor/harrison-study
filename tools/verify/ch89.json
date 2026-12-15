@@ -1,0 +1,87 @@
+{
+ "chapter": "89",
+ "title": "Gastrointestinal Neuroendocrine Tumors",
+ "pdf_pages": [
+  719,
+  730
+ ],
+ "printed_pages": [
+  "676",
+  "687"
+ ],
+ "files": [
+  "ch89_01_incidence-and-prevalence.md",
+  "ch89_02_histologic-classification-and-molecular-features.md",
+  "ch89_03_clinical-presentation-and-management-of-localized-pancreatic.md",
+  "ch89_04_clinical-presentation-and-management-of-localized-extrapancr.md",
+  "ch89_05_clinical-presentation-diagnosis-and-evaluation-of-patients-w.md",
+  "ch89_06_management-of-symptoms-of-hormone-hypersecretion-and-the-car.md",
+  "ch89_07_hepatic-directed-therapy-for-metastatic-nets.md",
+  "ch89_08_systemic-treatment-to-control-tumor-growth.md",
+  "ch89_09_small-molecule-tyrosine-kinase-inhibitors.md"
+ ],
+ "words_pdf": 10204,
+ "words_book": 10204,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "89-1",
+   "pdf_page": 720,
+   "status": "ruled",
+   "cols": 5,
+   "rows": 5,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch89_table89-1.md",
+   "image": "images/ch89_p0720_table89-1.png",
+   "verified": true
+  },
+  {
+   "label": "89-2",
+   "pdf_page": 721,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 9,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch89_table89-2.md",
+   "image": "images/ch89_p0721_table89-2.png",
+   "verified": true
+  },
+  {
+   "label": "89-3",
+   "pdf_page": 727,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 17,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch89_table89-3.md",
+   "image": "images/ch89_p0727_table89-3.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 684: text outside the normal layout kept as its own paragraph: '<sup>a</sup>Time to tumor progression.'"
+ ],
+ "joins": 156,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

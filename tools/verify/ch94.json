@@ -1,0 +1,61 @@
+{
+ "chapter": "94",
+ "title": "Gynecologic Malignancies",
+ "pdf_pages": [
+  752,
+  758
+ ],
+ "printed_pages": [
+  "709",
+  "715"
+ ],
+ "files": [
+  "ch94_01_ovarian-cancer.md",
+  "ch94_02_treatment.md",
+  "ch94_03_fallopian-tube-cancer.md",
+  "ch94_04_cervical-cancer.md",
+  "ch94_05_uterine-cancer.md",
+  "ch94_06_treatment.md",
+  "ch94_07_gestational-trophoblastic-tumors.md",
+  "ch94_08_treatment.md"
+ ],
+ "words_pdf": 6513,
+ "words_book": 6515,
+ "words_only_in_pdf": {
+  "——Carcinoma": 1
+ },
+ "words_only_in_book": {
+  "—": 2,
+  "Carcinoma": 1
+ },
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "94-1",
+   "pdf_page": 754,
+   "status": "ruled",
+   "cols": 7,
+   "rows": 6,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch94_table94-1.md",
+   "image": "images/ch94_p0754_table94-1.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 711: display-type text kept as its own paragraph: 'Ovarian Cancer'",
+  "p. 714: display-type text kept as its own paragraph: 'Uterine Cancer'",
+  "p. 715: display-type text kept as its own paragraph: 'Invasive Trophoblastic Disease'"
+ ],
+ "joins": 102,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": true
+}

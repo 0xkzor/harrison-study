@@ -1,0 +1,8 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 459: Myasthenia Gravis and Other Diseases of the Neuromuscular Junction. Part 3 of 4. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch459_02_treatment.md -->
+
+## PROGNOSIS
+
+[p. 3633]
+
+Approximately 20% of patients with MG achieve a sustained remission and can be tapered off all immunotherapies. There does not appear to be a correlation between disease severity and likelihood of remission. Thymectomy may increase the chance of achieving remission in anti-AChR MG, but the large, randomized MGTX trial was too short in duration to examine this endpoint; rather, the results revealed only that thymectomy was efficacious and led to less use of glucocorticoids and second-line agents. Mortality from MG diminished greatly during the twentieth century, changing from a “grave” illness with mortality of nearly 70% a century ago, to 2–30% by the 1950s, with contemporary estimates in the 1–5% range. Anti-MuSK patients generally were more difficult to treat than anti-AChR MG in the past. However, recent series suggest that rituximab is effective in this subgroup, thereby reducing these risks and improving the prognosis. Nonparaneoplastic LEMS is usually responsive to immunotherapy and symptomatic treatment with pyridostigmine and 3,4-DAP. In older adults, LEMS is most often paraneoplastic, and screening for an underlying tumor is indicated (Chap. 99). Recent studies suggest that survival in patients with LEMS has improved, for uncertain reasons and likely not due to earlier diagnosis and treatment of the tumor. There is wide variability in age of onset, severity, and prognosis of the many types of CMS.

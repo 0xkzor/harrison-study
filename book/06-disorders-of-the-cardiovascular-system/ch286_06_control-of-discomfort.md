@@ -1,0 +1,26 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 286: ST-Segment Elevation Myocardial Infarction. Part 6 of 14. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch286_05_management-in-the-emergency-department.md -->
+
+## CONTROL OF DISCOMFORT
+
+[p. 2118]
+
+Sublingual nitroglycerin can be given safely to most patients with STEMI. Up to three doses of 0.4 mg should be administered at about 5-min intervals in patients with persistent ischemic symptoms. In addition to diminishing or abolishing chest discomfort, nitroglycerin may be capable of both decreasing myocardial O<sub>2</sub> demand (by lowering preload) and increasing myocardial O<sub>2</sub> supply (by dilating infarct-related coronary vessels or collateral vessels and by improving subendocardial perfusion). In patients whose initially favorable response to sublingual nitroglycerin is followed by the return of chest discomfort, particularly if accompanied by other evidence of ongoing ischemia such as further ST-segment or T-wave shifts, the use of intravenous nitroglycerin may be considered. Therapy with nitrates should be avoided in patients who present with low systolic arterial pressure (<90 mmHg) or in whom there is clinical suspicion of RV infarction (inferior infarction on ECG, elevated jugular venous pressure, clear lungs, and hypotension). Nitrates should not be administered to patients who have taken a phosphodiesterase-5 inhibitor for erectile dysfunction within the preceding 24 h because it may potentiate the hypotensive effects of nitrates. An idiosyncratic reaction to nitrates, consisting of sudden marked hypotension, sometimes occurs but can usually be reversed promptly by the rapid administration of intravenous atropine.
+
+Morphine is a very effective analgesic for the pain associated with STEMI. However, it may reduce sympathetically mediated arteriolar and venous constriction, and the resulting venous pooling may reduce cardiac output and arterial pressure. These hemodynamic disturbances usually respond promptly to elevation of the legs, but in some patients, volume expansion with intravenous saline is required. The patient may experience diaphoresis and nausea, but these events usually pass and are replaced by a feeling of well-being associated with the relief of pain. Morphine also has a vagotonic effect and may cause bradycardia or advanced degrees of heart block, particularly in patients with inferior infarction. These side effects usually respond to atropine (0.5 mg intravenously). Morphine may also slow the gastrointestinal absorption of oral medicines, which may delay the onset of action of orally administered antiplatelet therapy; however, currently available clinical data have not demonstrated an increase in the risk of adverse clinical outcomes as a result of any interaction between morphine and antiplatelet agents. Therefore, it is reasonable to use morphine in patients with STEMI to relieve pain. Morphine is administered by repetitive (every 5 min) intravenous injection of small doses (2–4 mg).
+
+Intravenous beta blockers are also useful in mitigating the ischemic pain of STEMI. These drugs control pain effectively in some patients, presumably by diminishing myocardial O<sub>2</sub> demand and hence ischemia. More important, there is evidence that intravenous beta blockers reduce the risks of reinfarction and ventricular fibrillation (see “Beta-Adrenoceptor Blockers” below). A commonly employed regimen is metoprolol, 5 mg every 2–5 min for a total of three doses, provided the patient has a heart rate >60 beats/min, systolic pressure >100 mmHg, a PR interval <0.24 s, and no signs of acute heart failure.
+
+Patient selection is important when considering beta blockers for STEMI. Oral beta blocker therapy should be initiated in the first 24 h for patients who do not have any of the following: (1) signs of acute heart failure, (2) evidence of a low-output state, (3) increased risk for cardiogenic shock, or (4) other relative contraindications to beta blockade (bradycardia, PR interval >0.24 s, second- or third-degree heart block, active asthma, or reactive airway disease). In eligible patients, 15 min after the last intravenous dose, an oral regimen is initiated with 50 mg every 6 h for 48 h, followed by 100 mg every 12 h.
+
+Unlike beta blockers, calcium antagonists are of little value in the acute setting, and there is evidence that short-acting dihydropyridines may be associated with an increased mortality risk.
+
+<!-- float -->
+[p. 2119]
+
+![FIGURE 286-5](../../images/06-disorders-of-the-cardiovascular-system/ch286_p2162_fig286-5.png)
+
+FIGURE 286-5 Reperfusion therapy for patients with ST-segment elevation myocardial infarction (STEMI). Performance of percutaneous coronary intervention (PCI) is dictated by an anatomically appropriate culprit stenosis. CABG, coronary artery bypass graft; DIDO, door-in–door-out; FMC, first medical contact; LOE, level of evidence. (Reproduced with permission from PT O’Gara: 2013 ACCF/AHA guideline for the management of ST-elevation myocardial infarction. Circulation 127:e362, 2013.)
+
+Description (added): none written. Open the picture to see the figure.
+<!-- /float -->

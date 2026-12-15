@@ -1,0 +1,17 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 20: Fever. Part 1 of 5. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+
+# 20 Fever
+
+[p. 133]
+
+Charles A. Dinarello, Neeraj K. Surana
+
+Body temperature is controlled by the hypothalamus. Neurons in both the preoptic anterior hypothalamus and the posterior hypothalamus receive two kinds of signals: one from peripheral nerves that transmit information from warmth/cold receptors in the skin and the other from the temperature of the blood bathing the region. These two types of signals are integrated by the thermoregulatory center of the hypothalamus to maintain normal temperature. In a neutral temperature environment, the human metabolic rate produces more heat than is necessary to maintain the core body temperature in the range of 36.5–37.5°C (97.7–99.5°F).
+
+## NORMAL BODY TEMPERATURES
+
+A normal body temperature is ordinarily maintained despite environmental variations because the hypothalamic thermoregulatory center balances the excess heat production derived from metabolic activity [p. 134] in muscle and the liver with heat dissipation from the skin and lungs. According to a study of >35,000 individuals ≥18 years of age seen in routine medical visits, the mean oral temperature is 36.6°C (95% confidence interval, 35.7–37.3°C). In light of this study, a temperature of >37.7°C (>99.9°F), which represents the 99th percentile for healthy individuals, defines a fever. Importantly, higher ambient temperatures are linked to higher baseline body temperatures. Additionally, body temperatures have diurnal and seasonal variation, with low levels at 8 a.m. and during summer and higher levels at 4 p.m. and during winter. Baseline temperatures are also affected by age (lower by 0.02°C for every 10-year increase in age), demographics (African-American women have temperatures 0.052°C higher than white men), and comorbid conditions (cancer is associated with 0.02°C higher temperatures; hypothyroidism is linked to temperatures lower by 0.01°C). After controlling for age, sex, race, vital signs, and comorbidities, an increase in baseline temperature of 0.15°C (or 1 standard deviation) intriguingly translates into a 0.52% absolute increase in 1-year mortality.
+
+Rectal temperatures are generally 0.4°C (0.7°F) higher than oral readings. The lower oral readings are probably attributable to mouth breathing, which is a factor in patients with respiratory infections and rapid breathing. Lower-esophageal temperatures closely reflect core temperature. Tympanic membrane thermometers measure radiant heat from the tympanic membrane and nearby ear canal and display that absolute value (unadjusted mode) or a value automatically calculated from the absolute reading on the basis of nomograms relating the radiant temperature measured to actual core temperatures obtained in clinical studies (adjusted mode). These measurements, although convenient, may be more variable than directly determined oral or rectal values. Studies in adults show that readings are lower with unadjusted-mode than with adjusted-mode tympanic membrane thermometers and that unadjusted-mode tympanic membrane values are 0.8°C (1.6°F) lower than rectal temperatures.
+
+In women who menstruate, the a.m. temperature is generally lower during the 2 weeks before ovulation; it then rises by ~0.6°C (1°F) with ovulation and stays at that level until menses occur. During the luteal phase, the amplitude of the circadian rhythm remains the same.

@@ -1,0 +1,47 @@
+{
+ "chapter": "40",
+ "title": "Cough",
+ "pdf_pages": [
+  315,
+  317
+ ],
+ "printed_pages": [
+  "272",
+  "274"
+ ],
+ "files": [
+  "ch40_01_40-cough.md"
+ ],
+ "words_pdf": 2928,
+ "words_book": 2928,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "40-1",
+   "pdf_page": 315,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 11,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch40_table40-1.md",
+   "image": "images/ch40_p0315_table40-1.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "TABLE 40-1 (p. 272) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []"
+ ],
+ "joins": 48,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

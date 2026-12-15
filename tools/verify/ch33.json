@@ -1,0 +1,78 @@
+{
+ "chapter": "33",
+ "title": "Sleep Disorders",
+ "pdf_pages": [
+  252,
+  263
+ ],
+ "printed_pages": [
+  "209",
+  "220"
+ ],
+ "files": [
+  "ch33_01_physiology-of-sleep-and-wakefulness.md",
+  "ch33_02_disorders-of-sleep-and-wakefulness.md",
+  "ch33_03_approach-to-the-patient.md",
+  "ch33_04_treatment.md",
+  "ch33_05_treatment.md",
+  "ch33_06_treatment.md"
+ ],
+ "words_pdf": 12474,
+ "words_book": 12474,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "33-1",
+   "pdf_page": 256,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 6,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch33_table33-1.md",
+   "image": "images/ch33_p0256_table33-1.png",
+   "verified": true
+  },
+  {
+   "label": "33-2",
+   "pdf_page": 259,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 4,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch33_table33-2.md",
+   "image": "images/ch33_p0259_table33-2.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 212: display-type text kept as its own paragraph: 'Sleep Disorders'",
+  "p. 215: display-type text kept as its own paragraph: 'Narcolepsy'",
+  "p. 216: display-type text kept as its own paragraph: 'Insomnia'",
+  "p. 216: text outside the normal layout kept as its own paragraph: 'TREATMENT OF MEDICAL AND PSYCHIATRIC DISEASE If the history '",
+  "p. 216: text outside the normal layout kept as its own paragraph: 'COGNITIVE BEHAVIORAL THERAPY Cognitive behavioral therapy (C'",
+  "p. 216: text outside the normal layout kept as its own paragraph: 'MEDICATIONS FOR INSOMNIA If insomnia persists after treatmen'",
+  "p. 219: display-type text kept as its own paragraph: 'Shift-Work Disorder'",
+  "p. 220: text outside the normal layout kept as its own paragraph: 'VIDEO 33-1  A typical episode of severe cataplexy. The patie'",
+  "p. 220: text outside the normal layout kept as its own paragraph: 'VIDEO 33-2  Typical aggressive movements in rapid eye moveme'",
+  "p. 220: display-type text kept as its own paragraph: 'Section 4 Disorders of Eyes, Ears, Nose,'",
+  "p. 220: display-type text kept as its own paragraph: 'and Throat'"
+ ],
+ "joins": 152,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

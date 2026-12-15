@@ -1,0 +1,10 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 496: Placebo and Nocebo Effects. Part 2 of 7. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch496_01_introduction-to-placebo-effects-a-brief-history.md -->
+
+## PLACEBO RESPONSE IN CLINICAL TRIALS
+
+[p. 3931]
+
+Placebo effects, although often thought of in the context of a placebo pill, extend to many other treatment modalities, including sham surgeries, placebo acupuncture, and placebo diets. They have been documented in numerous conditions and diseases, including pain, depression, Parkinson’s disease, anxiety disorders, cardiovascular disorders, cancer-related fatigue, asthma, and gastrointestinal disorders. Not limited to patient-reported outcomes, placebo effects can affect objective physiologic outcomes, including blood pressure measurements, immune biomarker levels, exercise endurance, and cognitive test scores.
+
+Recently, clinical trial sponsors have invested considerable resources in reducing the impact of placebo response by adjusting patient-level variables, such as reducing patient-clinician interactions and reducing patient expectations by providing neutral information about expected benefits and side effects. In conditions like Alzheimer’s disease, trialists have modeled placebo response over time and set the optimal treatment duration length to the time period beyond the 8-week period when placebo response is maximal. The placebo run-in design attempts to eliminate the influence of placebo responders by assigning all enrolled blinded patients to a placebo at the beginning of a study; patients who respond to placebo are subsequently excluded. Other more complex models, such as the sequential parallel comparison design (SPCD), randomize patients to placebo or drug at a ratio of 2:1. After a brief treatment period, placebo nonresponders are rerandomized to placebo or drug. Unlike placebo run-ins, SPCD uses all patients and, thus, should have greater power to find an effect. Still, despite these and other considerable investments, no approach reliably reduces the impact of placebo response on clinical trial failure.

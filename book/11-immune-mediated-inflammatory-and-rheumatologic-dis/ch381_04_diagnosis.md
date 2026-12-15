@@ -1,0 +1,12 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 381: Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases. Part 4 of 7. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch381_03_amyloidosis.md -->
+
+## DIAGNOSIS
+
+[p. 2935]
+
+For typical cases, physicians experienced with FMF can often make the diagnosis on clinical grounds alone. Clinical criteria sets for FMF have been shown to have high sensitivity and specificity in parts of the world where the pretest probability of FMF is high. Genetic testing can provide a useful adjunct in ambiguous cases or for physicians not experienced in FMF. Most of the more severe disease-associated FMF mutations are in exon 10 of the gene. An updated, expert-curated list of mutations (as well as benign nonpathogenic polymorphisms) for FMF and other hereditary autoinflammatory diseases can be found online at http://fmf.igh.cnrs.fr/infevers/.
+
+Genetic testing has permitted a broadening of the clinical spectrum and geographic distribution of FMF and may be of prognostic value. Most studies indicate that M694V homozygotes have an earlier age of onset and a higher frequency of arthritis, rash, and amyloidosis. In contrast, the E148Q variant in exon 2 is quite common in certain Asian populations and is more likely to affect overall levels of inflammation than to cause clinical FMF. E148Q is sometimes found in cis with exon 10 mutations, which may increase the penetrance of the exon 10 mutation. Only ~70% of patients with clinically typical FMF have two identifiable mutations in trans, consistent with the concept that FMF mutations are gain-of-function with regard to inflammasome activation, with a dosage effect. In those cases in which only a single mutation is identified, clinical judgment is very important, and sometimes a therapeutic trial of colchicine or an IL-1 inhibitor may help to confirm the diagnosis.
+
+If a patient is seen during their first attack, the differential diagnosis may be broad, although delimited by the specific organ involvement. After several attacks, the differential diagnosis may include the other hereditary recurrent fever syndromes (Table 381-1); the syndrome of periodic fever with aphthous ulcers, pharyngitis, and cervical adenopathy (PFAPA); systemic-onset juvenile rheumatoid arthritis or adult Still’s disease; porphyria; hereditary angioedema; inflammatory bowel disease; and, in women, gynecologic disorders.

@@ -1,0 +1,282 @@
+{
+ "chapter": "56",
+ "title": "Fluid and Electrolyte Disturbances",
+ "pdf_pages": [
+  387,
+  404
+ ],
+ "printed_pages": [
+  "344",
+  "361"
+ ],
+ "files": [
+  "ch56_01_sodium-and-water.md",
+  "ch56_02_treatment.md",
+  "ch56_03_sodium-disorders.md",
+  "ch56_04_treatment.md",
+  "ch56_05_treatment.md",
+  "ch56_06_potassium-disorders.md",
+  "ch56_07_treatment.md",
+  "ch56_08_treatment.md"
+ ],
+ "words_pdf": 17516,
+ "words_book": 17525,
+ "words_only_in_pdf": {
+  "K+": 1,
+  "Na+-Cl–by": 1,
+  "Cl–exchange": 1,
+  "2": 1,
+  "Na+-Cl–retention;": 1,
+  "1": 1,
+  "Na": 1,
+  "Na+-Cl–retention": 1,
+  "Cl–are": 1,
+  "": 1,
+  "O": 1,
+  "V": 1,
+  "e": 1,
+  "k": 1,
+  "β2-Adrenergic": 2,
+  "α-Adrenergic": 1,
+  "Na+/K+-ATPase:": 1,
+  "B12": 1,
+  "renin-secreting": 1,
+  "(glycyrrhetinic/glycyrrhizinic": 1,
+  "glue-sniffing": 1
+ },
+ "words_only_in_book": {
+  "by": 1,
+  "are": 1,
+  "Cl–": 2,
+  "retention": 1,
+  "Na+-Cl–": 3,
+  "exchange": 1,
+  "retention;": 1,
+  "+": 1,
+  "Nak": 1,
+  "OV1": 1,
+  "e2": 1,
+  "Na": 1,
+  "β": 2,
+  "2-Adrenergic": 2,
+  "α": 1,
+  "-Adrenergic": 1,
+  "+/K+-ATPase:": 1,
+  "B": 1,
+  "12": 1,
+  "K": 1,
+  "renin-": 1,
+  "secreting": 1,
+  "(glycyrrhetinic/": 1,
+  "glycyrrhizinic": 1,
+  "glue-": 1,
+  "sniffing": 1
+ },
+ "running_text_order_diffs": [
+  [
+   "replace",
+   [
+    "Na+-Cl–by"
+   ],
+   [
+    "Na+-Cl–",
+    "by"
+   ]
+  ],
+  [
+   "replace",
+   [
+    "Cl–exchange"
+   ],
+   [
+    "Cl–",
+    "exchange"
+   ]
+  ],
+  [
+   "replace",
+   [
+    "Na+-Cl–retention;"
+   ],
+   [
+    "Na+-Cl–",
+    "retention;"
+   ]
+  ],
+  [
+   "replace",
+   [
+    "Na+-Cl–retention"
+   ],
+   [
+    "Na+-Cl–",
+    "retention"
+   ]
+  ],
+  [
+   "replace",
+   [
+    "Cl–are"
+   ],
+   [
+    "Cl–",
+    "are"
+   ]
+  ]
+ ],
+ "n_order_diffs": 5,
+ "tables": [
+  {
+   "label": "56-1",
+   "pdf_page": 392,
+   "status": "ruled",
+   "cols": 5,
+   "rows": 2,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch56_table56-1.md",
+   "image": "images/ch56_p0392_table56-1.png",
+   "verified": true
+  },
+  {
+   "label": "56-2",
+   "pdf_page": 392,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 13,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch56_table56-2.md",
+   "image": "images/ch56_p0392_table56-2.png",
+   "verified": false
+  },
+  {
+   "label": "56-3",
+   "pdf_page": 394,
+   "status": "no-vrules",
+   "cols": 1,
+   "rows": 9,
+   "missing_words": 9,
+   "extra_words": 4,
+   "missing_sample": [
+    "Na",
+    "e",
+    "2",
+    "",
+    "O",
+    "V",
+    "1",
+    "k"
+   ],
+   "extra_sample": [
+    "Nak",
+    "OV1",
+    "e2",
+    "Na"
+   ],
+   "block_check_missing": {
+    "": 1,
+    "O": 1,
+    "V": 1,
+    "1": 1,
+    "e": 1,
+    "2": 1,
+    "Na": 2,
+    "k": 1
+   },
+   "block_check_extra": {
+    "Nak": 1,
+    "OV1": 1,
+    "e2": 1,
+    "Na": 1
+   },
+   "file": "tables/ch56_table56-3.md",
+   "image": "images/ch56_p0394_table56-3.png",
+   "verified": false
+  },
+  {
+   "label": "56-4",
+   "pdf_page": 397,
+   "status": "no-vrules+no-hrules",
+   "cols": 4,
+   "rows": 52,
+   "missing_words": 1,
+   "extra_words": 2,
+   "missing_sample": [
+    "α-"
+   ],
+   "extra_sample": [
+    "-",
+    "α"
+   ],
+   "block_check_missing": {
+    "β2-": 1,
+    "α-": 1,
+    "Na+/": 1,
+    "B12": 1,
+    "K+": 1
+   },
+   "block_check_extra": {
+    "β": 1,
+    "2-": 1,
+    "α": 1,
+    "-": 1,
+    "Na": 1,
+    "+/": 1,
+    "B": 1,
+    "12": 1,
+    "K": 1,
+    "+": 1
+   },
+   "file": "tables/ch56_table56-4.md",
+   "image": "images/ch56_p0397_table56-4.png",
+   "verified": false
+  },
+  {
+   "label": "56-5",
+   "pdf_page": 401,
+   "status": "no-vrules+no-hrules",
+   "cols": 3,
+   "rows": 58,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {
+    "β2-": 1
+   },
+   "block_check_extra": {
+    "β": 1,
+    "2-": 1
+   },
+   "file": "tables/ch56_table56-5.md",
+   "image": "images/ch56_p0401_table56-5.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "p. 346: text outside the normal layout kept as its own paragraph: '<sup>–</sup> and Cl<sup>–</sup>-OH<sup>–</sup> exchange (SLC'",
+  "p. 347: display-type text kept as its own paragraph: 'Hypovolemia'",
+  "TABLE 56-2 (p. 349) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 350: display-type text kept as its own paragraph: 'Hyponatremia'",
+  "TABLE 56-3 (p. 351) not verified: no-vrules, missing 9 ['Na', 'e', '2', '\\uf8f8\\uf8f7', 'O', 'V', '1', 'k'], extra 4 ['Nak', 'OV1', 'e2', '\\uf8f8\\uf8f7Na'], block check missing ['\\uf8f8\\uf8f7', 'O', 'V', '1', 'e', '2'] extra ['Nak', 'OV1', 'e2', '\\uf8f8\\uf8f7Na']",
+  "p. 353: display-type text kept as its own paragraph: 'Hypernatremia'",
+  "TABLE 56-4 (p. 354) not verified: no-vrules+no-hrules, missing 1 ['α-'], extra 2 ['-', 'α'], block check missing ['β2-', 'α-', 'Na+/', 'B12', 'K+'] extra ['β', '2-', 'α', '-', 'Na', '+/']",
+  "p. 356: display-type text kept as its own paragraph: 'Hypokalemia'",
+  "TABLE 56-5 (p. 358) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing ['β2-'] extra ['β', '2-']",
+  "p. 360: display-type text kept as its own paragraph: 'Hyperkalemia'"
+ ],
+ "joins": 281,
+ "pages_with_little_text": [],
+ "text_check": "FAIL",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": false
+}

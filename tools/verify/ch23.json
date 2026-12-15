@@ -1,0 +1,79 @@
+{
+ "chapter": "23",
+ "title": "Syncope",
+ "pdf_pages": [
+  198,
+  205
+ ],
+ "printed_pages": [
+  "155",
+  "162"
+ ],
+ "files": [
+  "ch23_01_23-syncope.md",
+  "ch23_02_classification.md",
+  "ch23_03_treatment.md",
+  "ch23_04_treatment.md",
+  "ch23_05_treatment.md",
+  "ch23_06_approach-to-the-patient.md"
+ ],
+ "words_pdf": 5572,
+ "words_book": 5572,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "23-1",
+   "pdf_page": 199,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 19,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch23_table23-1.md",
+   "image": "images/ch23_p0199_table23-1.png",
+   "verified": false
+  },
+  {
+   "label": "23-2",
+   "pdf_page": 201,
+   "status": "no-vrules+no-hrules",
+   "cols": 3,
+   "rows": 57,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch23_table23-2.md",
+   "image": "images/ch23_p0201_table23-2.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "TABLE 23-1 (p. 156) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "TABLE 23-2 (p. 158) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 158: display-type text kept as its own paragraph: 'Neurally Mediated Syncope'",
+  "p. 160: display-type text kept as its own paragraph: 'Orthostatic Hypotension'",
+  "p. 160: display-type text kept as its own paragraph: 'Cardiac Syncope'",
+  "p. 160: display-type text kept as its own paragraph: 'Syncope'",
+  "p. 160: text outside the normal layout kept as its own paragraph: 'DIFFERENTIAL DIAGNOSIS Syncope is easily diagnosed when the '",
+  "p. 161: text outside the normal layout kept as its own paragraph: 'INITIAL EVALUATION The goals of the initial evaluation are t'",
+  "p. 161: text outside the normal layout kept as its own paragraph: 'Laboratory Tests  Baseline laboratory blood tests are rarely'",
+  "p. 161: text outside the normal layout kept as its own paragraph: 'Autonomic Nervous System Testing (Chap. 451)  Autonomic test'",
+  "p. 161: text outside the normal layout kept as its own paragraph: 'Cardiac Evaluation  ECG monitoring is indicated for patients'",
+  "p. 161: text outside the normal layout kept as its own paragraph: 'Psychiatric Evaluation  Screening for psychiatric disorders '"
+ ],
+ "joins": 100,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

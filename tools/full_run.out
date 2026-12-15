@@ -1,0 +1,837 @@
+2026-12-14 21:49:36	p1	text_pymupdf	0 chars
+2026-12-14 21:49:36	p1	text_pdfplumber	0 chars, 0 words
+2026-12-14 21:49:36	p1	tables_auto	captions [], auto-detected 0
+2026-12-14 21:49:37	p1	images	embedded 1, saved 1, pdfplumber sees 1
+2026-12-14 21:49:37	p1	render	renders/p0001.png
+2026-12-14 21:49:37	p1	ocr_check	ONLY 0 native chars - OCR needed
+2026-12-14 21:49:37	p1	ocr_check	OCR NEEDED
+2026-12-14 21:49:37	p2	text_pymupdf	73 chars
+2026-12-14 21:49:38	p2	text_pdfplumber	70 chars, 31 words
+2026-12-14 21:49:38	p2	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:38	p2	images	embedded 1, saved 1, pdfplumber sees 1
+2026-12-14 21:49:38	p2	render	renders/p0002.png
+2026-12-14 21:49:38	p2	ocr_check	ONLY 72 native chars - OCR needed
+2026-12-14 21:49:38	p2	ocr_check	OCR NEEDED
+2026-12-14 21:49:38	p3	text_pymupdf	1435 chars
+2026-12-14 21:49:38	p3	text_pdfplumber	1431 chars, 267 words
+2026-12-14 21:49:38	p3	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:38	p3	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:49:38	p3	render	no visual content
+2026-12-14 21:49:38	p3	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:49:38	p4	text_pymupdf	1727 chars
+2026-12-14 21:49:38	p4	text_pdfplumber	1706 chars, 250 words
+2026-12-14 21:49:38	p4	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:38	p4	images	embedded 1, saved 1, pdfplumber sees 1
+2026-12-14 21:49:39	p4	render	renders/p0004.png
+2026-12-14 21:49:39	p4	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:49:39	p5	text_pymupdf	4853 chars
+2026-12-14 21:49:39	p5	text_pdfplumber	4792 chars, 673 words
+2026-12-14 21:49:39	p5	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:39	p5	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:49:39	p5	render	no visual content
+2026-12-14 21:49:39	p5	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:49:39	p6	text_pymupdf	2095 chars
+2026-12-14 21:49:40	p6	text_pdfplumber	2074 chars, 321 words
+2026-12-14 21:49:40	p6	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:40	p6	images	embedded 1, saved 1, pdfplumber sees 1
+2026-12-14 21:49:40	p6	render	renders/p0006.png
+2026-12-14 21:49:40	p6	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:49:40	p7	text_pymupdf	5671 chars
+2026-12-14 21:49:41	p7	text_pdfplumber	5500 chars, 506 words
+2026-12-14 21:49:41	p7	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:41	p7	images	embedded 1, saved 1, pdfplumber sees 1
+2026-12-14 21:49:42	p7	render	renders/p0007.png
+2026-12-14 21:49:42	p7	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:49:42	p8	text_pymupdf	5733 chars
+2026-12-14 21:49:42	p8	text_pdfplumber	5571 chars, 570 words
+2026-12-14 21:49:43	p8	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:43	p8	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:49:43	p8	render	renders/p0008.png
+2026-12-14 21:49:43	p8	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:49:43	p9	text_pymupdf	6037 chars
+2026-12-14 21:49:44	p9	text_pdfplumber	5867 chars, 583 words
+2026-12-14 21:49:44	p9	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:44	p9	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:49:44	p9	render	renders/p0009.png
+2026-12-14 21:49:44	p9	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:49:44	p10	text_pymupdf	6176 chars
+2026-12-14 21:49:45	p10	text_pdfplumber	5968 chars, 551 words
+2026-12-14 21:49:46	p10	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:46	p10	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:49:46	p10	render	renders/p0010.png
+2026-12-14 21:49:46	p10	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:49:46	p11	text_pymupdf	5771 chars
+2026-12-14 21:49:46	p11	text_pdfplumber	5564 chars, 532 words
+2026-12-14 21:49:47	p11	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:47	p11	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:49:47	p11	render	renders/p0011.png
+2026-12-14 21:49:47	p11	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:49:47	p12	text_pymupdf	6057 chars
+2026-12-14 21:49:48	p12	text_pdfplumber	5854 chars, 589 words
+2026-12-14 21:49:48	p12	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:48	p12	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:49:48	p12	render	renders/p0012.png
+2026-12-14 21:49:48	p12	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:49:49	p13	text_pymupdf	5799 chars
+2026-12-14 21:49:49	p13	text_pdfplumber	5603 chars, 578 words
+2026-12-14 21:49:50	p13	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:50	p13	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:49:50	p13	render	renders/p0013.png
+2026-12-14 21:49:50	p13	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:49:50	p14	text_pymupdf	5611 chars
+2026-12-14 21:49:50	p14	text_pdfplumber	5419 chars, 594 words
+2026-12-14 21:49:51	p14	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:51	p14	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:49:51	p14	render	renders/p0014.png
+2026-12-14 21:49:51	p14	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:49:51	p15	text_pymupdf	5962 chars
+2026-12-14 21:49:52	p15	text_pdfplumber	5759 chars, 539 words
+2026-12-14 21:49:52	p15	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:52	p15	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:49:52	p15	render	renders/p0015.png
+2026-12-14 21:49:52	p15	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:49:52	p16	text_pymupdf	6197 chars
+2026-12-14 21:49:53	p16	text_pdfplumber	5990 chars, 606 words
+2026-12-14 21:49:54	p16	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:54	p16	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:49:54	p16	render	renders/p0016.png
+2026-12-14 21:49:54	p16	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:49:54	p17	text_pymupdf	5215 chars
+2026-12-14 21:49:54	p17	text_pdfplumber	5039 chars, 538 words
+2026-12-14 21:49:55	p17	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:55	p17	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:49:55	p17	render	renders/p0017.png
+2026-12-14 21:49:55	p17	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:49:55	p18	text_pymupdf	1702 chars
+2026-12-14 21:49:55	p18	text_pdfplumber	1651 chars, 164 words
+2026-12-14 21:49:55	p18	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:55	p18	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:49:55	p18	render	no visual content
+2026-12-14 21:49:55	p18	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:49:55	p19	text_pymupdf	3304 chars
+2026-12-14 21:49:56	p19	text_pdfplumber	3159 chars, 474 words
+2026-12-14 21:49:56	p19	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:56	p19	images	embedded 1, saved 1, pdfplumber sees 1
+2026-12-14 21:49:56	p19	render	renders/p0019.png
+2026-12-14 21:49:56	p19	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:49:57	p20	text_pymupdf	6422 chars
+2026-12-14 21:49:57	p20	text_pdfplumber	6342 chars, 830 words
+2026-12-14 21:49:58	p20	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:58	p20	images	embedded 1, saved 1, pdfplumber sees 1
+2026-12-14 21:49:58	p20	render	renders/p0020.png
+2026-12-14 21:49:58	p20	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:49:58	p21	text_pymupdf	6606 chars
+2026-12-14 21:49:59	p21	text_pdfplumber	6521 chars, 866 words
+2026-12-14 21:49:59	p21	tables_auto	captions [], auto-detected 1
+2026-12-14 21:49:59	p21	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:49:59	p21	render	no visual content
+2026-12-14 21:49:59	p21	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:49:59	p22	text_pymupdf	6329 chars
+2026-12-14 21:50:00	p22	text_pdfplumber	6245 chars, 828 words
+2026-12-14 21:50:01	p22	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:01	p22	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:01	p22	render	no visual content
+2026-12-14 21:50:01	p22	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:01	p23	text_pymupdf	7081 chars
+2026-12-14 21:50:01	p23	text_pdfplumber	6998 chars, 911 words
+2026-12-14 21:50:02	p23	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:02	p23	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:02	p23	render	no visual content
+2026-12-14 21:50:02	p23	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:02	p24	text_pymupdf	6608 chars
+2026-12-14 21:50:03	p24	text_pdfplumber	6529 chars, 879 words
+2026-12-14 21:50:03	p24	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:03	p24	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:03	p24	render	no visual content
+2026-12-14 21:50:03	p24	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:03	p25	text_pymupdf	6820 chars
+2026-12-14 21:50:04	p25	text_pdfplumber	6730 chars, 915 words
+2026-12-14 21:50:05	p25	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:05	p25	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:05	p25	render	no visual content
+2026-12-14 21:50:05	p25	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:05	p26	text_pymupdf	6337 chars
+2026-12-14 21:50:05	p26	text_pdfplumber	6259 chars, 819 words
+2026-12-14 21:50:06	p26	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:06	p26	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:06	p26	render	no visual content
+2026-12-14 21:50:06	p26	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:06	p27	text_pymupdf	6513 chars
+2026-12-14 21:50:06	p27	text_pdfplumber	6432 chars, 861 words
+2026-12-14 21:50:07	p27	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:07	p27	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:07	p27	render	no visual content
+2026-12-14 21:50:07	p27	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:07	p28	text_pymupdf	6268 chars
+2026-12-14 21:50:07	p28	text_pdfplumber	6185 chars, 825 words
+2026-12-14 21:50:08	p28	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:08	p28	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:08	p28	render	no visual content
+2026-12-14 21:50:08	p28	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:08	p29	text_pymupdf	6630 chars
+2026-12-14 21:50:08	p29	text_pdfplumber	6545 chars, 883 words
+2026-12-14 21:50:09	p29	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:09	p29	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:09	p29	render	no visual content
+2026-12-14 21:50:09	p29	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:09	p30	text_pymupdf	6583 chars
+2026-12-14 21:50:10	p30	text_pdfplumber	6503 chars, 865 words
+2026-12-14 21:50:10	p30	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:10	p30	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:10	p30	render	no visual content
+2026-12-14 21:50:10	p30	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:10	p31	text_pymupdf	6596 chars
+2026-12-14 21:50:10	p31	text_pdfplumber	6514 chars, 875 words
+2026-12-14 21:50:11	p31	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:11	p31	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:11	p31	render	no visual content
+2026-12-14 21:50:11	p31	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:11	p32	text_pymupdf	6835 chars
+2026-12-14 21:50:12	p32	text_pdfplumber	6748 chars, 920 words
+2026-12-14 21:50:12	p32	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:12	p32	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:12	p32	render	no visual content
+2026-12-14 21:50:12	p32	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:12	p33	text_pymupdf	6494 chars
+2026-12-14 21:50:13	p33	text_pdfplumber	6407 chars, 861 words
+2026-12-14 21:50:13	p33	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:13	p33	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:13	p33	render	no visual content
+2026-12-14 21:50:13	p33	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:13	p34	text_pymupdf	6679 chars
+2026-12-14 21:50:14	p34	text_pdfplumber	6596 chars, 891 words
+2026-12-14 21:50:14	p34	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:14	p34	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:14	p34	render	no visual content
+2026-12-14 21:50:14	p34	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:14	p35	text_pymupdf	6630 chars
+2026-12-14 21:50:15	p35	text_pdfplumber	6547 chars, 881 words
+2026-12-14 21:50:15	p35	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:15	p35	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:15	p35	render	no visual content
+2026-12-14 21:50:15	p35	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:15	p36	text_pymupdf	6911 chars
+2026-12-14 21:50:16	p36	text_pdfplumber	6826 chars, 898 words
+2026-12-14 21:50:16	p36	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:16	p36	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:17	p36	render	no visual content
+2026-12-14 21:50:17	p36	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:17	p37	text_pymupdf	6576 chars
+2026-12-14 21:50:17	p37	text_pdfplumber	6495 chars, 862 words
+2026-12-14 21:50:18	p37	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:18	p37	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:18	p37	render	no visual content
+2026-12-14 21:50:18	p37	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:18	p38	text_pymupdf	6759 chars
+2026-12-14 21:50:18	p38	text_pdfplumber	6677 chars, 888 words
+2026-12-14 21:50:19	p38	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:19	p38	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:19	p38	render	no visual content
+2026-12-14 21:50:19	p38	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:19	p39	text_pymupdf	6374 chars
+2026-12-14 21:50:19	p39	text_pdfplumber	6295 chars, 843 words
+2026-12-14 21:50:20	p39	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:20	p39	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:20	p39	render	no visual content
+2026-12-14 21:50:20	p39	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:20	p40	text_pymupdf	6388 chars
+2026-12-14 21:50:20	p40	text_pdfplumber	6304 chars, 834 words
+2026-12-14 21:50:21	p40	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:21	p40	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:21	p40	render	no visual content
+2026-12-14 21:50:21	p40	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:21	p41	text_pymupdf	6119 chars
+2026-12-14 21:50:21	p41	text_pdfplumber	6045 chars, 816 words
+2026-12-14 21:50:22	p41	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:22	p41	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:22	p41	render	no visual content
+2026-12-14 21:50:22	p41	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:22	p42	text_pymupdf	9341 chars
+2026-12-14 21:50:23	p42	text_pdfplumber	9240 chars, 1373 words
+2026-12-14 21:50:23	p42	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:24	p42	images	embedded 1, saved 1, pdfplumber sees 1
+2026-12-14 21:50:24	p42	render	renders/p0042.png
+2026-12-14 21:50:24	p42	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:24	p43	text_pymupdf	2564 chars
+2026-12-14 21:50:24	p43	text_pdfplumber	2548 chars, 354 words
+2026-12-14 21:50:24	p43	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:24	p43	images	embedded 1, saved 1, pdfplumber sees 1
+2026-12-14 21:50:25	p43	render	renders/p0043.png
+2026-12-14 21:50:25	p43	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:25	p44	text_pymupdf	7007 chars
+2026-12-14 21:50:25	p44	text_pdfplumber	6922 chars, 1051 words
+2026-12-14 21:50:26	p44	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:26	p44	images	ERROR xref 4750: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:50:26	p44	images	ERROR xref 60205: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:50:26	p44	images	embedded 3, saved 1, pdfplumber sees 3
+2026-12-14 21:50:26	p44	render	renders/p0044.png
+2026-12-14 21:50:26	p44	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:27	p45	text_pymupdf	9192 chars
+2026-12-14 21:50:27	p45	text_pdfplumber	9075 chars, 1366 words
+2026-12-14 21:50:28	p45	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:28	p45	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:28	p45	render	no visual content
+2026-12-14 21:50:28	p45	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:28	p46	text_pymupdf	9473 chars
+2026-12-14 21:50:29	p46	text_pdfplumber	9360 chars, 1364 words
+2026-12-14 21:50:30	p46	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:30	p46	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:30	p46	render	no visual content
+2026-12-14 21:50:30	p46	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:30	p47	text_pymupdf	9497 chars
+2026-12-14 21:50:31	p47	text_pdfplumber	9394 chars, 1363 words
+2026-12-14 21:50:32	p47	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:32	p47	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:32	p47	render	no visual content
+2026-12-14 21:50:32	p47	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:32	p48	text_pymupdf	9144 chars
+2026-12-14 21:50:33	p48	text_pdfplumber	9035 chars, 1401 words
+2026-12-14 21:50:34	p48	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:34	p48	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:34	p48	render	no visual content
+2026-12-14 21:50:34	p48	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:34	p49	text_pymupdf	9357 chars
+2026-12-14 21:50:35	p49	text_pdfplumber	9245 chars, 1430 words
+2026-12-14 21:50:36	p49	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:36	p49	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:36	p49	render	no visual content
+2026-12-14 21:50:36	p49	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:36	p50	text_pymupdf	9323 chars
+2026-12-14 21:50:37	p50	text_pdfplumber	9213 chars, 1395 words
+2026-12-14 21:50:37	p50	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:37	p50	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:37	p50	render	no visual content
+2026-12-14 21:50:37	p50	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:37	p51	text_pymupdf	7380 chars
+2026-12-14 21:50:38	p51	text_pdfplumber	7287 chars, 1150 words
+2026-12-14 21:50:39	p51	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:39	p51	images	ERROR xref 4750: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:50:39	p51	images	embedded 1, saved 0, pdfplumber sees 1
+2026-12-14 21:50:39	p51	render	renders/p0051.png
+2026-12-14 21:50:39	p51	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:39	p52	text_pymupdf	9073 chars
+2026-12-14 21:50:40	p52	text_pdfplumber	8964 chars, 1354 words
+2026-12-14 21:50:40	p52	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:40	p52	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:40	p52	render	no visual content
+2026-12-14 21:50:40	p52	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:40	p53	text_pymupdf	8782 chars
+2026-12-14 21:50:41	p53	text_pdfplumber	8677 chars, 1311 words
+2026-12-14 21:50:42	p53	tables_auto	captions ['2-1'], auto-detected 1
+2026-12-14 21:50:42	p53	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:42	p53	render	renders/p0053.png
+2026-12-14 21:50:42	p53	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:42	p54	text_pymupdf	9181 chars
+2026-12-14 21:50:43	p54	text_pdfplumber	9071 chars, 1366 words
+2026-12-14 21:50:44	p54	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:44	p54	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:44	p54	render	no visual content
+2026-12-14 21:50:44	p54	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:44	p55	text_pymupdf	8488 chars
+2026-12-14 21:50:45	p55	text_pdfplumber	8421 chars, 1291 words
+2026-12-14 21:50:45	p55	tables_auto	captions ['2-2'], auto-detected 1
+2026-12-14 21:50:45	p55	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:46	p55	render	renders/p0055.png
+2026-12-14 21:50:46	p55	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:46	p56	text_pymupdf	8460 chars
+2026-12-14 21:50:46	p56	text_pdfplumber	8361 chars, 1254 words
+2026-12-14 21:50:47	p56	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:47	p56	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:47	p56	render	no visual content
+2026-12-14 21:50:47	p56	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:47	p57	text_pymupdf	8776 chars
+2026-12-14 21:50:48	p57	text_pdfplumber	8673 chars, 1326 words
+2026-12-14 21:50:49	p57	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:49	p57	images	ERROR xref 4750: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:50:49	p57	images	embedded 1, saved 0, pdfplumber sees 1
+2026-12-14 21:50:49	p57	render	renders/p0057.png
+2026-12-14 21:50:49	p57	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:49	p58	text_pymupdf	5707 chars
+2026-12-14 21:50:50	p58	text_pdfplumber	5674 chars, 866 words
+2026-12-14 21:50:50	p58	tables_auto	captions ['3-1'], auto-detected 1
+2026-12-14 21:50:50	p58	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:51	p58	render	renders/p0058.png
+2026-12-14 21:50:51	p58	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:51	p59	text_pymupdf	9075 chars
+2026-12-14 21:50:51	p59	text_pdfplumber	8967 chars, 1325 words
+2026-12-14 21:50:52	p59	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:52	p59	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:52	p59	render	no visual content
+2026-12-14 21:50:52	p59	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:52	p60	text_pymupdf	8354 chars
+2026-12-14 21:50:53	p60	text_pdfplumber	8251 chars, 1213 words
+2026-12-14 21:50:54	p60	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:54	p60	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:54	p60	render	no visual content
+2026-12-14 21:50:54	p60	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:54	p61	text_pymupdf	7543 chars
+2026-12-14 21:50:54	p61	text_pdfplumber	7487 chars, 1208 words
+2026-12-14 21:50:55	p61	tables_auto	captions ['3-2'], auto-detected 1
+2026-12-14 21:50:55	p61	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:55	p61	render	renders/p0061.png
+2026-12-14 21:50:55	p61	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:55	p62	text_pymupdf	8622 chars
+2026-12-14 21:50:56	p62	text_pdfplumber	8520 chars, 1313 words
+2026-12-14 21:50:57	p62	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:57	p62	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:50:57	p62	render	no visual content
+2026-12-14 21:50:57	p62	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:57	p63	text_pymupdf	7970 chars
+2026-12-14 21:50:57	p63	text_pdfplumber	7881 chars, 1111 words
+2026-12-14 21:50:58	p63	tables_auto	captions [], auto-detected 1
+2026-12-14 21:50:58	p63	images	ERROR xref 4750: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:50:58	p63	images	embedded 1, saved 0, pdfplumber sees 1
+2026-12-14 21:50:58	p63	render	renders/p0063.png
+2026-12-14 21:50:58	p63	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:50:58	p64	text_pymupdf	9332 chars
+2026-12-14 21:50:59	p64	text_pdfplumber	9222 chars, 1417 words
+2026-12-14 21:51:01	p64	tables_auto	captions [], auto-detected 1
+2026-12-14 21:51:01	p64	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:51:01	p64	render	no visual content
+2026-12-14 21:51:01	p64	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:51:01	p65	text_pymupdf	9354 chars
+2026-12-14 21:51:02	p65	text_pdfplumber	9245 chars, 1350 words
+2026-12-14 21:51:03	p65	tables_auto	captions [], auto-detected 1
+2026-12-14 21:51:03	p65	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:51:03	p65	render	no visual content
+2026-12-14 21:51:03	p65	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:51:03	p66	text_pymupdf	9141 chars
+2026-12-14 21:51:04	p66	text_pdfplumber	9025 chars, 1333 words
+2026-12-14 21:51:06	p66	tables_auto	captions [], auto-detected 1
+2026-12-14 21:51:06	p66	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:51:06	p66	render	no visual content
+2026-12-14 21:51:06	p66	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:51:06	p67	text_pymupdf	6767 chars
+2026-12-14 21:51:06	p67	text_pdfplumber	6687 chars, 1069 words
+2026-12-14 21:51:07	p67	tables_auto	captions ['4-1'], auto-detected 1
+2026-12-14 21:51:07	p67	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:51:07	p67	render	renders/p0067.png
+2026-12-14 21:51:07	p67	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:51:07	p68	text_pymupdf	6609 chars
+2026-12-14 21:51:08	p68	text_pdfplumber	6525 chars, 1110 words
+2026-12-14 21:51:10	p68	tables_auto	captions [], auto-detected 1
+2026-12-14 21:51:10	p68	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:51:10	p68	render	renders/p0068.png
+2026-12-14 21:51:10	p68	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:51:10	p69	text_pymupdf	8203 chars
+2026-12-14 21:51:11	p69	text_pdfplumber	8111 chars, 1210 words
+2026-12-14 21:51:12	p69	tables_auto	captions ['4-2'], auto-detected 1
+2026-12-14 21:51:12	p69	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:51:12	p69	render	renders/p0069.png
+2026-12-14 21:51:12	p69	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:51:13	p70	text_pymupdf	8764 chars
+2026-12-14 21:51:14	p70	text_pdfplumber	8660 chars, 1324 words
+2026-12-14 21:51:16	p70	tables_auto	captions [], auto-detected 1
+2026-12-14 21:51:16	p70	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:51:16	p70	render	no visual content
+2026-12-14 21:51:16	p70	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:51:16	p71	text_pymupdf	9189 chars
+2026-12-14 21:51:17	p71	text_pdfplumber	9082 chars, 1364 words
+2026-12-14 21:51:18	p71	tables_auto	captions [], auto-detected 1
+2026-12-14 21:51:18	p71	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:51:18	p71	render	no visual content
+2026-12-14 21:51:18	p71	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:51:18	p72	text_pymupdf	8224 chars
+2026-12-14 21:51:19	p72	text_pdfplumber	8133 chars, 1241 words
+2026-12-14 21:51:20	p72	tables_auto	captions [], auto-detected 1
+2026-12-14 21:51:20	p72	images	ERROR xref 4750: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:51:20	p72	images	embedded 1, saved 0, pdfplumber sees 1
+2026-12-14 21:51:20	p72	render	renders/p0072.png
+2026-12-14 21:51:20	p72	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:51:21	p73	text_pymupdf	4578 chars
+2026-12-14 21:51:21	p73	text_pdfplumber	4525 chars, 677 words
+2026-12-14 21:51:22	p73	tables_auto	captions [], auto-detected 1
+2026-12-14 21:51:22	p73	images	embedded 33, saved 33, pdfplumber sees 33
+2026-12-14 21:51:22	p73	render	renders/p0073.png
+2026-12-14 21:51:22	p73	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:51:22	p74	text_pymupdf	7055 chars
+2026-12-14 21:51:23	p74	text_pdfplumber	6974 chars, 1015 words
+2026-12-14 21:51:24	p74	tables_auto	captions [], auto-detected 1
+2026-12-14 21:51:24	p74	images	embedded 4, saved 4, pdfplumber sees 4
+2026-12-14 21:51:24	p74	render	renders/p0074.png
+2026-12-14 21:51:24	p74	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:51:25	p75	text_pymupdf	6310 chars
+2026-12-14 21:51:32	p75	text_pdfplumber	6245 chars, 910 words
+2026-12-14 21:51:32	p75	tables_auto	captions [], auto-detected 1
+2026-12-14 21:51:32	p75	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:51:33	p75	render	renders/p0075.png
+2026-12-14 21:51:33	p75	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:51:33	p76	text_pymupdf	2931 chars
+2026-12-14 21:51:33	p76	text_pdfplumber	2931 chars, 444 words
+2026-12-14 21:51:34	p76	tables_auto	captions [], auto-detected 1
+2026-12-14 21:51:34	p76	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:51:34	p76	render	renders/p0076.png
+2026-12-14 21:51:34	p76	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:51:36	p77	text_pymupdf	3208 chars
+2026-12-14 21:52:50	p77	text_pdfplumber	3180 chars, 452 words
+2026-12-14 21:52:51	p77	tables_auto	captions [], auto-detected 1
+2026-12-14 21:52:52	p77	images	embedded 7, saved 7, pdfplumber sees 7
+2026-12-14 21:52:56	p77	render	renders/p0077.png
+2026-12-14 21:52:56	p77	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:52:56	p78	text_pymupdf	9130 chars
+2026-12-14 21:52:57	p78	text_pdfplumber	9022 chars, 1305 words
+2026-12-14 21:52:58	p78	tables_auto	captions [], auto-detected 1
+2026-12-14 21:52:58	p78	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:52:58	p78	render	no visual content
+2026-12-14 21:52:58	p78	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:52:58	p79	text_pymupdf	5793 chars
+2026-12-14 21:53:27	p79	text_pdfplumber	5733 chars, 848 words
+2026-12-14 21:53:28	p79	tables_auto	captions [], auto-detected 1
+2026-12-14 21:53:28	p79	images	ERROR xref 4980: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:53:28	p79	images	ERROR xref 4983: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:53:28	p79	images	ERROR xref 4985: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:53:28	p79	images	ERROR xref 4988: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:53:28	p79	images	ERROR xref 4991: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:53:28	p79	images	ERROR xref 4992: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:53:28	p79	images	ERROR xref 4995: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:53:28	p79	images	ERROR xref 4996: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:53:28	p79	images	ERROR xref 4997: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:53:28	p79	images	ERROR xref 4998: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:53:28	p79	images	ERROR xref 5001: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:53:28	p79	images	ERROR xref 5006: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:53:28	p79	images	ERROR xref 5011: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:53:28	p79	images	ERROR xref 5013: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:53:28	p79	images	embedded 34, saved 20, pdfplumber sees 34
+2026-12-14 21:53:29	p79	render	renders/p0079.png
+2026-12-14 21:53:29	p79	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:53:29	p80	text_pymupdf	7846 chars
+2026-12-14 21:53:30	p80	text_pdfplumber	7765 chars, 1182 words
+2026-12-14 21:53:31	p80	tables_auto	captions ['6-1', '6-2'], auto-detected 1
+2026-12-14 21:53:31	p80	images	ERROR xref 4750: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:53:31	p80	images	embedded 2, saved 1, pdfplumber sees 2
+2026-12-14 21:53:31	p80	render	renders/p0080.png
+2026-12-14 21:53:31	p80	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:53:31	p81	text_pymupdf	8266 chars
+2026-12-14 21:53:32	p81	text_pdfplumber	8159 chars, 1282 words
+2026-12-14 21:53:33	p81	tables_auto	captions ['6-3'], auto-detected 1
+2026-12-14 21:53:33	p81	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:53:34	p81	render	renders/p0081.png
+2026-12-14 21:53:34	p81	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:53:34	p82	text_pymupdf	5769 chars
+2026-12-14 21:53:35	p82	text_pdfplumber	5693 chars, 840 words
+2026-12-14 21:53:36	p82	tables_auto	captions ['6-4'], auto-detected 1
+2026-12-14 21:53:36	p82	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:53:37	p82	render	renders/p0082.png
+2026-12-14 21:53:37	p82	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:53:37	p83	text_pymupdf	6316 chars
+2026-12-14 21:53:37	p83	text_pdfplumber	6165 chars, 929 words
+2026-12-14 21:53:38	p83	tables_auto	captions ['6-6', '6-5'], auto-detected 1
+2026-12-14 21:53:38	p83	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:53:39	p83	render	renders/p0083.png
+2026-12-14 21:53:39	p83	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:53:39	p84	text_pymupdf	5091 chars
+2026-12-14 21:53:39	p84	text_pdfplumber	5038 chars, 788 words
+2026-12-14 21:53:40	p84	tables_auto	captions ['6-7'], auto-detected 1
+2026-12-14 21:53:40	p84	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:53:40	p84	render	renders/p0084.png
+2026-12-14 21:53:40	p84	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:53:40	p85	text_pymupdf	7775 chars
+2026-12-14 21:53:43	p85	text_pdfplumber	7680 chars, 1273 words
+2026-12-14 21:53:44	p85	tables_auto	captions [], auto-detected 1
+2026-12-14 21:53:44	p85	images	ERROR xref 4750: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:53:44	p85	images	embedded 1, saved 0, pdfplumber sees 1
+2026-12-14 21:53:44	p85	render	renders/p0085.png
+2026-12-14 21:53:44	p85	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:53:44	p86	text_pymupdf	8930 chars
+2026-12-14 21:53:45	p86	text_pdfplumber	8823 chars, 1399 words
+2026-12-14 21:53:46	p86	tables_auto	captions [], auto-detected 1
+2026-12-14 21:53:46	p86	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:53:46	p86	render	no visual content
+2026-12-14 21:53:46	p86	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:53:46	p87	text_pymupdf	7174 chars
+2026-12-14 21:53:47	p87	text_pdfplumber	7208 chars, 1126 words
+2026-12-14 21:53:48	p87	tables_auto	captions [], auto-detected 1
+2026-12-14 21:53:48	p87	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:53:48	p87	render	renders/p0087.png
+2026-12-14 21:53:48	p87	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:53:48	p88	text_pymupdf	8710 chars
+2026-12-14 21:53:49	p88	text_pdfplumber	8616 chars, 1255 words
+2026-12-14 21:53:50	p88	tables_auto	captions [], auto-detected 1
+2026-12-14 21:53:50	p88	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:53:50	p88	render	no visual content
+2026-12-14 21:53:50	p88	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:53:50	p89	text_pymupdf	7889 chars
+2026-12-14 21:53:51	p89	text_pdfplumber	7787 chars, 1263 words
+2026-12-14 21:53:52	p89	tables_auto	captions [], auto-detected 1
+2026-12-14 21:53:52	p89	images	ERROR xref 4750: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:53:52	p89	images	embedded 1, saved 0, pdfplumber sees 1
+2026-12-14 21:53:52	p89	render	renders/p0089.png
+2026-12-14 21:53:52	p89	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:53:53	p90	text_pymupdf	7584 chars
+2026-12-14 21:53:53	p90	text_pdfplumber	7504 chars, 1124 words
+2026-12-14 21:53:54	p90	tables_auto	captions ['8-1'], auto-detected 1
+2026-12-14 21:53:54	p90	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:53:54	p90	render	renders/p0090.png
+2026-12-14 21:53:54	p90	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:53:54	p91	text_pymupdf	6178 chars
+2026-12-14 21:53:55	p91	text_pdfplumber	6120 chars, 959 words
+2026-12-14 21:53:56	p91	tables_auto	captions ['8-2', '8-3'], auto-detected 1
+2026-12-14 21:53:56	p91	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:53:56	p91	render	renders/p0091.png
+2026-12-14 21:53:56	p91	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:53:56	p92	text_pymupdf	7921 chars
+2026-12-14 21:53:57	p92	text_pdfplumber	7841 chars, 1263 words
+2026-12-14 21:53:58	p92	tables_auto	captions ['8-4'], auto-detected 1
+2026-12-14 21:53:58	p92	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:53:59	p92	render	renders/p0092.png
+2026-12-14 21:53:59	p92	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:53:59	p93	text_pymupdf	6600 chars
+2026-12-14 21:53:59	p93	text_pdfplumber	6540 chars, 957 words
+2026-12-14 21:54:00	p93	tables_auto	captions ['8-5'], auto-detected 1
+2026-12-14 21:54:00	p93	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:01	p93	render	renders/p0093.png
+2026-12-14 21:54:01	p93	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:01	p94	text_pymupdf	8378 chars
+2026-12-14 21:54:02	p94	text_pdfplumber	8274 chars, 1329 words
+2026-12-14 21:54:03	p94	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:03	p94	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:03	p94	render	no visual content
+2026-12-14 21:54:03	p94	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:03	p95	text_pymupdf	5801 chars
+2026-12-14 21:54:04	p95	text_pdfplumber	5719 chars, 880 words
+2026-12-14 21:54:05	p95	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:05	p95	images	ERROR xref 4750: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:54:05	p95	images	embedded 8, saved 7, pdfplumber sees 8
+2026-12-14 21:54:05	p95	render	renders/p0095.png
+2026-12-14 21:54:05	p95	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:05	p96	text_pymupdf	8933 chars
+2026-12-14 21:54:07	p96	text_pdfplumber	8834 chars, 1277 words
+2026-12-14 21:54:07	p96	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:07	p96	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:07	p96	render	no visual content
+2026-12-14 21:54:07	p96	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:07	p97	text_pymupdf	3075 chars
+2026-12-14 21:54:09	p97	text_pdfplumber	3048 chars, 452 words
+2026-12-14 21:54:09	p97	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:09	p97	images	ERROR xref 5705: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:54:09	p97	images	ERROR xref 5710: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:54:09	p97	images	embedded 20, saved 18, pdfplumber sees 20
+2026-12-14 21:54:10	p97	render	renders/p0097.png
+2026-12-14 21:54:10	p97	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:10	p98	text_pymupdf	8280 chars
+2026-12-14 21:54:11	p98	text_pdfplumber	8182 chars, 1202 words
+2026-12-14 21:54:12	p98	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:12	p98	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:12	p98	render	no visual content
+2026-12-14 21:54:12	p98	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:12	p99	text_pymupdf	7665 chars
+2026-12-14 21:54:13	p99	text_pdfplumber	7570 chars, 1124 words
+2026-12-14 21:54:14	p99	tables_auto	captions ['10-1'], auto-detected 1
+2026-12-14 21:54:14	p99	images	ERROR xref 4750: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:54:14	p99	images	embedded 1, saved 0, pdfplumber sees 1
+2026-12-14 21:54:14	p99	render	renders/p0099.png
+2026-12-14 21:54:14	p99	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:14	p100	text_pymupdf	7526 chars
+2026-12-14 21:54:14	p100	text_pdfplumber	7441 chars, 1102 words
+2026-12-14 21:54:15	p100	tables_auto	captions ['10-2', '10-3'], auto-detected 1
+2026-12-14 21:54:15	p100	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:15	p100	render	renders/p0100.png
+2026-12-14 21:54:15	p100	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:16	p101	text_pymupdf	6728 chars
+2026-12-14 21:54:16	p101	text_pdfplumber	6678 chars, 927 words
+2026-12-14 21:54:17	p101	tables_auto	captions ['10-3'], auto-detected 1
+2026-12-14 21:54:17	p101	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:17	p101	render	renders/p0101.png
+2026-12-14 21:54:17	p101	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:17	p102	text_pymupdf	7408 chars
+2026-12-14 21:54:18	p102	text_pdfplumber	7313 chars, 1043 words
+2026-12-14 21:54:19	p102	tables_auto	captions ['10-5', '10-4'], auto-detected 1
+2026-12-14 21:54:19	p102	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:19	p102	render	renders/p0102.png
+2026-12-14 21:54:19	p102	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:19	p103	text_pymupdf	8314 chars
+2026-12-14 21:54:20	p103	text_pdfplumber	8213 chars, 1172 words
+2026-12-14 21:54:20	p103	tables_auto	captions ['10-6'], auto-detected 1
+2026-12-14 21:54:20	p103	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:21	p103	render	renders/p0103.png
+2026-12-14 21:54:21	p103	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:21	p104	text_pymupdf	5580 chars
+2026-12-14 21:54:21	p104	text_pdfplumber	5515 chars, 859 words
+2026-12-14 21:54:22	p104	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:22	p104	images	ERROR xref 4750: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:54:22	p104	images	embedded 1, saved 0, pdfplumber sees 1
+2026-12-14 21:54:22	p104	render	renders/p0104.png
+2026-12-14 21:54:22	p104	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:22	p105	text_pymupdf	4975 chars
+2026-12-14 21:54:22	p105	text_pdfplumber	4922 chars, 739 words
+2026-12-14 21:54:23	p105	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:23	p105	images	embedded 1, saved 1, pdfplumber sees 1
+2026-12-14 21:54:23	p105	render	renders/p0105.png
+2026-12-14 21:54:23	p105	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:23	p106	text_pymupdf	4682 chars
+2026-12-14 21:54:23	p106	text_pdfplumber	4669 chars, 717 words
+2026-12-14 21:54:24	p106	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:24	p106	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:24	p106	render	renders/p0106.png
+2026-12-14 21:54:24	p106	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:24	p107	text_pymupdf	7658 chars
+2026-12-14 21:54:25	p107	text_pdfplumber	7599 chars, 1124 words
+2026-12-14 21:54:25	p107	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:25	p107	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:26	p107	render	renders/p0107.png
+2026-12-14 21:54:26	p107	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:26	p108	text_pymupdf	2884 chars
+2026-12-14 21:54:26	p108	text_pdfplumber	2875 chars, 480 words
+2026-12-14 21:54:26	p108	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:26	p108	images	embedded 1, saved 1, pdfplumber sees 1
+2026-12-14 21:54:27	p108	render	renders/p0108.png
+2026-12-14 21:54:27	p108	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:27	p109	text_pymupdf	7495 chars
+2026-12-14 21:54:28	p109	text_pdfplumber	7409 chars, 1071 words
+2026-12-14 21:54:29	p109	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:29	p109	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:29	p109	render	renders/p0109.png
+2026-12-14 21:54:29	p109	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:29	p110	text_pymupdf	8223 chars
+2026-12-14 21:54:30	p110	text_pdfplumber	8120 chars, 1293 words
+2026-12-14 21:54:31	p110	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:31	p110	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:31	p110	render	renders/p0110.png
+2026-12-14 21:54:31	p110	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:31	p111	text_pymupdf	9088 chars
+2026-12-14 21:54:32	p111	text_pdfplumber	8977 chars, 1295 words
+2026-12-14 21:54:33	p111	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:33	p111	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:33	p111	render	no visual content
+2026-12-14 21:54:33	p111	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:33	p112	text_pymupdf	9190 chars
+2026-12-14 21:54:34	p112	text_pdfplumber	9078 chars, 1379 words
+2026-12-14 21:54:35	p112	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:35	p112	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:35	p112	render	no visual content
+2026-12-14 21:54:35	p112	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:35	p113	text_pymupdf	7824 chars
+2026-12-14 21:54:35	p113	text_pdfplumber	7734 chars, 1120 words
+2026-12-14 21:54:36	p113	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:36	p113	images	ERROR xref 4750: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:54:36	p113	images	embedded 1, saved 0, pdfplumber sees 1
+2026-12-14 21:54:36	p113	render	renders/p0113.png
+2026-12-14 21:54:36	p113	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:36	p114	text_pymupdf	9218 chars
+2026-12-14 21:54:37	p114	text_pdfplumber	9107 chars, 1321 words
+2026-12-14 21:54:38	p114	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:38	p114	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:38	p114	render	no visual content
+2026-12-14 21:54:38	p114	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:38	p115	text_pymupdf	8860 chars
+2026-12-14 21:54:38	p115	text_pdfplumber	8747 chars, 1255 words
+2026-12-14 21:54:39	p115	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:39	p115	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:39	p115	render	no visual content
+2026-12-14 21:54:39	p115	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:39	p116	text_pymupdf	8821 chars
+2026-12-14 21:54:40	p116	text_pdfplumber	8719 chars, 1241 words
+2026-12-14 21:54:40	p116	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:40	p116	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:40	p116	render	no visual content
+2026-12-14 21:54:40	p116	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:40	p117	text_pymupdf	7540 chars
+2026-12-14 21:54:41	p117	text_pdfplumber	7454 chars, 1073 words
+2026-12-14 21:54:42	p117	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:42	p117	images	ERROR xref 4750: code=4: pixmap must be grayscale or rgb to write as png
+2026-12-14 21:54:42	p117	images	embedded 1, saved 0, pdfplumber sees 1
+2026-12-14 21:54:42	p117	render	renders/p0117.png
+2026-12-14 21:54:42	p117	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:42	p118	text_pymupdf	4812 chars
+2026-12-14 21:54:42	p118	text_pdfplumber	4749 chars, 754 words
+2026-12-14 21:54:43	p118	tables_auto	captions ['13-1'], auto-detected 1
+2026-12-14 21:54:43	p118	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:43	p118	render	renders/p0118.png
+2026-12-14 21:54:43	p118	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:43	p119	text_pymupdf	8808 chars
+2026-12-14 21:54:44	p119	text_pdfplumber	8704 chars, 1344 words
+2026-12-14 21:54:44	p119	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:44	p119	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:44	p119	render	no visual content
+2026-12-14 21:54:44	p119	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:44	p120	text_pymupdf	6089 chars
+2026-12-14 21:54:45	p120	text_pdfplumber	5999 chars, 988 words
+2026-12-14 21:54:46	p120	tables_auto	captions ['13-2'], auto-detected 1
+2026-12-14 21:54:46	p120	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:46	p120	render	renders/p0120.png
+2026-12-14 21:54:46	p120	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:46	p121	text_pymupdf	6875 chars
+2026-12-14 21:54:46	p121	text_pdfplumber	6758 chars, 1100 words
+2026-12-14 21:54:47	p121	tables_auto	captions ['13-3'], auto-detected 1
+2026-12-14 21:54:47	p121	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:47	p121	render	renders/p0121.png
+2026-12-14 21:54:47	p121	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:47	p122	text_pymupdf	8096 chars
+2026-12-14 21:54:48	p122	text_pdfplumber	7988 chars, 1221 words
+2026-12-14 21:54:49	p122	tables_auto	captions ['13-4'], auto-detected 1
+2026-12-14 21:54:49	p122	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:49	p122	render	renders/p0122.png
+2026-12-14 21:54:49	p122	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:49	p123	text_pymupdf	5940 chars
+2026-12-14 21:54:49	p123	text_pdfplumber	5873 chars, 897 words
+2026-12-14 21:54:50	p123	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:50	p123	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:50	p123	render	renders/p0123.png
+2026-12-14 21:54:50	p123	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:50	p124	text_pymupdf	9383 chars
+2026-12-14 21:54:51	p124	text_pdfplumber	9277 chars, 1431 words
+2026-12-14 21:54:51	p124	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:51	p124	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:51	p124	render	no visual content
+2026-12-14 21:54:51	p124	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:52	p125	text_pymupdf	7622 chars
+2026-12-14 21:54:52	p125	text_pdfplumber	7483 chars, 1128 words
+2026-12-14 21:54:53	p125	tables_auto	captions ['13-5'], auto-detected 1
+2026-12-14 21:54:53	p125	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:53	p125	render	renders/p0125.png
+2026-12-14 21:54:53	p125	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:53	p126	text_pymupdf	8006 chars
+2026-12-14 21:54:54	p126	text_pdfplumber	7866 chars, 1208 words
+2026-12-14 21:54:55	p126	tables_auto	captions ['13-6'], auto-detected 1
+2026-12-14 21:54:55	p126	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:55	p126	render	renders/p0126.png
+2026-12-14 21:54:55	p126	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:55	p127	text_pymupdf	9002 chars
+2026-12-14 21:54:56	p127	text_pdfplumber	8889 chars, 1354 words
+2026-12-14 21:54:57	p127	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:57	p127	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:57	p127	render	no visual content
+2026-12-14 21:54:57	p127	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:57	p128	text_pymupdf	9233 chars
+2026-12-14 21:54:57	p128	text_pdfplumber	9121 chars, 1381 words
+2026-12-14 21:54:58	p128	tables_auto	captions [], auto-detected 1
+2026-12-14 21:54:58	p128	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:54:58	p128	render	no visual content
+2026-12-14 21:54:58	p128	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:54:58	p129	text_pymupdf	8317 chars
+2026-12-14 21:54:59	p129	text_pdfplumber	8198 chars, 1248 words
+2026-12-14 21:55:00	p129	tables_auto	captions ['13-7'], auto-detected 1
+2026-12-14 21:55:00	p129	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:55:00	p129	render	renders/p0129.png
+2026-12-14 21:55:00	p129	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:55:00	p130	text_pymupdf	9096 chars
+2026-12-14 21:55:01	p130	text_pdfplumber	8978 chars, 1382 words
+2026-12-14 21:55:02	p130	tables_auto	captions [], auto-detected 1
+2026-12-14 21:55:02	p130	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:55:02	p130	render	no visual content
+2026-12-14 21:55:02	p130	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:55:02	p131	text_pymupdf	9403 chars
+2026-12-14 21:55:03	p131	text_pdfplumber	9290 chars, 1443 words
+2026-12-14 21:55:03	p131	tables_auto	captions [], auto-detected 1
+2026-12-14 21:55:03	p131	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:55:03	p131	render	no visual content
+2026-12-14 21:55:03	p131	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:55:03	p132	text_pymupdf	8417 chars
+2026-12-14 21:55:04	p132	text_pdfplumber	8292 chars, 1238 words
+2026-12-14 21:55:05	p132	tables_auto	captions ['13-8'], auto-detected 1
+2026-12-14 21:55:05	p132	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:55:05	p132	render	renders/p0132.png
+2026-12-14 21:55:05	p132	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:55:05	p133	text_pymupdf	9201 chars
+2026-12-14 21:55:06	p133	text_pdfplumber	9087 chars, 1476 words
+2026-12-14 21:55:07	p133	tables_auto	captions [], auto-detected 1
+2026-12-14 21:55:07	p133	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:55:07	p133	render	no visual content
+2026-12-14 21:55:07	p133	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:55:07	p134	text_pymupdf	6320 chars
+2026-12-14 21:55:07	p134	text_pdfplumber	6239 chars, 958 words
+2026-12-14 21:55:08	p134	tables_auto	captions ['13-9'], auto-detected 1
+2026-12-14 21:55:08	p134	images	embedded 0, saved 0, pdfplumber sees 0
+2026-12-14 21:55:08	p134	render	renders/p0134.png
+2026-12-14 21:55:08	p134	ocr_check	native (PyMuPDF + pdfplumber)
+2026-12-14 21:55:08	p135	all	STOP file found - paused before this page

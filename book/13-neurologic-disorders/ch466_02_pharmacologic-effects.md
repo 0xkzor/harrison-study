@@ -1,0 +1,10 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 466: Cannabis and Cannabis Use Disorder. Part 2 of 7. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch466_01_466-cannabis-and-cannabis-use-disorder.md -->
+
+## PHARMACOLOGIC EFFECTS
+
+[p. 3686]
+
+Cannabis is used recreationally because it enhances the subjective sense of well-being, provides rewarding sensations, and can dampen stress responses. However, consumption of high doses of D9THC can induce anxiety, paranoia, and panic. D9THC is primarily a partial agonist (activator) of G protein–coupled cannabinoid receptors (CB1R and CB2R), with the euphorigenic effects mediated through CB1Rs primarily located on excitatory glutamatergic and inhibitory γ-aminobutyric acid (GABA)-ergic interneurons and glial cells in brain regions that process stress, mood, and reward. These receptors are the effectors of the endocannabinoid system (ECS), which is physiologically activated by the endogenous ligands 2-arachidonoylglycerol (2-AG; a full agonist), and anandamide (a partial agonist). According to current understanding, 2-AG modulates synaptic signaling by inhibiting overstimulated synapses. Endocannabinoids are synthesized and eliminated on demand and thus provide a temporally and regionally specific modulatory signal. In contrast, the effect of intoxicating cannabinoids are defined by dose and their period of effect, not subtle “just in time” synaptic synthesis. Consequently exogenous cannabinoids disrupt important ECS neuroregulatory processes.
+
+The rewarding effects of D9THC are thought to be mediated by modulating glutamatergic and GABAergic activity in the midbrain ventral tegmental area (VTA), from where dopaminergic neurons project into the nucleus accumbens (NAc). In the NAc, rewarding experiences are reinforced (learned) by glutamatergic and dopaminergic signal interactions. The anxiolytic effects of D9THC are mediated by its effects on the amygdala, a region critical for threat perception and emotional reactivity.

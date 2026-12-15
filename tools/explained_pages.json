@@ -1,0 +1,444 @@
+{
+ "5": {
+  "reason": "only the upright separator bars ('|') between printed items are left out",
+  "difference": {
+   "missing_from_book": {
+    "|": 13
+   },
+   "extra_in_book": {}
+  }
+ },
+ "67": {
+  "reason": "a formula printed as a fraction (or drawn) is written on one line; its signs and brackets differ, the picture shows it as printed",
+  "difference": {
+   "missing_from_book": {
+    "sensitivity": 1,
+    "×+": 1,
+    "Pretest": 2,
+    "probabilitytest": 2,
+    "rate)": 1,
+    "(0.50)(0.90)": 1,
+    "(0.50)(0.10)": 1
+   },
+   "extra_in_book": {
+    "test": 2,
+    "/": 2,
+    "+": 1,
+    "probability": 2,
+    "(Pretest": 1,
+    "×": 1,
+    "sensitivity)": 1,
+    "[Pretest": 1,
+    "rate)]": 1,
+    "[(0.50)(0.90)": 1,
+    "(0.50)(0.10)]": 1
+   }
+  }
+ },
+ "168": {
+  "reason": "a table carried on from the page before without a printed title; the table's number is added so it can be found",
+  "difference": {
+   "missing_from_book": {},
+   "extra_in_book": {
+    "TABLE": 1,
+    "18": 1,
+    "-": 1,
+    "3": 1
+   }
+  }
+ },
+ "380": {
+  "reason": "a formula printed as a fraction (or drawn) is written on one line; its signs and brackets differ, the picture shows it as printed",
+  "difference": {
+   "missing_from_book": {
+    "CrCl(mL": 1,
+    "−×": 1,
+    "(140": 1,
+    "age)Lean": 1,
+    "(kg)": 1,
+    "(": 1,
+    "Serum": 1,
+    "dL)72": 1
+   },
+   "extra_in_book": {
+    "/": 1,
+    "CrCl": 1,
+    "(mL": 1,
+    "[(140": 1,
+    "−": 1,
+    "age)": 1,
+    "Lean": 1,
+    "(kg)]": 1,
+    "[Serum": 1,
+    "dL)": 1,
+    "72]": 1,
+    "(×": 1
+   }
+  }
+ },
+ "383": {
+  "reason": "a formula printed as a fraction (or drawn) is written on one line; its signs and brackets differ, the picture shows it as printed",
+  "difference": {
+   "missing_from_book": {
+    "a": 1,
+    "Na": 3,
+    "FE": 1,
+    "U": 2,
+    "P": 2,
+    "100": 1,
+    "Cr": 1,
+    "cr": 1
+   },
+   "extra_in_book": {
+    "/": 1,
+    "PCr": 1,
+    "aFENa": 1,
+    "(UNa": 1,
+    "100)": 1,
+    "(PNa": 1,
+    "Ucr)": 1
+   }
+  }
+ },
+ "394": {
+  "reason": "a formula printed as a fraction (or drawn) is written on one line; its signs and brackets differ, the picture shows it as printed",
+  "difference": {
+   "missing_from_book": {
+    "Na": 2,
+    "2": 1,
+    "1": 1,
+    "": 1,
+    "C": 1,
+    "H": 1,
+    "O": 1,
+    "U": 2,
+    "P": 1,
+    "e": 1,
+    "k": 1
+   },
+   "extra_in_book": {
+    "+": 1,
+    "/": 1,
+    "×": 1,
+    "CeH2O": 1,
+    "=": 1,
+    "(1": 1,
+    "−": 1,
+    "(UNa": 1,
+    "UK)": 1,
+    "PNa)": 1
+   }
+  }
+ },
+ "403": {
+  "reason": "a formula printed as a fraction (or drawn) is written on one line; its signs and brackets differ, the picture shows it as printed",
+  "difference": {
+   "missing_from_book": {
+    "+": 1,
+    "[K": 2,
+    "]Osm": 1,
+    "+]Osm": 1,
+    "urineserum": 1,
+    "serumurine": 1
+   },
+   "extra_in_book": {
+    "([K+]urine": 1,
+    "Osmserum)": 1,
+    "/": 1,
+    "([K+]serum": 1,
+    "Osmurine)": 1
+   }
+  }
+ },
+ "409": {
+  "reason": "a formula printed as a fraction (or drawn) is written on one line; its signs and brackets differ, the picture shows it as printed",
+  "difference": {
+   "missing_from_book": {
+    "10": 1,
+    "3": 1,
+    "[HCO": 1,
+    "−]": 1,
+    "pHpKlog": 1,
+    "=′+": 1,
+    "PCO": 1,
+    "α": 1,
+    "CO22": 1
+   },
+   "extra_in_book": {
+    "/": 1,
+    "pH": 1,
+    "=": 1,
+    "pK′": 1,
+    "+": 1,
+    "log10": 1,
+    "([HCO3−]": 1,
+    "αCO2PCO2)": 1
+   }
+  }
+ },
+ "487": {
+  "reason": "a formula printed as a fraction (or drawn) is written on one line; its signs and brackets differ, the picture shows it as printed",
+  "difference": {
+   "missing_from_book": {
+    "×MCV": 1,
+    "Red": 1
+   },
+   "extra_in_book": {
+    "/": 1,
+    "(Red": 1,
+    "×": 1,
+    "MCV)": 1
+   }
+  }
+ },
+ "557": {
+  "reason": "a formula printed as a fraction (or drawn) is written on one line; its signs and brackets differ, the picture shows it as printed",
+  "difference": {
+   "missing_from_book": {
+    "sensitivity": 1,
+    "prevalence": 1,
+    "PPV": 1,
+    "specificity)": 1
+   },
+   "extra_in_book": {
+    "/": 1,
+    "PPV:": 1,
+    "sensitivity)": 1,
+    "[(prevalence": 1,
+    "specificity)]": 1
+   }
+  }
+ },
+ "950": {
+  "reason": "a formula printed as a fraction (or drawn) is written on one line; its signs and brackets differ, the picture shows it as printed",
+  "difference": {
+   "missing_from_book": {
+    "2": 1,
+    "10": 1,
+    "Postransfusion": 1,
+    "µL": 2,
+    "Number": 1,
+    "(m": 1,
+    ")": 3,
+    "11": 1
+   },
+   "extra_in_book": {
+    "TABLE": 1,
+    "118": 1,
+    "-": 1,
+    "4": 1,
+    "/": 1,
+    "[Postransfusion": 1,
+    "µL)": 1,
+    "µL)]": 1,
+    "[Number": 1,
+    "1011]": 1,
+    "(m2)": 1
+   }
+  }
+ },
+ "1321": {
+  "reason": "only the upright separator bars ('|') between printed items are left out",
+  "difference": {
+   "missing_from_book": {
+    "|": 1
+   },
+   "extra_in_book": {}
+  }
+ },
+ "1704": {
+  "reason": "accented letters (Dàbiéshān, Ťahyňa, Sōnglǐng …) that the PDF stores in pieces are put together",
+  "difference": {
+   "missing_from_book": {
+    "Go": 1,
+    "–": 1,
+    "u": 1
+   },
+   "extra_in_book": {
+    "Gōu": 1
+   }
+  }
+ },
+ "1707": {
+  "reason": "accented letters (Dàbiéshān, Ťahyňa, Sōnglǐng …) that the PDF stores in pieces are put together",
+  "difference": {
+   "missing_from_book": {
+    "Tˇahynˇ": 2,
+    "a,": 2,
+    "So": 1,
+    "–": 1,
+    "nglıˇng,": 1
+   },
+   "extra_in_book": {
+    "Ťahyňa,": 2,
+    "Sōnglǐng,": 1
+   }
+  }
+ },
+ "1708": {
+  "reason": "accented letters (Dàbiéshān, Ťahyňa, Sōnglǐng …) that the PDF stores in pieces are put together",
+  "difference": {
+   "missing_from_book": {
+    "Tˇahynˇ": 1,
+    "a,": 1
+   },
+   "extra_in_book": {
+    "Ťahyňa,": 1
+   }
+  }
+ },
+ "1709": {
+  "reason": "accented letters (Dàbiéshān, Ťahyňa, Sōnglǐng …) that the PDF stores in pieces are put together",
+  "difference": {
+   "missing_from_book": {
+    "a": 1,
+    "–": 2,
+    "So": 1,
+    "nglıˇng": 1,
+    "Tˇahynˇ": 2,
+    "a,": 1,
+    "go": 1,
+    "u,": 1
+   },
+   "extra_in_book": {
+    "Sōnglǐng": 1,
+    "Ťahyňa,": 1,
+    "Ťahyňa": 1,
+    "gōu,": 1
+   }
+  }
+ },
+ "1949": {
+  "reason": "arrows that the PDF draws without letters are written as arrows (put back from the picture)",
+  "difference": {
+   "missing_from_book": {},
+   "extra_in_book": {
+    "↑": 1
+   }
+  }
+ },
+ "2372": {
+  "reason": "arrows that the PDF draws without letters are written as arrows (put back from the picture)",
+  "difference": {
+   "missing_from_book": {},
+   "extra_in_book": {
+    "↔↑": 1,
+    "↑": 7,
+    "↔↓": 2,
+    "↓": 6
+   }
+  }
+ },
+ "2684": {
+  "reason": "arrows that the PDF draws without letters are written as arrows (put back from the picture)",
+  "difference": {
+   "missing_from_book": {},
+   "extra_in_book": {
+    "↑↑": 2
+   }
+  }
+ },
+ "3331": {
+  "reason": "arrows that the PDF draws without letters are written as arrows (put back from the picture)",
+  "difference": {
+   "missing_from_book": {},
+   "extra_in_book": {
+    "↑": 2
+   }
+  }
+ },
+ "3372": {
+  "reason": "a table carried on from the page before without a printed title; the table's number is added so it can be found",
+  "difference": {
+   "missing_from_book": {},
+   "extra_in_book": {
+    "TABLE": 1,
+    "425": 1,
+    "-": 1,
+    "3": 1
+   }
+  }
+ },
+ "3396": {
+  "reason": "a table carried on from the page before without a printed title; the table's number is added so it can be found",
+  "difference": {
+   "missing_from_book": {},
+   "extra_in_book": {
+    "TABLE": 1,
+    "429": 1,
+    "-": 1,
+    "1": 1,
+    "(added:": 1,
+    "this": 1,
+    "page": 2,
+    "carries": 1,
+    "on": 1,
+    "the": 4,
+    "table": 1,
+    "from": 1,
+    "before;": 1,
+    "book": 1,
+    "prints": 1,
+    "no": 2,
+    "title": 1,
+    "and": 1,
+    "column": 1,
+    "names": 1,
+    "here,": 1,
+    "columns": 1,
+    "are": 1,
+    "those": 1,
+    "of": 1,
+    "p.": 1,
+    "3352:": 1,
+    "DISORDER;": 1,
+    "ENZYME": 1,
+    "DEFICIENCY": 1,
+    "(GENE)": 1,
+    "[SPECIFIC": 1,
+    "THERAPY];": 1,
+    "PRIMARY": 1,
+    "ACCUMULATED": 1,
+    "MATERIALS;": 1,
+    "CLINICAL": 1,
+    "TYPES": 1,
+    "(ONSET);": 1,
+    "INHERITANCE;": 1,
+    "NEUROLOGIC;": 1,
+    "LIVER,": 1,
+    "SPLEEN": 1,
+    "ENLARGEMENT;": 1,
+    "SKELETAL": 1,
+    "DYSPLASIA;": 1,
+    "OPHTHALMOLOGIC;": 1,
+    "HEMATOLOGIC;": 1,
+    "UNIQUE": 1,
+    "FEATURES)": 1
+   }
+  }
+ },
+ "3930": {
+  "reason": "a formula printed as a fraction (or drawn) is written on one line; its signs and brackets differ, the picture shows it as printed",
+  "difference": {
+   "missing_from_book": {
+    "level": 1,
+    "×": 1,
+    "clearance=": 1,
+    "(140": 1,
+    "(kg)": 1,
+    "72": 1,
+    "(": 1
+   },
+   "extra_in_book": {
+    "/": 1,
+    "clearance": 1,
+    "=": 1,
+    "[(140": 1,
+    "(kg)]": 1,
+    "(72": 1,
+    "level)": 1,
+    "(×": 1
+   }
+  }
+ }
+}

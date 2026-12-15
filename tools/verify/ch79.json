@@ -1,0 +1,49 @@
+{
+ "chapter": "79",
+ "title": "Infections in Patients with Cancer",
+ "pdf_pages": [
+  619,
+  628
+ ],
+ "printed_pages": [
+  "576",
+  "585"
+ ],
+ "files": [
+  "ch79_01_general-concepts.md",
+  "ch79_02_risk-factors-for-infection-in-patients-with-cancer.md",
+  "ch79_03_diagnosis-and-management-of-infections-in-patients-with-neut.md",
+  "ch79_04_documented-infections-during-neutropenia.md",
+  "ch79_05_prevention-of-infections-in-patients-with-cancer.md"
+ ],
+ "words_pdf": 9565,
+ "words_book": 9565,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "79-1",
+   "pdf_page": 621,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 8,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch79_table79-1.md",
+   "image": "images/ch79_p0621_table79-1.png",
+   "verified": true
+  }
+ ],
+ "notes": [],
+ "joins": 168,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

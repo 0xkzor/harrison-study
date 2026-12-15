@@ -1,0 +1,22 @@
+<!-- TABLE 21-1, printed p. 138 (PDF p. 181). Grid built automatically from the printed rules (ruled); word check: 0 missing, 0 extra. Picture: images/02-cardinal-manifestations-and-presentation-of-diseas/ch021_p0181_table21-1.png -->
+
+**TABLE 21-1 Diseases Associated with Fever and Rash**
+
+| DISEASE | ETIOLOGY | DESCRIPTION | GROUP AFFECTED/EPIDEMIOLOGIC FACTORS | CLINICAL SYNDROME | CHAPTER |
+|---|---|---|---|---|---|
+| **Centrally Distributed Maculopapular Eruptions** |  |  |  |  |  |
+| Acute meningococcemia<sup>a</sup> | — | — | — | — | 160 |
+| Drug reaction with eosinophilia and systemic symptoms (DRESS); also termed drug-induced hypersensitivity syndrome (DIHS)<sup>b</sup>; Chikungunya<sup>c</sup>; COVID-19<sup>c</sup> | — | — | — | — | 63 |
+| Rubeola (measles, first disease) (Fig. 21-1, Fig. A1-2, Fig. A1-3) | Paramyxovirus | Discrete lesions that become confluent as rash spreads from hairline downward, usually sparing palms and soles; lasts<br>≥3 days; Koplik’s spots | Nonimmune individuals | Cough, conjunctivitis, coryza, severe prostration | 211 |
+| Rubella (German measles, third disease) (Fig. A1-4) | Togavirus | Spreads from hairline downward, clearing as it spreads; Forchheimer spots (palatal petechiae) | Nonimmune individuals | Adenopathy, arthritis | 212 |
+| Erythema infectiosum (fifth disease) (Fig. A1-1) | Human parvovirus B19 | Bright-red “slapped-cheeks” appearance followed by lacy reticular rash that waxes and wanes over 3 weeks; rarely, papular-purpuric “gloves-and-socks” syndrome on hands and feet | Most common among children 3–12 years old; occurs in winter and spring | Mild fever; arthritis in adults; rash following resolution of fever | 202 |
+| Exanthem subitum (roseola, sixth disease) (Fig. A1-5) | Human herpesvirus 6 or, less commonly, the closely related human herpesvirus 7 | Diffuse maculopapular eruption over trunk and neck; resolves within 2 days | Usually affects children <3 years old | Rash following resolution of fever; similar to Boston exanthem (echovirus 16); febrile seizures may occur | 200 |
+| Primary HIV infection (Fig. A1-6) | HIV | Nonspecific diffuse macules and papules most commonly on upper thorax, face, collar region; less commonly, urticarial or vesicular lesions; oral or genital ulcers | Individuals recently infected with HIV | Pharyngitis, adenopathy, arthralgias | 208 |
+| Infectious mononucleosis | Epstein-Barr virus | Diffuse maculopapular eruption historically in ~5% of cases increasing to ~90% of cases when antibiotics, particularly ampicillin, given, but recent observed rates of ~20% without antibiotics and little increase with antibiotics; urticaria, petechiae in some cases; periorbital edema (50%); palatal petechiae (25%) | Adolescents, young adults | Hepatosplenomegaly, pharyngitis, cervical lymphadenopathy, atypical lymphocytosis, heterophile antibody | 199 |
+| Other viral exanthems | Echoviruses 2, 4, 9, 11, 16, 19, 25; coxsackieviruses A9, B1, B5; etc. | Wide range of skin findings that may mimic rubella or measles | Affects children more commonly than adults | Nonspecific viral syndromes | 210 |
+| Exanthematous drug-induced eruption<br>(Fig. A1-7) | Drugs (antibiotics, anticonvulsants, diuretics, etc.) | Intensely pruritic, bright-red macules and papules, symmetric on trunk and extremities; may become confluent | Occurs 2–3 days after exposure in previously sensitized individuals; otherwise, after<br>2–3 weeks (but can occur anytime, even shortly after drug is discontinued) | Variable findings: fever and eosinophilia | 63 |
+| Epidemic typhus | Rickettsia prowazekii | Maculopapular eruption appearing in axillae, spreading to trunk and later to extremities; usually spares face, palms, soles; evolves from blanchable macules to confluent eruption with petechiae; rash evanescent in recrudescent typhus (Brill-Zinsser disease) | Exposure to body lice; occurrence of recrudescent typhus as relapse after 30–50 years | Headache, myalgias; mortality rates 10–40% if untreated; milder clinical presentation in recrudescent form | 192 |
+| Endemic (murine) typhus | Rickettsia typhi | Maculopapular eruption, usually sparing palms, soles | Exposure to rat or cat fleas | Headache, myalgias | 192 |
+| Scrub typhus | Orientia tsutsugamushi | Diffuse macular rash starting on trunk; eschar at site of mite bite | Endemic in South Pacific, Australia, Asia; transmitted by mites | Headache, myalgias, regional adenopathy; mortality rates up to 30% if untreated | 192 |
+
+(Continued)

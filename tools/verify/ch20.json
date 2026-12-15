@@ -1,0 +1,59 @@
+{
+ "chapter": "20",
+ "title": "Fever",
+ "pdf_pages": [
+  176,
+  180
+ ],
+ "printed_pages": [
+  "133",
+  "137"
+ ],
+ "files": [
+  "ch20_01_normal-body-temperatures.md",
+  "ch20_02_fever-versus-hyperthermia.md",
+  "ch20_03_pathogenesis-of-fever.md",
+  "ch20_04_approach-to-the-patient.md",
+  "ch20_05_treatment.md"
+ ],
+ "words_pdf": 3708,
+ "words_book": 3708,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "20-1",
+   "pdf_page": 178,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 7,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch20_table20-1.md",
+   "image": "images/ch20_p0178_table20-1.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "p. 135: display-type text kept as its own paragraph: 'Fever'",
+  "p. 135: text outside the normal layout kept as its own paragraph: 'HISTORY AND PHYSICAL EXAMINATION There are a range of diseas'",
+  "p. 135: text outside the normal layout kept as its own paragraph: 'LABORATORY TESTS The workup should include a complete blood '",
+  "TABLE 20-1 (p. 135) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 136: text outside the normal layout kept as its own paragraph: 'FEVER IN PATIENTS RECEIVING ANTICYTOKINE THERAPY Patients re'",
+  "p. 136: display-type text kept as its own paragraph: 'Fever'",
+  "p. 136: text outside the normal layout kept as its own paragraph: 'THE DECISION TO TREAT FEVER In deciding whether to treat fev'",
+  "p. 136: text outside the normal layout kept as its own paragraph: 'features, genetic causes, and therapies (Chap. 381). Underst'",
+  "p. 136: text outside the normal layout kept as its own paragraph: 'REGIMENS FOR THE TREATMENT OF FEVER The objectives in treati'"
+ ],
+ "joins": 51,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

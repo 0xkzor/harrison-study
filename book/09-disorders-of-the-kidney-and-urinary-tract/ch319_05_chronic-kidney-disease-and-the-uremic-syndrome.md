@@ -1,0 +1,95 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 319: Approach to the Patient with Renal Disease or Urinary Tract Disease. Part 5 of 5. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch319_04_acute-kidney-injury.md -->
+
+## CHRONIC KIDNEY DISEASE AND THE UREMIC SYNDROME
+
+[p. 2360]
+
+CKD, progressing over months to years, can be the long-term result of any of the aforementioned diseases. If the time course is unknown, other ways to diagnose CKD versus a more recent kidney disorder are useful (i.e., the finding of bilaterally small kidneys on a renal ultrasound). Kidneys imaged by this method are normally 10–12 cm in length. Small kidneys, <8 cm, are likely atrophic with irreversibly low function; but in some cases of CKD, such as in DM, the kidneys may be large despite kidney failure. Remarkably, even atrophic kidneys may still produce renin to sustain blood pressure and erythropoietin to minimize anemia; however, due to low calcitriol in CKD, patients develop secondary hyperparathyroidism. The normal parathyroid gland weighing 25 mg would be limited in raising parathyroid hormone (PTH) levels, such that very elevated PTH likely favors a diagnosis of CKD. Thinning of the renal cortex is also a sign of chronicity.
+
+DM accounts for ~50% of CKD patients who progress to end-stage renal disease (ESRD). Other important causes leading to ESRD are IgAN; ischemic nephropathy without proteinuria manifesting after age 50 with hypertension and signs of other large-vessel disease, such as intermittent claudication from peripheral vascular disease; stroke; and coronary artery disease. By contrast, renal arterial disease due to fibromuscular dysplasia seen predominantly in white women in the fourth decade of life does not progress to renal failure and is a treatable form of hypertension. Other arterial diseases include polyarteritis nodosum and, in medium-sized vessels, a Kawasaki-like illness affecting children, which has had a 30-fold increase since the onset of COVID-19 as part of the multisystem inflammatory syndrome.
+
+Hereditary and congenital diseases of the kidney are shown in Table 319-2. Autosomal dominant polycystic kidney disease (PCKD) occurs in all ethnic populations. The patient may first show signs of cysts in late teen years with hypertension, urinary or cyst infection, or pain and bleeding. Kidney stones may be seen. By the age of 30, individuals with the disorder will have ultrasound-detectable cysts. The clinician should be aware that a diagnosis of PCKD requires multiple cysts in both kidneys. Cysts are also found in the liver. The first manifestation of PCKD may be a cerebral hemorrhage, since brain aneurysms are present in a small subset of patients with this disease, most commonly in the circle of Willis. In PCKD, rapid progression of kidney failure has been observed and previously explained by the crowding out of normal nephrons by the cysts. Cyst enlargement is due to fluid secretion as well as increased growth of the cyst wall. It is helpful to measure the size of cysts and to antagonize growth with tolvaptan, an inhibitor of vasopressin type 2 receptors in the collecting duct. Vasopressin, however, is a growth factor for cysts. Risk factors for more rapid progression include African-American heritage, obesity, liver abnormalities, and hypertension.
+
+Hereditary nephritis with many variations includes Alport syndrome, involving a gene mutation (COL4A5) affecting the α3 region of the noncollagenous domain of the alpha 3 chain type IV collagen in GBM. There is an X-linked pattern of genetic transmission, where [p. 2361] males may be most severely affected by renal failure in middle age. The syndrome involves hematuria, neurosensory hearing loss, and ocular deformities of the lens. A predominant symptom in hereditary nephritis is microscopic hematuria, and the pathological correlate to this is thin basement membranes. It must be distinguished from the less severe and more commonly related condition known as thin basement membrane disease as a cause of hematuria.
+
+<!-- float -->
+[p. 2361]
+
+![FIGURE 319-4](../../images/09-disorders-of-the-kidney-and-urinary-tract/ch319_p2404_fig319-4.png)
+
+FIGURE 319-4 Categories of systemic or non-renal-based syndromes that involve the kidney and in advanced cases can cause the uremic syndrome requiring renal replacement therapy. ACL, anticardiolipin antibodies; ADH V1R, antidiuretic hormone V1 receptor; AKI, acute kidney injury; ANCA, antineutrophil cytoplasmic antibody; anti-2GP1, anti-β-2-glycoprotein-1; APC, aspirin, phenacetin, caffeine; BP, blood pressure; CaP, calcium phosphate crystals; CNS, central nervous system; CO, cardiac output; GBM, glomerular basement membrane; GFR, glomerular filtration rate; GI, gastrointestinal; HBP, high blood pressure; HR, heart rate; HUS, hemolytic-uremic syndrome; hx, history; IgA, immunoglobulin A; IL, interleukin; ISF, interstitial fluid; LDH, lactate dehydrogenase; MAHA, microangiopathic hemolytic anemia; OHSS, ovarian hyperstimulation syndrome; RAAS, renin-angiotensin-aldosterone system; RPF, renal plasma flow; SLE, systemic lupus erythematosus; SV, stroke volume; SNS, sympathetic nervous system; STEC, Shiga toxin–producing Escherichia coli; SVR systemic vascular resistance; TIN, tubulointerstitial nephritis; TTP, thrombotic thrombocytopenic purpura; UP, urine protein.
+
+Description (added): none written. Open the picture to see the figure.
+<!-- /float -->
+
+Certain congenital abnormalities of the kidney, such as horseshoe and ectopic kidneys, also shown in Table 319-2, consist of low nephron numbers that may result in secondary FSGS. The condition known as ureteral reflux is an abnormality involving the functional insertion of the ureter into the muscular bladder, which normally closes off the ureter upon bladder contraction. In reflux disease, the ureter cannot prevent retrograde flux of urine during micturition. In children, this may cause hypertension and, in some cases, secondary FSGS. Surgical correction of the abnormality may be curative, but the child may outgrow it in adulthood.
+
+The stages of CKD are listed in Table 319-3 and are central in terms of planning for renal replacement therapy (dialysis and transplantation) and for assessing and slowing the rate of progression, defined as the decline in GFR over time. In CKD, the eGFR is determined by the current stable serum creatinine, which is entered into one of several equations derived from clinical trial data that compare the subject’s value to actual measurements of GFR. For example, the Modification of Diet in Renal Disease (MDRD) study used radioisotope (I<sup>125</sup>-iothalamate) clearance to measure true GFR. The equation [p. 2362] contains additional factors such as age and sex to derive the current eGFR, corrected for 1.73 m<sup>2</sup> body surface area. This value of eGFR is not a creatinine clearance or a measurement of GFR.
+
+<!-- float -->
+[p. 2362]
+
+![picture of TABLE 319-3](../../images/09-disorders-of-the-kidney-and-urinary-tract/ch319_p2405_table319-3.png)
+
+**TABLE 319-3 Stages of Chronic Kidney Disease (CKD)**
+
+| STAGES OF CKD, ABNORMALITY >3 MONTHS | RANGE OF eGFR | CLINICAL FEATURES | IMPORTANCE |
+|---|---|---|---|
+| 1 | >60 mL/min/1.73 m<sup>2</sup> | Abnormal urinalysis, abnormal renal imaging | Risk of progression to later stages increases with increased proteinuria and dependent on cause of disease |
+| 2 | >60 mL/min/1.73 m<sup>2</sup> | Abnormal urinalysis, abnormal renal imaging | Mild risk of progression to later stages increases with increased proteinuria and dependent on cause of disease |
+| 3a | 45–60 mL/min/1.73 m<sup>2</sup> | Cardiovascular disease or other organ damage | Moderate risk of progression of disease. Pay attention to other vascular risk factors, high BP, lipids, smoking, weight |
+| 3b | 30–45 mL/min/1.73 m<sup>2</sup> | Proteinuria | High risk of progression |
+| 4 | 15–30 mL/min/1.73 m<sup>2</sup> |  | High likelihood of progression to ESRD, need preparation and education regarding choices for RRT including transplant and dialysis |
+| 5 | <15 mL/min/1.73 m<sup>2</sup> |  | Highest risk of requiring RRT |
+
+Abbreviations: BP, blood pressure; eGFR, estimated glomerular filtration rate; ESRD, end-stage renal disease; RRT, renal replacement therapy.
+<!-- /float -->
+
+There has been debate about the inclusion of corrective factors that would alter the result from that equation based on the patient’s ethnicity and race. For example, it has been recommended in some centers to multiply the eGFR value by a factor of 1.2 in African-American patients in order to correct for the perceived underestimate of GFR using the MDRD equation. There is considerable objection to making this correction, which may have the effect of introducing bias based on race. Because the corrected eGFR will give a higher value to the GFR, there could be delays in discussion of renal replacement therapy and in initiation of treatment. Consequently, the correction has fallen out of favor. Recently, an alternative, the Chronic Kidney Disease Epidemiology Collaboration (CKD-EPI), has been used that excludes race as a parameter. Another method of estimating GFR uses cystatin-C, a known filtration marker for GFR. Levels of the patient’s current cystatin-C are compared to historical values of cystatin-C from populations where the true GFR was the comparator. Both creatinine and cystatin-C methods are susceptible to error because they do not take into account renal and extrarenal clearance or, in the case of creatinine, muscle mass.
+
+During the course of CKD, the clinician must evaluate the patient for symptoms and signs of worsening renal function. When the eGFR is <15–20 mL/min, the patient should already have had conversations about choices of eventual treatment and, if indicated, surgical preparation for peritoneal dialysis or hemodialysis. Attention should be given to the sensitive topic of transition to a lifesaving but mechanical procedure. It is also important to discuss transplantation and issues of timing. The ethical standard is for separate clinicians to evaluate the recipient and donor of a kidney transplant. Confidentiality and privacy are essential. Importantly, access to transplantation has not been offered equally to minority populations, and it is incumbent on clinicians to avoid bias by discussing the option with every patient.
+
+Symptoms of CKD are often nonspecific and include fatigue, weakness, loss of appetite and taste, weight loss, mood changes, and metabolic encephalopathy that may involve cognitive changes such as decline in executive function and the ability to calculate and remember. Other symptoms are peripheral and autonomic neuropathies and sleep and movement disorders such as restless legs and asterixis or myoclonus. Patients with CKD lose their ability to concentrate urine and, therefore, have an obligate urine output of ~2 L. This results in nocturia since the bladder fills during the night. Ironically, the loss of nocturia may be sensed by the patient as an improvement of symptoms but actually indicates worsening oliguria. Pruritus commonly occurs. Clinical issues include changes in medications and doses. The full uremic syndrome is characterized by severe hypertension, the above-mentioned encephalopathic manifestations, gastrointestinal bleeding, pericarditis, severe electrolyte disturbances, particularly hyperkalemia, and secondary hyperparathyroidism. Anemia is frequently present, and although it may be due to iron deficiency or decreased erythropoietin, other causes of anemia should be investigated. Patients respond well to erythropoietic stimulating agents, with the goal of therapy >10 g/dL but <12 g/dL. Notably, not all patients are anemic. For example, some patients with UTO, PCKD, renal vascular disease, and renal cell carcinoma may in fact have erythrocytosis.
+
+In NS, heavy proteinuria may persist throughout the course of CKD and carries a worse prognosis. In all kidney diseases, including the nephritic processes, renal disease may progress to late stages even when the acute inflammation has subsided; however, the underlying mechanisms of progressive renal failure involve inflammatory pathways (reflected in elevated levels of C-reactive protein and erythrocyte sedimentation rate in CKD), emphasizing the importance of managing risk factors for cardiovascular disease, such as hypertension, smoking, hyperlipidemias, diabetes mellitus, and obesity, early in the course of CKD.
+
+Some chronic renal syndromes may present with predominant tubular dysfunction, including genetic diseases known as channelopathies. Examples are the depletion of electrolytes such as phosphorus and potassium and proximal RTA due to Fanconi’s syndrome, mentioned above; hypokalemic alkalosis and volume depletion in Bartter’s syndrome (mutations resulting in abnormal loop of Henle function); and electrolyte losses in Gitelman’s syndrome, a defect in the thiazide-sensitive sodium-chloride transporter. Gitelman’s syndrome also causes hypochloremic hypokalemic metabolic alkalosis. Bartter’s and Gitelman’s syndromes can be distinguished by examining the urine for the usual solutes regulated by these transporters. Thus, Bartter’s syndrome is associated with hypercalciuria and the inability to put out a concentrated urine, whereas Gitelman’s syndrome is associated with hypocalciuria and preserved ability to concentrate the urine. Fanconi’s syndrome results in hypokalemic acidosis and can be distinguished from distal RTA, which is not associated with the loss of glucose, amino acids, and phosphate in the urine.
+
+Disorders involving the collecting duct and its transporters of sodium, potassium, and acid base can result in syndromes that also suggest particular diagnoses. For example, polyuria due to inappropriate free water losses and insensitive to ADH is characteristic of nephrogenic diabetes insipidus, and it is common to see simultaneous defects in potassium secretion and hydrogen ion secretion with hypertension suggesting blockade of one of the sodium regulators of the epithelial sodium channel. These disorders are usually associated with hyporenin and/or hypoaldosterone states, which include UTO, type 4 RTAs in DM, amyloidosis, or Addison’s disease. In contrast to this, hypokalemic metabolic alkalosis with volume expansion may suggest an adrenal adenoma, unilateral renal artery stenosis, adrenocorticotropic hormone–secreting tumors, licorice abuse, or potassium-sparing diuretics. Although genomic testing may reveal gene mutations characteristic of a disorder, such testing should not be automatic since many mutations require the presence of other high-risk conditions (a “second hit”) or are only indirectly associated with the development of disease.
+
+### RENAL MASSES
+
+Patients with renal cell carcinoma may have been diagnosed via an incidental finding in an abdominal imaging study or sometimes by a [p. 2363] palpable mass best felt with the patient supine, usually in a thin patient but occasionally due to a very large protruding mass. Very large masses or multiple masses that are easily palpable may represent cystic diseases of the kidney, including PCKD or even a single cyst, versus a congenital ureteral pelvic obstruction. Other times, a renal cell carcinoma can present as anemia, possibly caused by hematuria, or as back pain associated with metastatic lytic vertebral lesions. Metastases may involve the lungs and bone marrow as well.
+
+### IMAGING AND RENAL BIOPSY INDICATIONS
+
+For hematuric syndromes, imaging may provide valuable information, particularly in a patient who has heavy bleeding or blood clots in the urine. Renal pathology may be detected as an abdominal mass, as in the setting of renal cell carcinoma, chronic UTO, or cystic diseases of the kidney including PCKD and simple cyst. If the patient has a known history of tubular sclerosis or the finding of skin fibroadenoma, one might identify a renal mass found on CT imaging as an angiomyolipoma.
+
+The renal ultrasound is efficacious in determining the size and symmetry of the kidneys and in excluding urinary obstruction. It is useful in detecting renal cysts or masses but less effective in kidney stone disease. Ultrasound is not as accurate a tool as a computed tomography (CT) scan for angiomyolipomas. The renal-limited noncontrast CT scan is the standard test for nephrolithiasis but carries the risk of accumulative radiation. Magnetic resonance imaging (MRI) is often useful in evaluating and following renal masses, including renal cell carcinoma. The patient with renal disease may develop a toxic complication of systemic sclerosis after receiving multiple gadolinium studies for MRI enhancement; new contrast agents to replace it are emerging. CT scans with high-osmolality iodinated contrast media, administered in large volumes, remain an important cause of AKI (contrast nephropathy) in elderly male patients with vascular disease of the kidney, multiple myeloma, hepatic disease, extracellular fluid depletion, DM, or concurrent use of NSAIDs. The accompanied radiation is a concern for radiation exposure.
+
+Radioisotope scanning is useful in demonstrating the percentage of renal function coming from each kidney. Finally, in many of the diseases discussed above, diagnosis ultimately depends on renal biopsy and pathologic evaluation.
+
+### FURTHER READING
+
+Bhosale SJ, Kulkarni AP: Biomarkers in acute kidney injury. Indian J Crit Care Med 24:S90, 2020.
+
+Canki E et al: Urinary biomarkers in kidney disease. Clin Chim Acta 55:117798, 2024.
+
+Glassock RJ: Kidney biopsy is required for nephrotic syndrome with PLA2R<sup>+</sup> and normal kidney function: Commentary. Kidney 360:894, 2020.
+
+Levey AS et al: Nomenclature for kidney function and disease: Report of Kidney Disease: Improving Global Outcomes (KDIGO) Consensus Conference. Kidney Int 97:1117, 2020.
+
+Liang Y et al: Serum anti-phospholipase A2 receptor (PLA2R) antibody detected at diagnosis as a predictor for clinical remission in patients with primary membranous nephropathy: A meta-analysis. BMC Nephrol 20:360, 2019.
+
+Pollak MR, Friedman DJ: APOL1 and APOL1-associated kidney disease: A common disease, an unusual disease gene—Proceedings of the Henry Shavelle Professorship. Glomerular Dis 3:75, 2023.
+
+Ponticelli C et al: C3 glomerulopathies: Dense deposit disease and C3 glomerulonephritis. Front Med (Lausanne) 24:1289812, 2023.
+
+Romagnani P et al: The five types of glomerulonephritis classified by pathogenesis, activity and chronicity (GN-AC). Nephrol Dial Transplant 38:ii3, 2023.
+
+Rysz J et al: Novel biomarkers in the diagnosis of chronic kidney disease and the prediction of its outcome. Int J Mol Sci 18:1702, 2017.
+
+Vijay P et al: Cystatin C: Best biomarker for acute kidney injury and estimation of glomerular filtration rate in childhood cirrhosis. Eur J Pediatr 180:3287, 2021.
+
+Vink CH et al: Antibody-guided therapy in phospholipase A-2 receptor associated membranous nephropathy. Clin Res 8:432, 2023.

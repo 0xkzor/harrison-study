@@ -1,0 +1,8 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 231: Malaria. Part 8 of 9. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch231_07_treatment.md -->
+
+## GLOBAL CONSIDERATIONS
+
+[p. 1773]
+
+The goal of global eradication of malaria remains a challenge. After substantial progress from 2000 to 2015, the global burden of malaria has been steadily increasing. Malaria eradication will require strong leadership, increased national commitment, and substantial international support. The two main tools used to control malaria are insecticide-treated bed nets (ITNs), previously shown to reduce all-cause mortality in African children by 20%, and the ACTs. Pyrethroid resistance and artemisinin resistance in Africa pose major threats to global malaria control. Newer ITNs combine pyrethroids with chlorfenapyr (a pyrrole insecticide) or pyriproxyfen (an insect growth regulator). New drugs to treat malaria are in development but still years away. Two very similar pre-erythrocytic vaccines (RTS,S/AS01 and RTS/matrix M) have been recommended by WHO for deployment. These vaccines provide relatively short-duration protection and are given to young children. Other challenges to malaria eradication include the widespread distribution of Anopheles breeding sites, the enormous number of infected persons, behavioral changes (to avoid ITN contact) in anopheline mosquito vectors, and inadequacies in human and material resources, infrastructure, and control programs. Eliminating vivax malaria is further hindered by the lack of a simple, safe, radical curative regimen. The animal reservoir of P. knowlesi presents another challenge to eradication of this species.

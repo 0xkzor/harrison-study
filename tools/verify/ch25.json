@@ -1,0 +1,33 @@
+{
+ "chapter": "25",
+ "title": "Fatigue",
+ "pdf_pages": [
+  208,
+  211
+ ],
+ "printed_pages": [
+  "165",
+  "168"
+ ],
+ "files": [
+  "ch25_01_25-fatigue.md",
+  "ch25_02_approach-to-the-patient.md",
+  "ch25_03_treatment.md"
+ ],
+ "words_pdf": 2852,
+ "words_book": 2852,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [],
+ "notes": [
+  "p. 167: display-type text kept as its own paragraph: 'Fatigue'",
+  "p. 167: display-type text kept as its own paragraph: 'Fatigue'"
+ ],
+ "joins": 46,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": true
+}

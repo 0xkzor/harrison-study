@@ -1,0 +1,80 @@
+{
+ "chapter": "26",
+ "title": "Neurologic Causes of Weakness and Paralysis",
+ "pdf_pages": [
+  211,
+  215
+ ],
+ "printed_pages": [
+  "168",
+  "172"
+ ],
+ "files": [
+  "ch26_01_26-neurologic-causes-of-weakness-and-paralysis.md"
+ ],
+ "words_pdf": 3609,
+ "words_book": 3610,
+ "words_only_in_pdf": {
+  "MONOPARESIS": 1
+ },
+ "words_only_in_book": {
+  "MONOPARE": 1,
+  "SIS": 1
+ },
+ "running_text_order_diffs": [
+  [
+   "replace",
+   [
+    "MONOPARESIS"
+   ],
+   [
+    "MONOPARE",
+    "SIS"
+   ]
+  ]
+ ],
+ "n_order_diffs": 1,
+ "tables": [
+  {
+   "label": "26-1",
+   "pdf_page": 211,
+   "status": "ruled",
+   "cols": 5,
+   "rows": 7,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch26_table26-1.md",
+   "image": "images/ch26_p0211_table26-1.png",
+   "verified": true
+  },
+  {
+   "label": "26-2",
+   "pdf_page": 214,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 18,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch26_table26-2.md",
+   "image": "images/ch26_p0214_table26-2.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "p. 170: text outside the normal layout kept as its own paragraph: 'Afferent neuron'",
+  "TABLE 26-2 (p. 171) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []"
+ ],
+ "joins": 63,
+ "pages_with_little_text": [],
+ "text_check": "FAIL",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": false
+}

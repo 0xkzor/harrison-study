@@ -1,0 +1,101 @@
+{
+ "chapter": "67",
+ "title": "Disorders of Granulocytes and Monocytes",
+ "pdf_pages": [
+  496,
+  506
+ ],
+ "printed_pages": [
+  "453",
+  "463"
+ ],
+ "files": [
+  "ch67_01_neutrophils.md",
+  "ch67_02_mononuclear-phagocytes.md",
+  "ch67_03_eosinophils.md",
+  "ch67_04_hyperimmunoglobulin-e-recurrent-infection-syndrome.md",
+  "ch67_05_laboratory-diagnosis-and-management.md"
+ ],
+ "words_pdf": 9361,
+ "words_book": 9361,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "67-1",
+   "pdf_page": 500,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 24,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch67_table67-1.md",
+   "image": "images/ch67_p0500_table67-1.png",
+   "verified": false
+  },
+  {
+   "label": "67-2",
+   "pdf_page": 501,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 22,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch67_table67-2.md",
+   "image": "images/ch67_p0501_table67-2.png",
+   "verified": false
+  },
+  {
+   "label": "67-3",
+   "pdf_page": 501,
+   "status": "ruled",
+   "cols": 4,
+   "rows": 6,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch67_table67-3.md",
+   "image": "images/ch67_p0501_table67-3.png",
+   "verified": true
+  },
+  {
+   "label": "67-4",
+   "pdf_page": 502,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 23,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch67_table67-4.md",
+   "image": "images/ch67_p0502_table67-4.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "TABLE 67-1 (p. 457) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "TABLE 67-2 (p. 458) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 458: text outside the normal layout kept as its own paragraph: 'Abbreviation: G-CSF, granulocyte colony-stimulating factor.'"
+ ],
+ "joins": 160,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

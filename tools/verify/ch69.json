@@ -1,0 +1,96 @@
+{
+ "chapter": "69",
+ "title": "Bleeding and Thrombosis",
+ "pdf_pages": [
+  512,
+  519
+ ],
+ "printed_pages": [
+  "469",
+  "476"
+ ],
+ "files": [
+  "ch69_01_steps-of-normal-hemostasis.md",
+  "ch69_02_antithrombotic-mechanisms.md",
+  "ch69_03_approach-to-the-patient.md"
+ ],
+ "words_pdf": 6325,
+ "words_book": 6325,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "69-1",
+   "pdf_page": 515,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 20,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch69_table69-1.md",
+   "image": "images/ch69_p0515_table69-1.png",
+   "verified": false
+  },
+  {
+   "label": "69-2",
+   "pdf_page": 516,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 2,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch69_table69-2.md",
+   "image": "images/ch69_p0516_table69-2.png",
+   "verified": true
+  },
+  {
+   "label": "69-3",
+   "pdf_page": 518,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 32,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch69_table69-3.md",
+   "image": "images/ch69_p0518_table69-3.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "p. 472: display-type text kept as its own paragraph: 'Bleeding and Thrombosis'",
+  "p. 472: text outside the normal layout kept as its own paragraph: 'CLINICAL PRESENTATION Disorders of hemostasis may be either '",
+  "p. 472: text outside the normal layout kept as its own paragraph: 'History of Bleeding  A history of bleeding is the most impor'",
+  "TABLE 69-1 (p. 472) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 473: text outside the normal layout kept as its own paragraph: 'Prohemorrhagic Effects of Medications and Dietary Supplement'",
+  "p. 473: text outside the normal layout kept as its own paragraph: 'Underlying Systemic Diseases That Cause or Exacerbate a Blee'",
+  "p. 473: text outside the normal layout kept as its own paragraph: 'HISTORY OF THROMBOSIS The risk of thrombosis, like that of b'",
+  "p. 474: text outside the normal layout kept as its own paragraph: 'LABORATORY EVALUATION Careful history taking and clinical ex'",
+  "p. 474: text outside the normal layout kept as its own paragraph: 'Screening Assays  The most commonly used screening tests are'",
+  "TABLE 69-3 (p. 475) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 475: text outside the normal layout kept as its own paragraph: 'Mixing Studies  Mixing studies are used to evaluate a prolon'",
+  "p. 475: text outside the normal layout kept as its own paragraph: 'Specific Factor Assays  Decisions to proceed with specific c'",
+  "p. 475: text outside the normal layout kept as its own paragraph: 'Testing for Antiphospholipid Antibodies  Antibodies to phosp'",
+  "p. 475: text outside the normal layout kept as its own paragraph: 'Other Coagulation Tests  The thrombin time and the reptilase'",
+  "p. 475: text outside the normal layout kept as its own paragraph: 'Laboratory Testing for Thrombophilia  Laboratory assays to d'",
+  "p. 476: text outside the normal layout kept as its own paragraph: 'Measures of Platelet Function  The bleeding time was used in'"
+ ],
+ "joins": 105,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

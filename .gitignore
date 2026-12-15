@@ -1,0 +1,11 @@
+raw/
+renders/
+_build/
+_old/
+_backup/
+tools/STOP
+tools/__pycache__/
+__pycache__/
+*.pyc
+raw/_onepage.pdf
+*.pdf

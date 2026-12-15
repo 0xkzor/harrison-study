@@ -1,0 +1,143 @@
+{
+ "chapter": "6",
+ "title": "Screening and Prevention of Disease",
+ "pdf_pages": [
+  80,
+  84
+ ],
+ "printed_pages": [
+  "37",
+  "41"
+ ],
+ "files": [
+  "ch6_01_6-screening-and-prevention-of-disease.md"
+ ],
+ "words_pdf": 4755,
+ "words_book": 4755,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "6-1",
+   "pdf_page": 80,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 13,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch6_table6-1.md",
+   "image": "images/ch6_p0080_table6-1.png",
+   "verified": false
+  },
+  {
+   "label": "6-2",
+   "pdf_page": 80,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 6,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch6_table6-2.md",
+   "image": "images/ch6_p0080_table6-2.png",
+   "verified": true
+  },
+  {
+   "label": "6-3",
+   "pdf_page": 81,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 5,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch6_table6-3.md",
+   "image": "images/ch6_p0081_table6-3.png",
+   "verified": true
+  },
+  {
+   "label": "6-4",
+   "pdf_page": 82,
+   "status": "ruled",
+   "cols": 5,
+   "rows": 17,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch6_table6-4.md",
+   "image": "images/ch6_p0082_table6-4.png",
+   "verified": true
+  },
+  {
+   "label": "6-5",
+   "pdf_page": 83,
+   "status": "ruled",
+   "cols": 5,
+   "rows": 3,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch6_table6-5.md",
+   "image": "images/ch6_p0083_table6-5.png",
+   "verified": true
+  },
+  {
+   "label": "6-6",
+   "pdf_page": 83,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 7,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch6_table6-6.md",
+   "image": "images/ch6_p0083_table6-6.png",
+   "verified": true
+  },
+  {
+   "label": "6-7",
+   "pdf_page": 84,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 5,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch6_table6-7.md",
+   "image": "images/ch6_p0084_table6-7.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "TABLE 6-1 (p. 37) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []"
+ ],
+ "joins": 59,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

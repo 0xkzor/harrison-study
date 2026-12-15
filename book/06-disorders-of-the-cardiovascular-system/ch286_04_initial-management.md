@@ -1,0 +1,12 @@
+<!-- Harrison's Principles of Internal Medicine, 22nd ed. Chapter 286: ST-Segment Elevation Myocardial Infarction. Part 4 of 14. Book text only (see CLAUDE_INSTRUCTIONS.md). -->
+<!-- continues from ch286_03_laboratory-findings.md -->
+
+## INITIAL MANAGEMENT
+
+[p. 2117]
+
+### PREHOSPITAL CARE
+
+The prognosis in STEMI in the era of primary PCI is largely related to the occurrence of two general classes of complications: (1) electrical complications (arrhythmias) and (2) mechanical complications (“pump failure”). Most out-of-hospital deaths from STEMI result from the sudden development of ventricular fibrillation. The vast majority of deaths due to ventricular fibrillation occur within the first 24 h of the onset of symptoms, and of these, over half occur in the first hour. Therefore, the major elements of prehospital care of patients with suspected STEMI include (1) recognition of symptoms by the patient and prompt seeking of medical attention; (2) rapid deployment of an emergency medical team capable of performing resuscitative maneuvers, including defibrillation; (3) expeditious transportation of the patient to a hospital facility that is continuously staffed by physicians and nurses skilled in managing arrhythmias and providing advanced cardiac life support; and (4) expeditious implementation of reperfusion therapy. The greatest delay usually occurs not during transportation to the hospital but, rather, between the onset of pain and the patient’s decision to call for help. This delay can best be reduced by health care professionals educating the public concerning the significance of chest discomfort and the importance of seeking early medical attention. Regular office visits with patients having a history of, or who are at risk for, ischemic heart disease are important “teachable moments” for clinicians to review the symptoms of AMI and the appropriate action plan.
+
+Increasingly, monitoring and treatment are carried out by trained personnel in the ambulance, further shortening the time between the onset of the infarction and appropriate treatment. In areas remote from PCI centers, fibrinolytic therapy may be administered prehospital. General guidelines for initiation of fibrinolysis in the prehospital setting include the ability to transmit 12-lead ECGs to confirm the diagnosis, the presence in the ambulance of personnel trained in the interpretation of ECGs and management of STEMI, and online medical command and control that can authorize the initiation of treatment in the field.

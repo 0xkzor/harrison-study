@@ -1,0 +1,136 @@
+{
+ "chapter": "73",
+ "title": "Approach to the Patient with Cancer",
+ "pdf_pages": [
+  540,
+  548
+ ],
+ "printed_pages": [
+  "497",
+  "505"
+ ],
+ "files": [
+  "ch73_01_the-magnitude-of-the-problem.md",
+  "ch73_02_patient-management.md",
+  "ch73_03_long-term-follow-up-late-complications.md"
+ ],
+ "words_pdf": 6527,
+ "words_book": 6526,
+ "words_only_in_pdf": {
+  "11.4": 1,
+  "21.-": 1
+ },
+ "words_only_in_book": {
+  "21.-11.4": 1
+ },
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "73-1",
+   "pdf_page": 540,
+   "status": "ruled",
+   "cols": 6,
+   "rows": 28,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch73_table73-1.md",
+   "image": "images/ch73_p0540_table73-1.png",
+   "verified": true
+  },
+  {
+   "label": "73-2",
+   "pdf_page": 543,
+   "status": "ruled",
+   "cols": 9,
+   "rows": 7,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch73_table73-2.md",
+   "image": "images/ch73_p0543_table73-2.png",
+   "verified": true
+  },
+  {
+   "label": "73-3",
+   "pdf_page": 544,
+   "status": "ruled",
+   "cols": 7,
+   "rows": 23,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch73_table73-3.md",
+   "image": "images/ch73_p0544_table73-3.png",
+   "verified": true
+  },
+  {
+   "label": "73-4",
+   "pdf_page": 546,
+   "status": "ruled",
+   "cols": 2,
+   "rows": 12,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch73_table73-4.md",
+   "image": "images/ch73_p0546_table73-4.png",
+   "verified": true
+  },
+  {
+   "label": "73-5",
+   "pdf_page": 546,
+   "status": "no-vrules+no-hrules",
+   "cols": 1,
+   "rows": 13,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch73_table73-5.md",
+   "image": "images/ch73_p0546_table73-5.png",
+   "verified": false
+  },
+  {
+   "label": "73-6",
+   "pdf_page": 547,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 19,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch73_table73-6.md",
+   "image": "images/ch73_p0547_table73-6.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "p. 497: display-type text kept as its own paragraph: 'Oncology and Hematology PART 4'",
+  "TABLE 73-5 (p. 503) not verified: no-vrules+no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 504: text outside the normal layout kept as its own paragraph: 'Abbreviation: MGUS, monoclonal gammopathy of uncertain signi'"
+ ],
+ "joins": 66,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": false,
+ "tables_all_verified": false
+}

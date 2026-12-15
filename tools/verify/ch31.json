@@ -1,0 +1,103 @@
+{
+ "chapter": "31",
+ "title": "Dementia",
+ "pdf_pages": [
+  236,
+  243
+ ],
+ "printed_pages": [
+  "193",
+  "200"
+ ],
+ "files": [
+  "ch31_01_functional-anatomy-of-the-dementias.md",
+  "ch31_02_approach-to-the-patient.md",
+  "ch31_03_treatment.md"
+ ],
+ "words_pdf": 6975,
+ "words_book": 6975,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "31-1",
+   "pdf_page": 237,
+   "status": "no-hrules",
+   "cols": 2,
+   "rows": 70,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch31_table31-1.md",
+   "image": "images/ch31_p0237_table31-1.png",
+   "verified": false
+  },
+  {
+   "label": "31-2",
+   "pdf_page": 238,
+   "status": "ruled",
+   "cols": 5,
+   "rows": 8,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch31_table31-2.md",
+   "image": "images/ch31_p0238_table31-2.png",
+   "verified": true
+  },
+  {
+   "label": "31-3",
+   "pdf_page": 238,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 7,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch31_table31-3.md",
+   "image": "images/ch31_p0238_table31-3.png",
+   "verified": true
+  },
+  {
+   "label": "31-4",
+   "pdf_page": 239,
+   "status": "ruled",
+   "cols": 6,
+   "rows": 7,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch31_table31-4.md",
+   "image": "images/ch31_p0239_table31-4.png",
+   "verified": true
+  }
+ ],
+ "notes": [
+  "TABLE 31-1 (p. 194) not verified: no-hrules, missing 0 [], extra 0 [], block check missing [] extra []",
+  "p. 195: display-type text kept as its own paragraph: 'Dementias'",
+  "p. 195: text outside the normal layout kept as its own paragraph: 'HISTORY The history should concentrate on the onset, duratio'",
+  "p. 196: text outside the normal layout kept as its own paragraph: 'PHYSICAL AND NEUROLOGIC EXAMINATION A thorough general and n'",
+  "p. 197: text outside the normal layout kept as its own paragraph: 'COGNITIVE AND NEUROPSYCHIATRIC EXAMINATION Brief screening t'",
+  "p. 197: text outside the normal layout kept as its own paragraph: 'LABORATORY TESTS The choice of laboratory tests in the evalu'",
+  "p. 199: display-type text kept as its own paragraph: 'Dementia'"
+ ],
+ "joins": 95,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}

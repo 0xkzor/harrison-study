@@ -1,0 +1,35 @@
+{
+ "102": {
+  "title": "Iron Deficiency and Other Acquired Anemias Due to Decreased Erythrocyte Production",
+  "first_pdf_page": 805,
+  "last_pdf_page": 812,
+  "note": "Starts mid p. 805 (after Ch. 101) and ends mid p. 812 (Ch. 103 starts there). The PDF outline says Ch. 103 starts on PDF p. 812; Ch. 102 text runs into p. 812.",
+  "page_owner": {
+   "812:8676": "103"
+  },
+  "tables_md": {
+   "102-1": "tables/ch102_table102-1.md",
+   "102-2": "tables/ch102_table102-2.md",
+   "102-3": "tables/ch102_table102-3.md",
+   "102-4": "tables/ch102_table102-4.md"
+  },
+  "figures": {
+   "102-1@806": {
+    "image": "images/ch102_p0806_fig102-1.png",
+    "description": "Diagram of the body iron cycle with transferrin carrying two Fe<sup>3+</sup> in the centre. Labelled parts and amounts: Duodenal absorption 1–2 mg/day (ferroportin), Liver 200–1000 mg (ferroportin), Heart and Muscle ~150 mg, Bone marrow Erythroid precursors, RBCs ~2500 mg, Splenic macrophages ~600 mg (ferroportin, Fe<sup>3+</sup>), and Losses: mucosal exfoliation, menses 1–2 mg/day (blue arrow down). Thick arrows run from transferrin to the bone marrow, to the RBCs, to the splenic macrophages and back to transferrin; a two-way arrow joins transferrin and the liver; an arrow goes up to heart and muscle. Dotted lines from Hepcidin (drawn at the liver) end in blocking bars at the ferroportin of the liver, the duodenum and the splenic macrophage."
+   },
+   "102-2@807": {
+    "image": "images/ch102_p0807_fig102-2.png",
+    "description": "Panel A. Drawing of a hepatocyte membrane with liver sinusoidal endothelial cells (LSEC) above. Labelled: Diferric Transferrin (Fe<sup>3+</sup>) bound to TfR1 and to TfR2; HFE beside TfR2; BMPs from the LSEC binding BMPR1 and BMPR2, with HJV beside them; IL-6 binding IL-6R. Arrows from TfR2 and BMPR1 lead to SMAD 1/5/8 (marked P), which pairs with SMAD 4 and goes to BMP-RE on the HAMP promoter in the Nucleus; an arrow from IL-6R leads to STAT-3 and then to STAT3-RE. Arrows from the HAMP promoter lead to Hepcidin and then up to Hepcidin outside the cell. Lower left: an Endosome with TfR1, transferrin and iron, labelled Fe<sub>2</sub> (a small 2 below the line), and the label Hepatocyte."
+   },
+   "102-2@808": {
+    "image": "images/ch102_p0808_fig102-2.png",
+    "description": "Panel B. Same drawing as panel A. Labelled: Monoferric or apo-Transferrin (Fe<sup>3+</sup>) on TfR1 with HFE beside it; BMPs bound by ERFE (red); TMPRSS-6 drawn next to HJV with scissors cutting HJV; BMPR1 and BMPR2. TfR2, IL-6R, SMAD 1/5/8, SMAD 4, STAT-3 and both Hepcidin labels are drawn faded, and the arrows from the HAMP promoter to Hepcidin are grey and dashed. Lower left: Endosome labelled Fe<sub>2</sub> (a small 2 below the line), and the label Hepatocyte."
+   },
+   "102-3@811": {
+    "image": "images/ch102_p0811_fig102-3.png",
+    "description": "Flow diagram. Activation of immune inflammatory cells (arrow) → Inflammatory cytokines. From the cytokines: IL-6 (via hepcidin) acts on a macrophage labelled Fe<sup>3+</sup> and Iron sequestration in macrophages, arrow to Hypoferremia, which ends in a blocking bar at Inhibition of erythropoiesis; TNF-α and IFN-γ, Direct inhibitory effect, blocking bar at Inhibition of erythropoiesis; TNF-α and IL1-β with a blocking bar at a kidney (CKD arrow pointing to the kidney), ↓ Epo production, blocking bar at Inhibition of erythropoiesis. Also shown: IFN-γ → ↑ PU.1 → Stimulation of myelopoiesis; a macrophage with ↑ Erythrophagocytosis and ↓ RBC life span. Inhibition of erythropoiesis ends in a blocking bar against a column of developing red cells."
+   }
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "chapter": "3",
+ "title": "Vaccine Opposition and Hesitancy",
+ "pdf_pages": [
+  57,
+  63
+ ],
+ "printed_pages": [
+  "14",
+  "20"
+ ],
+ "files": [
+  "ch3_01_3-vaccine-opposition-and-hesitancy.md",
+  "ch3_02_approach-to-the-patient.md"
+ ],
+ "words_pdf": 6869,
+ "words_book": 6869,
+ "words_only_in_pdf": {},
+ "words_only_in_book": {},
+ "running_text_order_diffs": [],
+ "n_order_diffs": 0,
+ "tables": [
+  {
+   "label": "3-1",
+   "pdf_page": 58,
+   "status": "ruled",
+   "cols": 3,
+   "rows": 13,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch3_table3-1.md",
+   "image": "images/ch3_p0058_table3-1.png",
+   "verified": true
+  },
+  {
+   "label": "3-2",
+   "pdf_page": 61,
+   "status": "no-vrules",
+   "cols": 1,
+   "rows": 10,
+   "missing_words": 0,
+   "extra_words": 0,
+   "missing_sample": [],
+   "extra_sample": [],
+   "block_check_missing": {},
+   "block_check_extra": {},
+   "file": "tables/ch3_table3-2.md",
+   "image": "images/ch3_p0061_table3-2.png",
+   "verified": false
+  }
+ ],
+ "notes": [
+  "p. 17: text outside the normal layout kept as its own paragraph: 'FACTORS IN EFFECTIVE VACCINE RECOMMENDATIONS Vaccine recomme'",
+  "p. 17: text outside the normal layout kept as its own paragraph: 'Strength of the Recommendation  HCPs should make it explicit'",
+  "p. 17: text outside the normal layout kept as its own paragraph: 'Tailored Communication  Vaccine hesitancy occurs on a contin'",
+  "p. 17: text outside the normal layout kept as its own paragraph: 'Transparency and Accuracy  Vaccine recommendations should be'",
+  "p. 18: text outside the normal layout kept as its own paragraph: 'Support from Accessible Information Sources  All vaccine rec'",
+  "p. 18: text outside the normal layout kept as its own paragraph: 'Revisiting and Reinforcement of Vaccine Recommendations  All'",
+  "p. 18: text outside the normal layout kept as its own paragraph: 'WHAT TO SAY TO VACCINE-HESITANT PATIENTS Engaging vaccine-he'",
+  "TABLE 3-2 (p. 18) not verified: no-vrules, missing 0 [], extra 0 [], block check missing [] extra []"
+ ],
+ "joins": 102,
+ "pages_with_little_text": [],
+ "text_check": "PASS",
+ "all_words_equal_incl_flagged_tables": true,
+ "tables_all_verified": false
+}
